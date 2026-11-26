@@ -1,0 +1,75 @@
+generated: '2026-11-26'
+total: 12
+index:
+- slug: persons/christian-jurgensen-thomsen
+  type: persons
+  name_en: Christian Jürgensen Thomsen
+  title: 克里斯蒂安·于尔根森·托姆森（Christian Jürgensen Thomsen）
+  name_original: '"Christian Jürgensen Thomsen"'
+  language_original: '"da"'
+- slug: persons/daniel-wilson
+  type: persons
+  name_en: Daniel Wilson
+  title: 丹尼尔·威尔逊（Daniel Wilson）
+  name_original: '"Daniel Wilson"'
+  language_original: '"en"'
+- slug: persons/louis-leakey
+  type: persons
+  name_en: Louis Leakey
+  title: 路易斯·利基（Louis Leakey）
+  name_original: '"Louis Leakey"'
+  language_original: '"en"'
+- slug: terms/acheulean
+  type: terms
+  name_en: Acheulean
+  title: 阿舍利文化（Acheulean）
+  name_original: ''
+  language_original: ''
+- slug: terms/aurignacian
+  type: terms
+  name_en: Aurignacian
+  title: 奥瑞纳文化（Aurignacian）
+  name_original: ''
+  language_original: ''
+- slug: terms/cave-art
+  type: terms
+  name_en: Cave art
+  title: 洞穴艺术（Cave art）
+  name_original: ''
+  language_original: ''
+- slug: terms/jomon-pottery
+  type: terms
+  name_en: Jomon pottery
+  title: 绳文陶器（Jomon pottery）
+  name_original: ''
+  language_original: ''
+- slug: terms/microlith
+  type: terms
+  name_en: Microlith
+  title: 细石器（Microlith）
+  name_original: ''
+  language_original: ''
+- slug: terms/mousterian
+  type: terms
+  name_en: Mousterian
+  title: 莫斯特文化（Mousterian）
+  name_original: ''
+  language_original: ''
+- slug: terms/oldowan
+  type: terms
+  name_en: Oldowan
+  title: 奥杜韦文化（Oldowan）
+  name_original: ''
+  language_original: ''
+- slug: terms/three-age-system
+  type: terms
+  name_en: Three-age system
+  title: 三时代体系（Three-age system）
+  name_original: ''
+  language_original: ''
+- slug: works/holmgaard-bow-9000-bce
+  type: works
+  name_en: Holmgaard bow
+  title: 候姆皋弓（Holmgaard bow）
+  name_original: ''
+  language_original: ''

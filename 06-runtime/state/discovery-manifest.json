@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.1",
+  "generator": "scripts/build_discovery_index.py",
+  "parameters": [],
+  "baseline_input_fingerprint": "sha256:d960e9651eb653b4872b516fa898a8e335d7825a9d9371b8861628bd0322eaea",
+  "input_state": {
+    "03-processing/2020-margolin-prehistory/candidate-ledger.jsonl": "sha256:4d5fd4045d3311a507c6374bb38ff510b81b71b5bd55af8ac96f0006d3e1c157",
+    "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
+  },
+  "source_counts": {
+    "03-processing/2020-margolin-prehistory/candidate-ledger.jsonl": 20,
+    "04-knowledge/quality/relation-candidates.yml": 0
+  },
+  "candidate_transition_source_counts": {},
+  "applied_candidate_transition_counts": {},
+  "candidate_counts": {
+    "total": 20,
+    "by_origin_type": {
+      "source": 20
+    },
+    "by_candidate_type": {
+      "unit": 20
+    },
+    "by_state": {
+      "applied": 14,
+      "deferred": 6
+    },
+    "by_lifecycle_class": {
+      "active": 6,
+      "terminal": 14
+    }
+  },
+  "actionable_candidate_counts": {
+    "total": 6,
+    "by_origin_type": {
+      "source": 6
+    },
+    "by_candidate_type": {
+      "unit": 6
+    },
+    "by_state": {
+      "deferred": 6
+    }
+  },
+  "legacy_projection_normalizations": {
+    "decision_applied_to_approved": 14
+  },
+  "issues": [],
+  "output_hashes": {
+    "06-runtime/state/candidate-index.jsonl": "sha256:9765d542f8d8b73b68541fbbf1c3e07da14e7d182c9f2a076e71f5a18cc06e35"
+  }
+}

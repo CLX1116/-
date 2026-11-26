@@ -1,0 +1,112 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-prehistory",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-prehistory/ch01-prehistoric.md",
+      "sha256": "sha256:e3face8ccad1be3217674f8160a652f42509ddd98eb80a23c970d639b6c1c6b9",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/content_list.json",
+      "sha256": "sha256:b10603794902f745554e2888dabbcae9582392c58bc63eef0eb18a369cb8f8df",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/content_list_v2.json",
+      "sha256": "sha256:85a69be3e6de5abd0e1e3d2f2b63ede9b44f4362d99a050923dff3b6fea36751",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/images/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg",
+      "sha256": "sha256:0acb36b887761fd37ef07de376d4c2292107857f94340504cc2b49ce3e7dcafe",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/images/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+      "sha256": "sha256:8ef5dd21d56b209d1b0aff8ca25584dd6e858ee7f828f39205dfc44f490bf092",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/images/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg",
+      "sha256": "sha256:cc54f5df4dabe044aa2fe385db36be344a2eeb78ea635d10e896a8be6376dd66",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/images/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg",
+      "sha256": "sha256:f63cad0f4f7ddf1889b5d3215559fb7c0a08227faf321bddd71d003d3da327df",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/images/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+      "sha256": "sha256:92e3dcb9abe7f4e1646c880dcd7374f37d3b8f585fd8b251564b6bdf9120b201",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/images/eb95230e8e1f6e976c56709d18be52d378fa24a99eb7ab61555fba2197c7634b.jpg",
+      "sha256": "sha256:66a5b2d732806a4573e81e9b3904d1806fdc188c4515aeec90e838548ca13bae",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/layout.json",
+      "sha256": "sha256:b97db0459145d9f3db144d50e9b0f00e79d5e5c7a57019adbc2614a77156877d",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-prehistory/model.json",
+      "sha256": "sha256:5cc6a497b7d4d56e46a940df3320f8eee12d2ef3c77895659692d0e1fa75979a",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:75d9d8a1fc77fe395dff187f310a31d4037ab29d80a1b59bfa6e19f1e3cc99f6",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-prehistory/ch01-prehistoric.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 47,
+    "source_blocks_reviewed": 47,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 112,
+    "scope_lines_reviewed": 112
+  },
+  "candidate_counts": {
+    "total": 20,
+    "applied": 14,
+    "deferred": 6
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-26T18:00:00+08:00",
+    "source_version": "sha256:75d9d8a1fc77fe395dff187f310a31d4037ab29d80a1b59bfa6e19f1e3cc99f6",
+    "omission_count": 2,
+    "acceptance_boundary": "已全文阅读 md L1–L112、PDF p.1–p.10 与 6 张图片；发现 2 处页边界文本缺失并用 PDF 对照补读；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:a71960cc900060bf6614991aab049e5f5967caaecad834eef0672f11dd909c73",
+    "semantic-units.jsonl": "sha256:884be3d0111a3ba2e904bbc4597f1603f94330742e0fa324e6509d20a13078db",
+    "candidate-ledger.jsonl": "sha256:4d5fd4045d3311a507c6374bb38ff510b81b71b5bd55af8ac96f0006d3e1c157",
+    "summary.md": "sha256:da184e60b00092c6b995c0a18133b7e4c0fd45c4d6500a7c382d0d95c824828b"
+  },
+  "version_control_note": "origin.pdf 按用户要求排除在 Git 之外，仅本地保留；克隆后的来源指纹只覆盖已提交资产。"
+}
