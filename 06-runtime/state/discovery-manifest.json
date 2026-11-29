@@ -2,51 +2,54 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:d960e9651eb653b4872b516fa898a8e335d7825a9d9371b8861628bd0322eaea",
+  "baseline_input_fingerprint": "sha256:bf4c41964643ca64bb625fad59586d28fb12c105f2d05c56b7c3b07e7bad1b28",
   "input_state": {
+    "03-processing/2020-margolin-early-civilizations/candidate-ledger.jsonl": "sha256:b58c61cbc2f4a7663fbdf33a311f1e63d80d4633d89bc04cf18ed65bc9f35ddd",
     "03-processing/2020-margolin-prehistory/candidate-ledger.jsonl": "sha256:4d5fd4045d3311a507c6374bb38ff510b81b71b5bd55af8ac96f0006d3e1c157",
     "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
   },
   "source_counts": {
+    "03-processing/2020-margolin-early-civilizations/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-prehistory/candidate-ledger.jsonl": 20,
     "04-knowledge/quality/relation-candidates.yml": 0
   },
   "candidate_transition_source_counts": {},
   "applied_candidate_transition_counts": {},
   "candidate_counts": {
-    "total": 20,
+    "total": 54,
     "by_origin_type": {
-      "source": 20
+      "source": 54
     },
     "by_candidate_type": {
-      "unit": 20
+      "unit": 54
     },
     "by_state": {
-      "applied": 14,
-      "deferred": 6
+      "applied": 39,
+      "deferred": 14,
+      "no_delta": 1
     },
     "by_lifecycle_class": {
-      "active": 6,
-      "terminal": 14
+      "active": 14,
+      "terminal": 40
     }
   },
   "actionable_candidate_counts": {
-    "total": 6,
+    "total": 14,
     "by_origin_type": {
-      "source": 6
+      "source": 14
     },
     "by_candidate_type": {
-      "unit": 6
+      "unit": 14
     },
     "by_state": {
-      "deferred": 6
+      "deferred": 14
     }
   },
   "legacy_projection_normalizations": {
-    "decision_applied_to_approved": 14
+    "decision_applied_to_approved": 39
   },
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:9765d542f8d8b73b68541fbbf1c3e07da14e7d182c9f2a076e71f5a18cc06e35"
+    "06-runtime/state/candidate-index.jsonl": "sha256:f6033cf78d120b831b7fe62be534d80b5249157ae7a1a277c37792423b6d19a6"
   }
 }

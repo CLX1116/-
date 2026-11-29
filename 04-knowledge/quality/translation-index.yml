@@ -1,5 +1,5 @@
-generated: '2026-11-26'
-total: 12
+generated: '2026-11-29'
+total: 35
 index:
 - slug: persons/christian-jurgensen-thomsen
   type: persons
@@ -7,6 +7,12 @@ index:
   title: 克里斯蒂安·于尔根森·托姆森（Christian Jürgensen Thomsen）
   name_original: '"Christian Jürgensen Thomsen"'
   language_original: '"da"'
+- slug: persons/croesus
+  type: persons
+  name_en: Croesus
+  title: 克利萨斯王（Croesus）
+  name_original: '"Croesus"'
+  language_original: '"en"'
 - slug: persons/daniel-wilson
   type: persons
   name_en: Daniel Wilson
@@ -31,10 +37,46 @@ index:
   title: 奥瑞纳文化（Aurignacian）
   name_original: ''
   language_original: ''
+- slug: terms/bireme
+  type: terms
+  name_en: Bireme
+  title: 双排桨快艇（Bireme）
+  name_original: ''
+  language_original: ''
 - slug: terms/cave-art
   type: terms
   name_en: Cave art
   title: 洞穴艺术（Cave art）
+  name_original: ''
+  language_original: ''
+- slug: terms/cuneiform
+  type: terms
+  name_en: Cuneiform
+  title: 楔形文字（Cuneiform）
+  name_original: ''
+  language_original: ''
+- slug: terms/cylinder-seal
+  type: terms
+  name_en: Cylinder seal
+  title: 圆柱印章（Cylinder seal）
+  name_original: ''
+  language_original: ''
+- slug: terms/egyptian-hieroglyphs
+  type: terms
+  name_en: Egyptian hieroglyphs
+  title: 埃及象形文字（Egyptian hieroglyphs）
+  name_original: ''
+  language_original: ''
+- slug: terms/erlitou
+  type: terms
+  name_en: Erlitou
+  title: 二里头文化（Erlitou）
+  name_original: ''
+  language_original: ''
+- slug: terms/indus-seal
+  type: terms
+  name_en: Indus seal
+  title: 印度河流域印章（Indus seal）
   name_original: ''
   language_original: ''
 - slug: terms/jomon-pottery
@@ -61,15 +103,111 @@ index:
   title: 奥杜韦文化（Oldowan）
   name_original: ''
   language_original: ''
+- slug: terms/olmec
+  type: terms
+  name_en: Olmec
+  title: 奥尔梅克文化（Olmec）
+  name_original: ''
+  language_original: ''
+- slug: terms/oracle-bone-script
+  type: terms
+  name_en: Oracle bone script
+  title: 甲骨文（Oracle bone script）
+  name_original: ''
+  language_original: ''
+- slug: terms/papyrus
+  type: terms
+  name_en: Papyrus
+  title: 纸莎草纸（Papyrus）
+  name_original: ''
+  language_original: ''
+- slug: terms/phoenician-alphabet
+  type: terms
+  name_en: Phoenician alphabet
+  title: 腓尼基字母（Phoenician alphabet）
+  name_original: ''
+  language_original: ''
 - slug: terms/three-age-system
   type: terms
   name_en: Three-age system
   title: 三时代体系（Three-age system）
   name_original: ''
   language_original: ''
+- slug: terms/trireme
+  type: terms
+  name_en: Trireme
+  title: 三排桨座战船（Trireme）
+  name_original: ''
+  language_original: ''
+- slug: terms/ubaid
+  type: terms
+  name_en: Ubaid
+  title: 奥贝德文化（Ubaid）
+  name_original: ''
+  language_original: ''
+- slug: terms/uruk
+  type: terms
+  name_en: Uruk
+  title: 乌鲁克文化（Uruk）
+  name_original: ''
+  language_original: ''
+- slug: terms/yangshao
+  type: terms
+  name_en: Yangshao
+  title: 仰韶文化（Yangshao）
+  name_original: ''
+  language_original: ''
+- slug: publications/book-of-the-dead
+  type: publications
+  name_en: Book of the Dead
+  title: 《死亡之书》（Book of the Dead）
+  name_original: ''
+  language_original: ''
+- slug: publications/kaogong-ji
+  type: publications
+  name_en: Kaogong ji
+  title: 《考工记》（Kaogong ji）
+  name_original: ''
+  language_original: ''
+- slug: works/ahiram-sarcophagus-1000-bce
+  type: works
+  name_en: Ahiram sarcophagus
+  title: 阿希雷姆石棺（Ahiram sarcophagus）
+  name_original: ''
+  language_original: ''
+- slug: works/folding-chair-2040-1674-bce
+  type: works
+  name_en: Folding chair
+  title: 折叠椅（Folding chair）
+  name_original: ''
+  language_original: ''
+- slug: works/harvester-vase-1500-bce
+  type: works
+  name_en: Harvester Vase
+  title: 丰收者陶罐（Harvester Vase）
+  name_original: ''
+  language_original: ''
 - slug: works/holmgaard-bow-9000-bce
   type: works
   name_en: Holmgaard bow
   title: 候姆皋弓（Holmgaard bow）
+  name_original: ''
+  language_original: ''
+- slug: works/lydian-coin-560-546-bce
+  type: works
+  name_en: Lydian coin
+  title: 吕底亚金币（Lydian coin）
+  name_original: ''
+  language_original: ''
+- slug: works/shang-bronze-ding-1600-bce
+  type: works
+  name_en: Shang bronze ding
+  title: 青铜方鼎（Shang bronze ding）
+  name_original: ''
+  language_original: ''
+- slug: works/tutankhamen-throne-1333-1323-bce
+  type: works
+  name_en: Tutankhamen throne
+  title: 图坦卡蒙王座（Tutankhamen throne）
   name_original: ''
   language_original: ''

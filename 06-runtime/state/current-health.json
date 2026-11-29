@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-26T17:49:34",
+  "timestamp": "2026-11-29T20:44:42",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,9 +12,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 14,
-    "type_coverage": "5/8",
-    "base_type_coverage": "5/8",
+    "total_units": 39,
+    "type_coverage": "6/8",
+    "base_type_coverage": "6/8",
     "structure_node_coverage": "0/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
@@ -28,24 +28,24 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 14,
+    "total_units": 39,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 14,
+    "units_missing_any_assignment": 39,
     "field_coverage": {
-      "primary_domain": "0/14",
-      "primary_dimension": "0/14",
-      "primary_theme": "0/14",
-      "topic_memberships": "0/14"
+      "primary_domain": "0/39",
+      "primary_dimension": "0/39",
+      "primary_theme": "0/39",
+      "topic_memberships": "0/39"
     }
   },
   "counts_by_type": {
-    "persons": 3,
+    "persons": 4,
     "institutions": 0,
-    "places": 1,
-    "works": 1,
-    "publications": 0,
-    "terms": 8,
-    "procedures": 1,
+    "places": 2,
+    "works": 7,
+    "publications": 2,
+    "terms": 22,
+    "procedures": 2,
     "events": 0
   },
   "required_field_missing": {
@@ -79,6 +79,11 @@
       "evidence_status": 0
     },
     "works": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "publications": {
       "sub_type": 0,
       "tags": 0,
       "evidence_status": 0
@@ -136,9 +141,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 14,
+    "sources_with_evidence_ref": 39,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 14,
+    "evidence_ref_resolvable": 39,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -176,7 +181,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 1,
+    "total_chapters": 2,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -186,7 +191,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 1,
+    "total_chapters": 2,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -195,14 +200,22 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 1,
+    "total_packages": 2,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 1,
+    "accepted_with_findings": 2,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "03-processing/2020-margolin-early-civilizations",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:607def4653cf1e9f9876a7ed1b1024a5d1f25426dc3b5c72ce33f3129bcc873c",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 md L1–L266、图注与 11 张图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
       {
         "package": "03-processing/2020-margolin-prehistory",
         "reread_status": "accepted_with_findings",
@@ -214,7 +227,7 @@
     ]
   },
   "rule_drift": {
-    "findings": 30,
+    "findings": 32,
     "details": [
       {
         "issue": "verification_log_scope_unclear",
@@ -347,6 +360,16 @@
       {
         "issue": "output_navigation_snapshot_input_missing",
         "file": "05-outputs/index/index.md"
+      },
+      {
+        "issue": "origin_fetch_not_main_only",
+        "refspecs": [
+          "+refs/heads/*:refs/remotes/origin/*"
+        ]
+      },
+      {
+        "issue": "origin_url_mismatch",
+        "url": "git@github.com:CLX1116/-.git"
       }
     ]
   },
@@ -359,12 +382,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 3,
+      "total": 4,
       "coverage": {
-        "name_original": "3/3",
-        "language_original": "3/3",
-        "name_zh": "3/3",
-        "translation_status": "3/3"
+        "name_original": "4/4",
+        "language_original": "4/4",
+        "name_zh": "4/4",
+        "translation_status": "4/4"
       }
     },
     "institutions": {
@@ -377,35 +400,35 @@
       }
     },
     "works": {
-      "total": 1,
+      "total": 7,
       "coverage": {
-        "title_original": "1/1",
-        "title_original_language": "1/1",
-        "title_zh": "1/1"
+        "title_original": "7/7",
+        "title_original_language": "7/7",
+        "title_zh": "7/7"
       }
     },
     "publications": {
-      "total": 0,
+      "total": 2,
       "coverage": {
-        "title_original": "0/0",
-        "title_original_language": "0/0",
-        "title_zh": "0/0"
+        "title_original": "2/2",
+        "title_original_language": "2/2",
+        "title_zh": "2/2"
       }
     },
     "terms": {
-      "total": 8,
+      "total": 22,
       "coverage": {
-        "term_original": "8/8",
-        "term_zh": "8/8",
-        "academic_translation_status": "8/8"
+        "term_original": "22/22",
+        "term_zh": "22/22",
+        "academic_translation_status": "22/22"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 12,
-    "indexed": 12,
-    "declared_total": 12,
+    "expected": 35,
+    "indexed": 35,
+    "declared_total": 35,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -428,8 +451,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 3,
-    "r1_provenance": 3,
+    "files": 5,
+    "r1_provenance": 5,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -472,73 +495,85 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 14,
+    "total_units": 39,
     "source_count_distribution": {
-      "single_source": 14
+      "single_source": 39
     },
     "confidence_distribution": {
-      "medium": 14
+      "medium": 39
     },
     "consensus_distribution": {
-      "tentative": 14
+      "tentative": 39
     },
     "evidence_status_distribution": {
-      "source_backed": 14
+      "source_backed": 39
     },
     "isolated_units": {
-      "count": 14,
+      "count": 39,
       "sample": [
         "persons/christian-jurgensen-thomsen.md",
+        "persons/croesus.md",
         "persons/daniel-wilson.md",
         "persons/louis-leakey.md",
+        "places/mohenjo-daro.md",
         "places/olduvai-gorge.md",
         "procedures/levallois-technique.md",
+        "procedures/potters-wheel.md",
+        "publications/book-of-the-dead.md",
+        "publications/kaogong-ji.md",
         "terms/acheulean.md",
         "terms/aurignacian.md",
+        "terms/bireme.md",
         "terms/cave-art.md",
+        "terms/cuneiform.md",
+        "terms/cylinder-seal.md",
+        "terms/egyptian-hieroglyphs.md",
+        "terms/erlitou.md",
+        "terms/indus-seal.md",
         "terms/jomon-pottery.md",
         "terms/microlith.md",
         "terms/mousterian.md",
         "terms/oldowan.md",
-        "terms/three-age-system.md",
-        "works/holmgaard-bow-9000-bce.md"
+        "terms/olmec.md",
+        "terms/oracle-bone-script.md"
       ]
     },
     "candidate_debt": {
-      "total": 6,
+      "total": 14,
       "by_origin_type": {
-        "source": 6
+        "source": 14
       },
       "by_candidate_type": {
-        "unit": 6
+        "unit": 14
       },
       "by_state": {
-        "deferred": 6
+        "deferred": 14
       }
     },
     "candidate_inventory": {
-      "total": 20,
+      "total": 54,
       "by_origin_type": {
-        "source": 20
+        "source": 54
       },
       "by_candidate_type": {
-        "unit": 20
+        "unit": 54
       },
       "by_state": {
-        "applied": 14,
-        "deferred": 6
+        "applied": 39,
+        "deferred": 14,
+        "no_delta": 1
       },
       "by_lifecycle_class": {
-        "active": 6,
-        "terminal": 14
+        "active": 14,
+        "terminal": 40
       }
     },
     "research_debt": {
-      "single_source_units": 14,
-      "tentative_units": 14,
+      "single_source_units": 39,
+      "tentative_units": 39,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 14
+      "units_missing_hierarchy_assignment": 39
     }
   },
   "content_quality": {
@@ -558,7 +593,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 14,
+    "total_files": 39,
     "total_findings": 0
   }
 }

@@ -1,0 +1,143 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-early-civilizations",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/ch02-early-civilizations.md",
+      "sha256": "sha256:00f25a9286a379c00609b896c86a076b8a8a21aa3c60b273109c419c4659b535",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/content_list.json",
+      "sha256": "sha256:4d7d6cbb6368fb17bbf49332e68817f3093a34912aeec1cb3bfc9516d1b735c3",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/content_list_v2.json",
+      "sha256": "sha256:e82fc5b9bec25533d725eec96328677ce437d08931f8468264d21c41a07bdcff",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "sha256": "sha256:5236ad23878c765815b6b11b5bf3e1c2a6452b036df33d4fe8d74b7426f54db9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "sha256": "sha256:6c71d75f4ad4aef1057748ac4a7a8b40fc61c30c21082f5e85217de621cec3cf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "sha256": "sha256:bf6f73c2aad35e3bd7e2acc2c4b299ba87bdd4fa7ad20f9fd2030cfdf0f20e13",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "sha256": "sha256:905faa97f9ede1c93f4f4755f1b632139492f6554e85fb8cdf58a71a9f74f11d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "sha256": "sha256:6065452812893c8bcaf7976c53fa6daa7667e62476333ddb737428a74bfaf6e8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "sha256": "sha256:95af6151a9fd9af2a3675efff5ed22f3ee32a70d601bb6ff509a4ca806942367",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg",
+      "sha256": "sha256:a20f354cd169f8e4e9f79a7840f4bcaf7c4410d6bfcf3289a1271b4affe51955",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "sha256": "sha256:91320f1fdf8765a5c2efdab849ddcf5e510eece694708670ff16d9605e1cd802",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "sha256": "sha256:5df1cb7a6edb3b34d38304ad07ec5c5578a5c990d87432ed913dc186fced27c4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "sha256": "sha256:5f26772808ac1882a7293eb189d32ba09f9dc23ee98fc21b7c9892b2ba7179d6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "sha256": "sha256:5aab878b1a6e57e024afa3104616d50597c7b66478d62ab0f52d0b57443b2755",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/layout.json",
+      "sha256": "sha256:693e9cfc7348a9a4102218e2a74a2015c918f26c3d13747862906309e96ff53a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-civilizations/model.json",
+      "sha256": "sha256:c1c2b17fda393dc5c6fae72f152f9c7fb22f31dcc7bb3f1593814f70d92536a2",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:607def4653cf1e9f9876a7ed1b1024a5d1f25426dc3b5c72ce33f3129bcc873c",
+  "version_control_note": "origin.pdf 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-early-civilizations/ch02-early-civilizations.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 41,
+    "source_blocks_reviewed": 41,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 266,
+    "scope_lines_reviewed": 266
+  },
+  "candidate_counts": {
+    "total": 34,
+    "applied": 25,
+    "deferred": 8,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-29T21:00:00+08:00",
+    "source_version": "sha256:607def4653cf1e9f9876a7ed1b1024a5d1f25426dc3b5c72ce33f3129bcc873c",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 md L1–L266、图注与 11 张图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:740f5674af21a2c15bb6fa53e9ed268d95929f0648b770c020c0cdd11c946de4",
+    "semantic-units.jsonl": "sha256:b5ef2f85dc91a97452ca7d49c6dbbf20742dadd26bf3468e1050b3ba998a190b",
+    "candidate-ledger.jsonl": "sha256:b58c61cbc2f4a7663fbdf33a311f1e63d80d4633d89bc04cf18ed65bc9f35ddd",
+    "summary.md": "sha256:841e2321c4909d7f46f574da06e6900cad37a9f4fda5089ea884d7056e8fefc6"
+  }
+}

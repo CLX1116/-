@@ -1,0 +1,29 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001"], "semantic_type": "document_structure", "summary": "章节标题与年代范围：早期文明（公元前7000—前900）。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b002"], "semantic_type": "argument", "summary": "导论：早期文明发展不均衡；陶器、青铜/铁器、造船、城市、水利与建筑成就。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b003", "b004"], "semantic_type": "historical_fact", "summary": "文明定义与奥贝德文化：定居农业、多行业、贸易、彩陶与陶轮/犁。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b005"], "semantic_type": "historical_fact", "summary": "陶轮与犁：慢轮/快轮、首个机械装置、动物驱动的复合工具。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b006"], "semantic_type": "historical_fact", "summary": "乌鲁克文化与苏美尔城邦：城市阶层、神庙、国王、职业工匠。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b007"], "semantic_type": "historical_fact", "summary": "快轮与斜面碗：产量提高、装饰简化、公共救济/神庙用途推测。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b008", "b009"], "semantic_type": "historical_fact", "summary": "楔形文字：象形到抽象、音韵化、芦苇笔与泥板、抄写员。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b010", "b013"], "semantic_type": "historical_fact", "summary": "苏美尔印章：单面图章、圆柱印章、财产所有权与公共权威。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b011", "b013"], "semantic_type": "historical_fact", "summary": "吕底亚硬币与克利萨斯王：标准重量、价值符号、牛狮图像。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b012"], "semantic_type": "historical_fact", "summary": "轮车与战车：公元前3500年轮动车辆、辐条轮、军事用途。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b014"], "semantic_type": "historical_fact", "summary": "后续民族与冶铁：阿卡德、巴比伦、赫梯、亚述、波斯；铁制武器。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b015"], "semantic_type": "historical_fact", "summary": "腓尼基概述：城市、贸易、紫色染料、玻璃与金属工艺。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b016", "b017", "b018"], "semantic_type": "historical_fact", "summary": "腓尼基造船：双排桨快艇、三排桨座战船、系统设计与桨手配置。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su014", "source_block_refs": ["b019"], "semantic_type": "historical_fact", "summary": "腓尼基字母与阿希雷姆石棺：首个字母系统、地中海传播。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su015", "source_block_refs": ["b020"], "semantic_type": "historical_fact", "summary": "埃及地理、王朝、经济与建筑：法老、粮仓、金字塔、工匠。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su016", "source_block_refs": ["b021"], "semantic_type": "historical_fact", "summary": "埃及文字与书写：象形文字、纸莎草纸、《死亡之书》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su017", "source_block_refs": ["b022"], "semantic_type": "historical_fact", "summary": "埃及陶器与玻璃：陶轮前工艺、玻璃珠与玻璃壶。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su018", "source_block_refs": ["b023", "b024"], "semantic_type": "historical_fact", "summary": "埃及家具：赫特弗瑞丝家具、图坦卡蒙王座、折叠椅与家具行业。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su019", "source_block_refs": ["b025", "b026", "b027"], "semantic_type": "historical_fact", "summary": "爱琴海文明：基克拉迪/米诺斯/迈锡尼、丰收者陶罐、卡马瑞斯陶器、线形文字。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su020", "source_block_refs": ["b028", "b029", "b030", "b031"], "semantic_type": "historical_fact", "summary": "印度河流域：哈拉帕/摩亨佐达罗、印章、未破译文字、牛车模型与衰落。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su021", "source_block_refs": ["b032"], "semantic_type": "historical_fact", "summary": "中国新石器文化：裴李岗、仰韶、大汶口、龙山；彩陶与符号。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su022", "source_block_refs": ["b033"], "semantic_type": "historical_fact", "summary": "二里头与二里岗：宫殿、青铜工坊、范铸法。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su023", "source_block_refs": ["b034"], "semantic_type": "historical_fact", "summary": "商朝工艺与青铜鼎：礼器、兽面纹、墓葬。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su024", "source_block_refs": ["b035"], "semantic_type": "historical_fact", "summary": "周朝青铜、铁器与《考工记》：簋、铁农具、劳动分工。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su025", "source_block_refs": ["b036"], "semantic_type": "historical_fact", "summary": "甲骨文：占卜、卜辞、王室宗谱、金文。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su026", "source_block_refs": ["b037"], "semantic_type": "historical_fact", "summary": "中国汉字：语标系统、小篆、楷书、书写工具。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su027", "source_block_refs": ["b038", "b039"], "semantic_type": "historical_fact", "summary": "其他早期文化：绳文、奥尔梅克、非洲农业/冶铁、欧洲青铜时代/瓮棺文化。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su028", "source_block_refs": ["b040"], "semantic_type": "historiography", "summary": "文献综述：庞廷、斯托克斯塔德、霍奇、杭间/郭秋惠、莎拉·艾伦、艾尔彭、卢西-史密斯等。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su029", "source_block_refs": ["b041"], "semantic_type": "bibliography", "summary": "参考文献表：著作、论文与网络资料。", "continuity": null, "loss_notes": [], "uncertainty": []}
