@@ -1,0 +1,22 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002"], "semantic_type": "historical_argument", "summary": "英联邦三国总论与加拿大政治经济。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b003"], "semantic_type": "historical_fact", "summary": "加拿大家具、家电、罗杰斯收音机与工业设计缺位。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b004", "b005"], "semantic_type": "historical_fact", "summary": "魁北克高夫雷、家具学院与工艺品复兴。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b006", "b007"], "semantic_type": "historical_fact", "summary": "加拿大全国工艺品运动、手工艺品行会与省级项目。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b008", "b009"], "semantic_type": "historical_fact", "summary": "加拿大农具、铁路与CNR机车。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b010", "b011", "b012"], "semantic_type": "historical_fact", "summary": "加拿大粮食卸货机、汽车、庞巴迪雪地车与航空。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b013", "b014"], "semantic_type": "historical_fact", "summary": "加拿大展览设计与广告。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b015", "b016"], "semantic_type": "historical_fact", "summary": "加拿大商业艺术、七人画派与CPR海报。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b017"], "semantic_type": "historical_fact", "summary": "澳大利亚联邦、白澳政策与原住民政策。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b018", "b019"], "semantic_type": "historical_fact", "summary": "澳大利亚工业推广、家电、收音机与工业设计意识。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b020"], "semantic_type": "historical_fact", "summary": "澳大利亚汽车、霍尔顿与福特库普。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b021", "b022"], "semantic_type": "historical_fact", "summary": "澳大利亚工艺美术、家用设计与原住民图案。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b023", "b024"], "semantic_type": "historical_fact", "summary": "澳大利亚广告、商业艺术工作室、商标与包装。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su014", "source_block_refs": ["b025"], "semantic_type": "historical_fact", "summary": "澳大利亚旅游图片、ANTA与《徒步旅行》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su015", "source_block_refs": ["b026", "b027"], "semantic_type": "historical_fact", "summary": "澳大利亚杂志、书籍与平面设计的出现。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su016", "source_block_refs": ["b028"], "semantic_type": "historical_fact", "summary": "1939年纽约澳大利亚馆。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su017", "source_block_refs": ["b029"], "semantic_type": "historical_fact", "summary": "新西兰政治经济与毛利改革。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su018", "source_block_refs": ["b030", "b031"], "semantic_type": "historical_fact", "summary": "新西兰工艺、家具、发明与工业政策。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su019", "source_block_refs": ["b032"], "semantic_type": "historical_fact", "summary": "新西兰杂志、私人出版社与卡克斯顿。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su020", "source_block_refs": ["b033"], "semantic_type": "historical_fact", "summary": "新西兰海报、铁路工作室与旅游宣传。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su021", "source_block_refs": ["b034"], "semantic_type": "historiography", "summary": "文献综述：加拿大、澳大利亚、新西兰设计史参考。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su022", "source_block_refs": ["b035"], "semantic_type": "bibliography", "summary": "三国参考文献表。", "continuity": null, "loss_notes": [], "uncertainty": []}

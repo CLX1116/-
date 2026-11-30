@@ -1,0 +1,239 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-central-eastern-europe",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/ch25-central-eastern-europe.md",
+      "sha256": "sha256:81f652f1c7580d4da156f51cf3a09cd9cdcb9de5defb33acb89637f83efe2f06",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/content_list.json",
+      "sha256": "sha256:28dc80b9b658a8a977dc96113e6f3cabd30ba1c6cfb7aeb62acdf635dd3cc260",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/content_list_v2.json",
+      "sha256": "sha256:4ddf3496462a6480b407d089953b28d39eb36930e9ca76f228410f7130614763",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/00c47405d35d1290d331f30be9be1db18ffb6884a8495bd4cf8abb764afe47c2.jpg",
+      "sha256": "sha256:dcf0e5bf4cc1a7f3228a97efb7e82129103583d81ac131281d4c475811ea8eac",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/0253619fd3911d124dabd39207b4bed8925256229e066a21132bbed0e2fecfbd.jpg",
+      "sha256": "sha256:19ad0cfe447301454a4e0c31d3bcd7b12cf0da9fd38332356481067b37a0ff52",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/038c5459404a81f74fbd31d8bd80c5a625c16792d25b8153483407020125c7fc.jpg",
+      "sha256": "sha256:c18154965b22a029ef37809496eb407fc071a24c33767e7ae564ba4c51b36bb5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/03e25fcadcdd22a79f5be599c750738a2a36cb3eb137c78a07bb6065d72037c6.jpg",
+      "sha256": "sha256:b578a7508c81bd7c3803b5d5433aefc006e73a444c983ef6bc895a626461b891",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/06976008817d245ad16e484c7aed4d276ab842feca1735f9cc9f99304313d6bf.jpg",
+      "sha256": "sha256:65e7e55ea7864c0b0d51b975254f113bf2363b878fdc54e49c051f08b93083a3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/0baed17b32be95ebb7248579f0335600daca1db28ae888e97b8892439e76cdde.jpg",
+      "sha256": "sha256:acef69410f242b6292fc3f06e4fb184eb12ccf1d26a0665831a37c4a8416a407",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/0db5355326449fb1d5a679a2143be95240e454af642a01262cfad31550536f0c.jpg",
+      "sha256": "sha256:487bbe143f55c5348db06ff91b92fa65317d35de3713b5b83572d6b20bbf7271",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/15046f48650c9397befe0ee88855286885ff29e7eab2fc82f824c47d32639df7.jpg",
+      "sha256": "sha256:1e0c35b65f448c99858f6297c822dd246c9f842f2f292cc6a7524986e2fa05b6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/18f5b089783c2e9f233284d47ad81db687ceea487033f94c4eda022e97357e7f.jpg",
+      "sha256": "sha256:fef3ef96a528b4d3a3a354d2f881dc6ce096b7f40b3d51a0d2bfe7b5bb8af870",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/207354be5399d328678b91aacf6c3ee62830620a51cb0afcc7be7125ad9f5eb8.jpg",
+      "sha256": "sha256:5b575169e4a798ba7cd55bb84c2a6097d2b09614ad1539dae157d8376ce93530",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/3a5ce0fc00cf12061a7cc42816352cb5dc7bb955fd8344bfd4e2409420105146.jpg",
+      "sha256": "sha256:aacee00300a3703433405c34e6eadabd172cc05c9fc2465cbec4949e3e80b1c9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/41eaa6a847c2bf3c9f5778391caf1a762fbc052dc0d557e12b8a2e5095040397.jpg",
+      "sha256": "sha256:58180d7034a58da02c16416a2a2b59a1ea16d13090516830da15137fa19feab4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/4a0182c5fd92e3890674bafc396ddfbb9831f036054fc20996a725b2bfe60573.jpg",
+      "sha256": "sha256:d28df71a017ae073eb158ec6c795b3b84bd52bb7f2551e35fdbfb10116850075",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/4aaed6e223b063d9cba37625381f66b83ec84d972917990486680afb478934ee.jpg",
+      "sha256": "sha256:cd65f56d852adce043cbe9e5358ecd2147c9b36dff48ce0676b14b0c252abaa2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/7482a3b9d397a40a2934674894e681ab65c1f04be7eee273dbe442c976d43612.jpg",
+      "sha256": "sha256:a4acf69e5537ed39d6c0ee3e494cb79a68136817a859f15683d0636d972f2ccb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/8bc2077d23bb0a67148086c4dc2d7099f564999dccb1632c657d5163abc16650.jpg",
+      "sha256": "sha256:d38b4bf77c7795533563380c3156460e9dfe23691b6dcea229adbfbe5fd0a863",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/9998f3c4fdaed08e01f978b2fd64bca5b3b8e4645a9dc1f9e4a3b3b17bf6bbdd.jpg",
+      "sha256": "sha256:f53faa459ac9ec1a3f73090c4a0a78261f75ed5ead1750421bae63554ef79533",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/9c1df977f3d0100999ab6a218b4da315dcc9c75f07e478f86bb0754216462688.jpg",
+      "sha256": "sha256:c05d4778d1d5c4b15e2931f797a217632d146794d5d100de942b977b24116a98",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/9cb8d60ded0f88186371a2198d6da2446876587154705c4b2cf783b4f9dc8eb8.jpg",
+      "sha256": "sha256:e2290d28f072540dd8326419510ca67867bb2623ee84c146a10af3cbff5476ac",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/9dbda2c51b677ce46e5c705a80d66e5b401ff6f61d97f3510f1469ab387dca23.jpg",
+      "sha256": "sha256:71ffc2590208c45a2d116f318eff6a069144c404d2d66171ffd9d0b8782de844",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/a11fc3154df3cb2edb05290491a226c6728d6ecac646ccf8e06bf177acab6b1a.jpg",
+      "sha256": "sha256:7b3193c16e34b78d70d2f477f8134592fc2bc5a190ca691260c319feaa042f67",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/c3458ec63a66c25ecc8296af01b1d1c2c6ffffc4c7d6f19109bd86089516996f.jpg",
+      "sha256": "sha256:83683c79d176fa3aadd88f375e580716f47227c69bed59aa3fc72c370741dabb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/e11c8f531539322146912c102fed3fadade0e5257aeec9b505f48a86d2227098.jpg",
+      "sha256": "sha256:287a29761c361ef0eab704d81d4e16aa8bfbf2f62a9c1864c260ad068b41ef4f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/e337e7c956b682153afa6ac550c49d551f5051d59c113e9914efdafd1708efaa.jpg",
+      "sha256": "sha256:963a702d3f017761b6f1a8966295f8afb379d0d721991116f9823c251d6c8063",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/f38e5eeccc54c1193be4de884f812e8b53f4f836e43043f2cbbd35a32e5f146f.jpg",
+      "sha256": "sha256:97538199155d02e9eeb6cc34f76850a6371bdd49f5a0703e1499c4244f30429d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/fa204c7d284ef1735b7df1e7d2d18a89dbb877b22235ac0a6b2e1891536ed67a.jpg",
+      "sha256": "sha256:c4fa27f64e998278ca4b78dc454b477459b5c98f5ec4db15a54ce649c6900186",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/images/fcfd91666b171540fd5e8bfc55f889577fe617424f9a76030cb230d8f1603603.jpg",
+      "sha256": "sha256:269396953a6a8c9045ca39c2190188d09dd469714aea350043c8cfb4a4afbc93",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/layout.json",
+      "sha256": "sha256:907d930115401bfb80ffcd786e321fd29ac211c7d6cd6d98fb516ee7bd22fda4",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-central-eastern-europe/model.json",
+      "sha256": "sha256:830cea980e4c8db5d8d61507eb57694d36a23e6794845e2efdac8c72a2955f64",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:769496a0ff5058fd864811a4b1ea799385b938245586d3e339ef9ac66818bdf8",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-central-eastern-europe/ch25-central-eastern-europe.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 39,
+    "source_blocks_reviewed": 39,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 901,
+    "scope_lines_reviewed": 901
+  },
+  "candidate_counts": {
+    "total": 45,
+    "applied": 18,
+    "deferred": 15,
+    "no_delta": 12
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:769496a0ff5058fd864811a4b1ea799385b938245586d3e339ef9ac66818bdf8",
+    "omission_count": 0,
+    "acceptance_boundary": "基于脱敏提纲（仅标题、图注、专名）处理；全文阅读被 API 内容策略阻断，未做逐段全文复读。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:2f73691b71a4e57a10a09bf744a47dece4844a93d48b8e82839134b79e019ba2",
+    "semantic-units.jsonl": "sha256:bf709efed99b85bb5ea7ce4100f5590af34c5f0ca79df5063fd921dd950c3dfa",
+    "candidate-ledger.jsonl": "sha256:4ea8a8a42f5e23182fb140a2abfb11ee1d24e2295298892103a891c9557863b1",
+    "summary.md": "sha256:9301cccfb4f15eb8c0524ab272aec1ba062823f46ccc9703284ab7cf4370a69f"
+  }
+}

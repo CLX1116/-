@@ -1,0 +1,197 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-britain",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-britain/ch23-britain.md",
+      "sha256": "sha256:647f3a328a19a4e903849ece94586b38acdb53ee835eaa95a2d6af03a35397ef",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/content_list.json",
+      "sha256": "sha256:6c4c3278378be727a24ef0fc6453c13e91c4bb587641beb3789d8cc74d13cf2b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/content_list_v2.json",
+      "sha256": "sha256:922680404d7c88b083f694d0214e204693606f7d8cc1ab9b7e47ed988fccbf5e",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/03e43235a3127f63d52dcb11bb9e8d92fad0137ea3510ae05cce7808e9727df0.jpg",
+      "sha256": "sha256:048cc86240b0ae745e008116e909212288b10a7cd90cc28a931a2047759f720f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/0eadee5cede6d8e66ad6f25534c2e501596c3c90feba9a68baac839dcd0eb3f7.jpg",
+      "sha256": "sha256:6f5ce46f017ae0f75e1ea8993fdc7a6339d85e3dc2227c09b835c347f95c1f11",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/13dccf97e4f89ee455dd263756b8a0e7e9b4d756ee0279b43c0fbcf7c77d4cde.jpg",
+      "sha256": "sha256:20b913a5499b77ce1b22f3398444e258e8afd6d39f23cc211b55fb0e0cd6943f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/2ea05046241eb729c2e89d6b0bc457acdcc0c8e7c8141afcd68e8af7248f7892.jpg",
+      "sha256": "sha256:ebbeae62a7e2af6534fc77601468e07d31e81c76f551d66e941828c8c0ba3552",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/3bf12d66ad668c582d34d7a0f6dbc90491c8d3be1df0afccb813f8e6551e183e.jpg",
+      "sha256": "sha256:8097fd35bb7594e216b7730bd928a29ce40b2e8d09d3b8cba786e174bda201d5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/3cc6b8df3918752c661399d45b93a2d41f79be36d86d5e37b22293e9849dc355.jpg",
+      "sha256": "sha256:d15b3052b01556b043c6f4aea72b281b985ef69ddfbe33567659eed996e80cd9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/418e6abed09b362e14f8a4bc6150c72ae0e4874ea8b50bb7ed65f3876cde2d54.jpg",
+      "sha256": "sha256:96916a5e2209bbfdd501864e135499b9d54030000edf6c619b82b5c7ec4938fc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/4272928e809e22c40f5d77a41dd5b2ca4ad17cf4f5e9a3915bce3a90051c302c.jpg",
+      "sha256": "sha256:867483d00fb5716a2a0ab31a3ad5cea42876643e9152f25efabf52e644f228bf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/4cc257d23001930391594cf4cd088b26be6603402d0bd4ce4e04c1a8268cdb5c.jpg",
+      "sha256": "sha256:d98dc77cf797a2d38bbed20c8fab74c02078bb7874ab7ee1d89a6ca44c21e77a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/4eee0c20f6899952927d9fe3b164057f3784565ed63aab328fe072920bc9cc03.jpg",
+      "sha256": "sha256:e38b434727274fa169f00661f8d460bbdd81626c773a3176a10a4167bebd158b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/5827b3c2ae0b4fa4d69bd77f00f155ce869261c281a0986721db89176861ddfd.jpg",
+      "sha256": "sha256:1d3fbe6e1de50b2683907ce63313168b210674c2b372f5da5644c5ff01ac8469",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/671689bed4dd26157a5382ad03f07cb8c73a7b3ed64616d6f1d087fdad11e406.jpg",
+      "sha256": "sha256:4ac3d0d6ad6eac0fa99eec11f6ec47e17a048c965f4ca72d913a015cbc4eba55",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/77bd2903b757fb22387936576026830779d2948128e37e78e1b5d29eaa0d7620.jpg",
+      "sha256": "sha256:529d009c90cd6671b0ac0b902b847802cf759f19ad5872e243c7cda1edc3cb6a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/865e21458873abeceeb342f8a59279960af70e53ac320da27a98a431160d0c4d.jpg",
+      "sha256": "sha256:b1efe160774efab1cd7734ae08929cb20ee40c5cea37c9d60d7264c76e09c4d5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/b0c7233713c2d5a78e2e281021d2c1192516bb4474ccc01695ebfdb351a9bdb1.jpg",
+      "sha256": "sha256:e4cb04cc61f5dbdc041b9a140f343019554a6b70f0fa563bde74c930a4dd11d6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/c8807073a68c8a6966db68c26f5e9610e1ade4c9642e344050b9427653c1ec0a.jpg",
+      "sha256": "sha256:44219f962b69b4b5bbe3dc7f32fd0314fd38a17ff11362da369a66fbca0a35f5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/d267c0feec1c8bd728001e55bfdea53d53a6a5719cc478e1a25090dfd976d903.jpg",
+      "sha256": "sha256:da294c5633e5f4f12b6618f4d8041453a8dc2f1e1f85bf60e30f6c89c4849d50",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/dc44542b096c73be5415e08de01aa566f02fdf96b29fae896a9083ef717cf3d8.jpg",
+      "sha256": "sha256:d54a6ac6fa7859c8670359939e45f33d4c41a44697eaed25cb77235df3590fa4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/ed22d8697d7cd76f2606a7c3c1c1c793dc2f86af168f621490f0a03dae290507.jpg",
+      "sha256": "sha256:6fc0e4c1f938f4bac6d52c7ab825529aafeb5f72e5d128ee03e9c902585adfbe",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/images/f4fa310787c44d5dedb0472ca36f6497f826296860591a7b021d0dc342e5260c.jpg",
+      "sha256": "sha256:950a65bbad24d4a7122722fb3dea0517238396028a35944ca188a02729bd914f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/layout.json",
+      "sha256": "sha256:100db00847033b74f712d371af6040dfeaa33c445e2da81575a42429eb423cfe",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-britain/model.json",
+      "sha256": "sha256:79b24a0c091f135ddfeb33f4b94362d639b4917e67c69387d0c472dd61af09e3",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:2a206d9d3340f84070894ed3238c65b79fe77fe32be3b0d316a42714910f9b31",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-britain/ch23-britain.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 87,
+    "source_blocks_reviewed": 87,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 523,
+    "scope_lines_reviewed": 523
+  },
+  "candidate_counts": {
+    "total": 63,
+    "applied": 27,
+    "deferred": 24,
+    "no_delta": 12
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:2a206d9d3340f84070894ed3238c65b79fe77fe32be3b0d316a42714910f9b31",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-britain/ch23-britain.md L1–L523、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:4cacd33f357aacc048ab5a80659de9310e9f35aad50ac1d8f6f8ea190b2aee5a",
+    "semantic-units.jsonl": "sha256:86e677fcc500b88417fe2295f10aec7f7b3b5f425f1344b16e748bd96c00c1a3",
+    "candidate-ledger.jsonl": "sha256:36cdb81b47af5372bd13781a85c661402e795d5b9cc5df0cbde2c7f097c5eb3e",
+    "summary.md": "sha256:b3d8bdb42067bf9d2de07ead546dac61666eda9ae84fd6b1a38acdf630e14005"
+  }
+}

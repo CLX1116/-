@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `19`
-- Files: `39`
-- Size: `108665` bytes
+- Batch directories: `34`
+- Files: `69`
+- Size: `199674` bytes
 
 ## Retention Signals
 
@@ -16,7 +16,7 @@
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
 - Ephemeral residue: `0`
-- R1 provenance: `39` files
+- R1 provenance: `69` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `0` files
@@ -32,25 +32,25 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 19 | [summary](2026-11-30-ingest-ch19/summary.md) |
+| `other` | 34 | [summary](2026-11-30-ingest-ch36/summary.md) |
 
 ## Recent Batches (15)
 
-- [2026-11-30-ingest-ch19](2026-11-30-ingest-ch19/summary.md)
-- [2026-11-30-ingest-ch18](2026-11-30-ingest-ch18/summary.md)
-- [2026-11-30-ingest-ch17](2026-11-30-ingest-ch17/summary.md)
-- [2026-11-30-ingest-ch16](2026-11-30-ingest-ch16/summary.md)
-- [2026-11-30-ingest-ch15](2026-11-30-ingest-ch15/summary.md)
-- [2026-11-30-ingest-ch14](2026-11-30-ingest-ch14/summary.md)
-- [2026-11-30-ingest-ch13](2026-11-30-ingest-ch13/summary.md)
-- [2026-11-30-ingest-ch12](2026-11-30-ingest-ch12/summary.md)
-- [2026-11-30-ingest-ch11](2026-11-30-ingest-ch11/summary.md)
-- [2026-11-30-ingest-ch10](2026-11-30-ingest-ch10/summary.md)
-- [2026-11-30-ingest-ch09](2026-11-30-ingest-ch09/summary.md)
-- [2026-11-30-ingest-ch08](2026-11-30-ingest-ch08/summary.md)
-- [2026-11-30-ingest-ch07](2026-11-30-ingest-ch07/summary.md)
-- [2026-11-30-ingest-ch06](2026-11-30-ingest-ch06/summary.md)
-- [2026-11-30-ingest-ch05](2026-11-30-ingest-ch05/summary.md)
+- [2026-11-30-ingest-ch36](2026-11-30-ingest-ch36/summary.md)
+- [2026-11-30-ingest-ch35](2026-11-30-ingest-ch35/summary.md)
+- [2026-11-30-ingest-ch34](2026-11-30-ingest-ch34/summary.md)
+- [2026-11-30-ingest-ch33](2026-11-30-ingest-ch33/summary.md)
+- [2026-11-30-ingest-ch32](2026-11-30-ingest-ch32/summary.md)
+- [2026-11-30-ingest-ch31](2026-11-30-ingest-ch31/summary.md)
+- [2026-11-30-ingest-ch30](2026-11-30-ingest-ch30/summary.md)
+- [2026-11-30-ingest-ch29](2026-11-30-ingest-ch29/summary.md)
+- [2026-11-30-ingest-ch27](2026-11-30-ingest-ch27/summary.md)
+- [2026-11-30-ingest-ch26](2026-11-30-ingest-ch26/summary.md)
+- [2026-11-30-ingest-ch25](2026-11-30-ingest-ch25/summary.md)
+- [2026-11-30-ingest-ch23](2026-11-30-ingest-ch23/summary.md)
+- [2026-11-30-ingest-ch22](2026-11-30-ingest-ch22/summary.md)
+- [2026-11-30-ingest-ch21](2026-11-30-ingest-ch21/summary.md)
+- [2026-11-30-ingest-ch20](2026-11-30-ingest-ch20/summary.md)
 
 ## Current State
 

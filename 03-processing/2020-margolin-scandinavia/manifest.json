@@ -1,0 +1,197 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-scandinavia",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-scandinavia/ch26-scandinavia.md",
+      "sha256": "sha256:3a12aedaa02285c7fce98def6d6358d852b403870c28a98e960defea7234ef18",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/content_list.json",
+      "sha256": "sha256:f883bb668d6fba54d7c948649abe953a9a927f7622113a87bf1d2c1d65cbbb8a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/content_list_v2.json",
+      "sha256": "sha256:2abac55ca1293e40e3600f640eba913dd8a172d7adb308b7086b5603e42d03f3",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/0aec0943e242b9a3842bd94438542da54934052d1285af1230f453709f08200f.jpg",
+      "sha256": "sha256:918814140d545abb0cce4125e760d36c92520c15b5b347a14581c3dcd02975b6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/19c2395e2077f92c2266ce4a67351c54aba2af7ee6504b2d00ca1b1c3bd38a77.jpg",
+      "sha256": "sha256:eb43218cfc06355080c96cf6a5c0fd6e484953b0e08c54fe9fc66de2ecf122f0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg",
+      "sha256": "sha256:305584def275a92005e88674c962f1ae0929d3476b66a3a839152d60e5cadcf8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/29384a80b0ddd6c8c1085855894022ea918661993be4eac34d6687f743048039.jpg",
+      "sha256": "sha256:6304b1d02c4afbae1208e12282eb9c8732d31dc8062920ebe2c8edb627d9d94f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/2a17ed6a1586fe75e17f4d294dafd2a08122531fbd19128e906f334a499f28de.jpg",
+      "sha256": "sha256:b8c36c0dcadcef564d5e4f8b1d48a2190e462f08841070248e9deffe12d4c759",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/3ad576ff7a5c2e4d4e0da267ff5c6c83d7c202f569082e1ed4bd3f77ff0d6f2d.jpg",
+      "sha256": "sha256:29792ccf776b9adf527e63315735b53595d175589e4c69e77a9bd045373f0f06",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/3f2255e6177068118536606c3813a1604643a486c441d660198aba7d3bce1ecf.jpg",
+      "sha256": "sha256:097bea968c5197f1de5c681da420bcac582486b8e99389b729f5796d52448bce",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/48788670ec2acebb7c202b8bfe28c2f2306ec0308eff2b4305b545a45b161a99.jpg",
+      "sha256": "sha256:25442017c7d31b64e031e74a1f29e90207000c926c9ecb57850b8293dfbb5a07",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/6bf2f1bdcbd064436d0e28b946e025b185499b81f154df1916ead24e39b41ba4.jpg",
+      "sha256": "sha256:174316cfc48bccf5c7384beffc5af1bafe6b7cca66c4573d70fa873f91447b1d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/72f3939fffa4bf9806e233543bd4f84153a388e2d9ab492f2dc37901fd619404.jpg",
+      "sha256": "sha256:bd979ffbec4c7cf9882b4ebcc72400d0a9a7b34d05f70e33d4819fdf23ccac02",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/734c958d41307acba8976b9ce5a61f3682c2ecb94015ad5cb5b9f43fd80d40e4.jpg",
+      "sha256": "sha256:ef3c9efd50e0bf2b21d39c373ba42cc25f1d7916186db15bde2635ee77554665",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/7f418681c351f79a3c9e6aa585355dc5b7be677a2de155202f3f55efa2e9ca99.jpg",
+      "sha256": "sha256:bed022c52ad11128cecaa514ad566c7ee4283b1476081330a6736cd1eb975921",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/8d3954eec6a16b60dc6028e07c4c945924675060d698eb0ec078a06bf5a9fbc7.jpg",
+      "sha256": "sha256:64049ca14f2a9f54f188df37c34511fcd2d3907564412258ca1726de5bda4a6a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/b1b49334e019bfdd919fb7fde1117b9951458531d70715724c3d5fdf3a3c87e1.jpg",
+      "sha256": "sha256:1d2acc5c97a70259a3937e5a20105e691f735efb42a04b5d58cd266d8ec12cd2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/c234094df1847085bb041e35b9883af65b271a33da97b22860b40fe66ba00d0c.jpg",
+      "sha256": "sha256:0548be6941105c52eaeb74a7ff733bf1c79c7627553739bab2726f63952e1903",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/d6d85ca9eaa4c9ce30f5e61c2a582ae658600a2384a544a5f42579935c67ace9.jpg",
+      "sha256": "sha256:10f984283bff83bf61c53344073072502aa97ece58c593728d98db6adf971444",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/e669941e037134226caf8f000422b92834a802453e1b59861dbc4bc6ec2a2974.jpg",
+      "sha256": "sha256:e424dc473367b2b449fe8f697c7e843d817bb7e1828a94bf02137d1358207876",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/e9874738af110d13c71ac13670e44a3bc4c60ef647e42b14ae2beb3a10b3d0c0.jpg",
+      "sha256": "sha256:9b27316f96fca7f7540ec0a47a48b8bbe3c93db46d47a1a915fa457f55a81bd1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/ebadc89db42291f7b915fbcc0adb69f52ce902dc8d5a31803d4db8b3df4e64e3.jpg",
+      "sha256": "sha256:ae18c1da5a5a69a6fd7df6593b751fd2e51b9d34d4c4b47e1ecc3dc7af033dfb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/images/f004a0b5d526d29ccf8e96035c70a967489e4a652182cfd26dfaf021cb9f528a.jpg",
+      "sha256": "sha256:3a62b4399fd494cb5a48cf09b5fcf624641cd5ce51b07b937467969634950228",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/layout.json",
+      "sha256": "sha256:b28cf72d89d0633863bb2e6c752dffdd331deb5778caadd865c3ab733517c706",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-scandinavia/model.json",
+      "sha256": "sha256:920aa2f920139b7821ae2d460f8c7280dbb7f2847ff4f66c786a48c955d8a142",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:df2dbf298c32d83534f3df1603f1de90dbfb37a235c8b28bfa4441a197d37420",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-scandinavia/ch26-scandinavia.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 72,
+    "source_blocks_reviewed": 72,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 408,
+    "scope_lines_reviewed": 408
+  },
+  "candidate_counts": {
+    "total": 75,
+    "applied": 29,
+    "deferred": 40,
+    "no_delta": 6
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T18:00:00+08:00",
+    "source_version": "sha256:df2dbf298c32d83534f3df1603f1de90dbfb37a235c8b28bfa4441a197d37420",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent 逐段通读 ch26-scandinavia.md 全文 L1–L408，覆盖正文、图注、版权行与参考文献目录；参考文献按书目块整体登记，不逐条建立 KU；未做外部交叉验证。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f3cb7c826b208259cee20d67fe4f0a0fefa06fbbc1ae7bc28e8d30cc2ddc5d9b",
+    "semantic-units.jsonl": "sha256:e6ec42868c6e4ff02486c7db08bac4890ffd91c187cd883e6093b65a57dabfff",
+    "candidate-ledger.jsonl": "sha256:3cd0d2bbc922901246d6ca5d6214ce2c9dc217a74b25a3eb8f018487d7717aae",
+    "summary.md": "sha256:e5ced8e2fc066fd0953df91793a75b8c0eb605ea201486d13d707ac2b59b544b"
+  }
+}

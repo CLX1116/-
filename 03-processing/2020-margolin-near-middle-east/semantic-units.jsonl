@@ -1,0 +1,39 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002"], "semantic_type": "historical_argument", "summary": "奥斯曼帝国解体后的近东格局与奥斯曼手工业、铁路、出版业概况。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b003", "b004"], "semantic_type": "historical_argument", "summary": "土耳其共和国建国初期的国家主导工业化：银行、航空、铁路与工业法。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b005"], "semantic_type": "historical_fact", "summary": "1928年土耳其以拉丁字母取代阿拉伯字母，及其对出版与教育的影响。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b006"], "semantic_type": "historical_fact", "summary": "六支箭原则与党徽图形。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b007"], "semantic_type": "historical_argument", "summary": "苏美尔银行与五年计划下的国营工业体系。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b008"], "semantic_type": "historical_fact", "summary": "国民经济与储蓄协会、国家展览与伊兹密尔国际博览会；现代厨房与女子学院。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b009"], "semantic_type": "historical_fact", "summary": "拉丁化后土耳其印刷与平面设计的转向。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b010", "b011"], "semantic_type": "historical_fact", "summary": "戈里的商业艺术：拉克酒标、《市民》海报、银行与航空海报、字母教科书。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b012"], "semantic_type": "historical_fact", "summary": "土耳其画报与《基马尔主义的土耳其》的摄影宣传。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b013"], "semantic_type": "historical_argument", "summary": "埃及殖民经济、百货商店与工业化尝试。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b014"], "semantic_type": "historical_fact", "summary": "埃及国家铁路与埃及航空公司的视觉形象。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b015"], "semantic_type": "historical_fact", "summary": "阿拉伯语言研究院与阿拉伯字母改革提议。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b016"], "semantic_type": "historical_fact", "summary": "埃及报刊、画报与漫画家的封面设计。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su014", "source_block_refs": ["b017"], "semantic_type": "historical_fact", "summary": "埃及广告业、广告图像与国货宣传。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su015", "source_block_refs": ["b018"], "semantic_type": "historical_fact", "summary": "埃及电影海报的演变。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su016", "source_block_refs": ["b019"], "semantic_type": "historical_fact", "summary": "埃及铁路旅游海报与东方主义图像。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su017", "source_block_refs": ["b020"], "semantic_type": "historical_fact", "summary": "伊拉克手工业、库筏与石油经济。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su018", "source_block_refs": ["b021"], "semantic_type": "historical_fact", "summary": "外约旦农业经济与安曼工艺美术学校。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su019", "source_block_refs": ["b022"], "semantic_type": "historical_fact", "summary": "贝扎雷学校的创办、图像系统与产品。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su020", "source_block_refs": ["b023"], "semantic_type": "historical_fact", "summary": "英国托管、阿什比的手工艺复兴与欧迪安的陶瓷。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su021", "source_block_refs": ["b024"], "semantic_type": "historical_fact", "summary": "一战后贝扎雷的困境与1929年关闭。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su022", "source_block_refs": ["b025"], "semantic_type": "historical_fact", "summary": "巴勒斯坦工业、新贝扎雷与现代主义建筑。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su023", "source_block_refs": ["b026"], "semantic_type": "historical_fact", "summary": "黎凡特展览会、飞行中的骆驼标志与纽约世博会巴勒斯坦馆。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su024", "source_block_refs": ["b027"], "semantic_type": "historical_argument", "summary": "巴勒斯坦多语言环境下的图形设计问题。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su025", "source_block_refs": ["b028"], "semantic_type": "historical_fact", "summary": "阿拉伯印刷文化、公共标识与埃里克·希尔的阿拉伯字体。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su026", "source_block_refs": ["b029"], "semantic_type": "historical_fact", "summary": "犹太复国主义图形：利林、拉班与埃尔-哈纳尼。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su027", "source_block_refs": ["b030"], "semantic_type": "historical_fact", "summary": "特拉维夫商业图形：克劳兹、多伊奇与移民设计师群体。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su028", "source_block_refs": ["b031"], "semantic_type": "historical_fact", "summary": "特拉维夫电影海报与浮雕印刷。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su029", "source_block_refs": ["b032"], "semantic_type": "historical_fact", "summary": "希伯来印刷术现代化与 Frank-Rühl、哈伊姆等字体。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su030", "source_block_refs": ["b033"], "semantic_type": "historical_fact", "summary": "叙利亚与黎巴嫩的委任统治格局。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su031", "source_block_refs": ["b034"], "semantic_type": "historical_argument", "summary": "叙利亚与黎巴嫩的原始工业化与职业培训。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su032", "source_block_refs": ["b035"], "semantic_type": "historical_fact", "summary": "叙利亚与黎巴嫩的宗教出版社、铸字与报刊；部分 OCR 噪声。", "continuity": null, "loss_notes": ["L713–L759 为无法识别的阿拉伯文 OCR 噪声"], "uncertainty": []}
+{"semantic_unit_id": "su033", "source_block_refs": ["b036"], "semantic_type": "historical_fact", "summary": "阿拉伯半岛、也门造船与手工艺。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su034", "source_block_refs": ["b037"], "semantic_type": "historical_argument", "summary": "波斯卡扎尔王朝的现代化尝试与手工业。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su035", "source_block_refs": ["b038"], "semantic_type": "historical_fact", "summary": "礼萨国王的新工业政策、铁路与航空。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su036", "source_block_refs": ["b039"], "semantic_type": "historical_fact", "summary": "波斯印刷、纸币与宪政时期期刊。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su037", "source_block_refs": ["b040"], "semantic_type": "historical_fact", "summary": "礼萨政权下的报刊控制与《今日伊朗》；部分 OCR 噪声。", "continuity": null, "loss_notes": ["L882–L943 为无法识别的阿拉伯文/波斯文 OCR 噪声"], "uncertainty": []}
+{"semantic_unit_id": "su038", "source_block_refs": ["b041"], "semantic_type": "historiography", "summary": "文献综述：中东经济史、印刷史与设计研究缺口。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su039", "source_block_refs": ["b042"], "semantic_type": "bibliography", "summary": "参考文献表。", "continuity": null, "loss_notes": [], "uncertainty": []}

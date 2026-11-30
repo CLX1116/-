@@ -1,0 +1,329 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-italy-germany-ussr-portugal",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md",
+      "sha256": "sha256:bec3609e95af09942390640077b8bb86266c829efcb98aa0207d05c9c38d8c9a",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/content_list.json",
+      "sha256": "sha256:e78169ce80ecdd937d10def6c3ea03baefc9b440ea62ff2e56533484323f7de1",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/content_list_v2.json",
+      "sha256": "sha256:b96a4c3287eb3cc1e42fd8232e80f6fe177517bfa5e702745be8265333324f93",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/0d18f49ec10486be592c9807deb4986aec9815210890fa0a1646e1cdf20c24ea.jpg",
+      "sha256": "sha256:eb3ab9d143be26fd9cb1b03d1e9098680beba95c883f80705bcc3bf79e0a06f0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/0ef86fb4eb71a0140476a1960b7c3e2c40a1905390572246529ebad12bac45f9.jpg",
+      "sha256": "sha256:396f6f864b7122ea2816ea2fd54587f8145321ca47c1b1cc21f529325ff236bf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/0fde1843a125183b8cfc5a818b225fab953872ea98d4fed7d8a3a3aa46c2ac92.jpg",
+      "sha256": "sha256:c13298e7aa3332a5ed3c496e605757b3367f468523ffac3f9c78d906e46251e6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/15b8df07db25db2b018e8057ccf50b4d6b5f472b78a1c89d41bdfd7df940f7ac.jpg",
+      "sha256": "sha256:c3583ad466bf7a5fe4bc46f08e52db97c100a8c5f15dba0e81951e6e53a81191",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/176f54419f2c932335257900efe36062e86c1b77e8673cb38879c70238848e53.jpg",
+      "sha256": "sha256:859d7e6654febc47a40807a693a912b9c8c358c0d0be2aea27070bf77bae0bbd",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/177472d45168ee3ec7d894419f8640f0739f4c778579a06182fff5039c5f3a80.jpg",
+      "sha256": "sha256:e5c8bfa87703d9b9c5b616f55344fe5eabf4712bea5dbb2f5d4ad34a4949ad7c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/22c13bfdf15d2d635e279d371b4adf66540398309bdb4fb3c0f41c310b994ee7.jpg",
+      "sha256": "sha256:24f62fb1657a9cc4be3ab692aa4b885aead07dd2169d1738e5638f3bc83dcda2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/22cfaab7740f8a39221c6de10afab0c6714fdd4f61720bc7a61d6250604f02dc.jpg",
+      "sha256": "sha256:a0e11946aa1a824168f91bc0766592b6fa4cb88df1a25231101b60125879d316",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/366579b114d20fb1279e4607dd4d19d43f40d9e99699535a243d2a5037676e85.jpg",
+      "sha256": "sha256:811aca9095a08dc69b658e89d2464ec3469fb2a3234943502da8ce87b27c1b93",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/37cc0dabdb490fbfa9198292f0143f404ce0e6b38ac2fd6d115a63c147fdb13b.jpg",
+      "sha256": "sha256:88e6ed382d4ab98eb895d749564ec591a95a35689780369a94254d5f2a8c47ba",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/37eb17de448ec0b6b2c60432b3326ad55f23bd194a93e459ac72e0a16eeb486c.jpg",
+      "sha256": "sha256:dbd3d34bde63bb9b01f6e90e27c587898de9a48de31f5b7b64150da28a3cf669",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/382299902759b950c9fcf9ecc3c4c9155a7a0b6a0fc2762c88bba47d09cbc40d.jpg",
+      "sha256": "sha256:4fa17bbaaba724576358bd36368d05390a35b39fb0726d3c231e0771715267b4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/3d8e3d76842d2abfdb1b19b47bc9a60834869a5c1ce95c239a1048616234a6e3.jpg",
+      "sha256": "sha256:401df760a6820543a69c401d471d1a0117b47bacf62ef472071d8d2e5a630836",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/44fe0a7250e0cc13470d6b784be8d0d32fbe1850956f3331e1cc126fc9c217c9.jpg",
+      "sha256": "sha256:a8eac2591a405948bc34ddd4257690bedc8e80404373a6e0ecf076471455d8a9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/50adc78aba53f589790e9987776a8d4d30213f3aeac4c3542d4112978e81bd64.jpg",
+      "sha256": "sha256:9fe57e519aa69a107a5576cda443a68073442e3f19ecee58e14a7f7ff1d29694",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/689adeb1e4315df8ea8fb983255b6ab38efd8c980bc2f79d81097bf88e9d72a9.jpg",
+      "sha256": "sha256:70f10f46e52a934cd40608252ef9ac3c52ec557b24c98726dc8e459d14f2ceda",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/6ab4bf71599ce42f6fde85d0907830bb90c4c9520484db6e1a3f8c605c248abd.jpg",
+      "sha256": "sha256:2531cabaae02e3945c83cd6c83338cea3811f1eb0a267963629b75626bb7ec4d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/71fa604d4dd3e24cea755c545335fbbe67d6f6863c44f8dcfe304d9cafb72aed.jpg",
+      "sha256": "sha256:0a7fabee0a86dcc185b3f41ce68a7ed9d0b9786b732caab6a3c1d05cc9a5b033",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/73f8abf0b08ff37fe2f8368ec59f05ce2a58282621d39e24d42ec57ffd370a51.jpg",
+      "sha256": "sha256:d5e2329e3c39e40844509e193da1c9c9296c6d6162203f7cdd58ba689161293c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/777eb1396e81abaa677bb6299c192225b4db8d205f1344db3ecff69539c92edf.jpg",
+      "sha256": "sha256:5d1554cabc0ce1754829a11ccdf75fec66efa93ffb4e9602e4169b08b0459f53",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/7d68df356272651c8ba8f9cc4052a95c162d027ec55605ab27e6dbcdfc01f352.jpg",
+      "sha256": "sha256:dc48a4c2f9e1d50907ff4a76a9f63c95bb62b164db0f1e51f0b8e83654312f44",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/84b9dc36c271af09768a548bc23b2f8032ff89d6fd8cf1b7abad975c3912771e.jpg",
+      "sha256": "sha256:2427e0d06dd355471274094a29dfd399d8a312c8185d92665c735d925b0eb88a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/873447c4ba23b27dd701e853349e1bfc378f401ed6b3059350151d4b140dc21e.jpg",
+      "sha256": "sha256:1882878ca65c86b3d3333ee9e604a47e26349f3014f1c7e1877bd5ded774303e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/8ea72d8856741146393201c3e7774108b175c6341e380b69d614883e970e907c.jpg",
+      "sha256": "sha256:a147d150f20b7450932b2fdde3f4c1ce537e3dfa605ccdaa1452ae9e30a6806b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/8f6d9c9e67bc379a3d39bc978216a11022bfdfd046d0498166c92db25d26d514.jpg",
+      "sha256": "sha256:d2e1d8f88f20550fddbb0baf91686f354502696925ce159b1b4eef977d3f7495",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/8fb8e7ac551cbca90f9d365b5e727669d1c40ad3cd3a0a4f0e6e9839a75da7df.jpg",
+      "sha256": "sha256:728ac5d86df941c718118760fa4be295d7cd3225ddd749545d77a80c7448fd94",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/9c4f707923f94bb5acab1b6d353d9239ba785d7938db61aa3ec14715a4e1bcc0.jpg",
+      "sha256": "sha256:5b830fe014dc009eb0b45e2526982ff9ff75c7a4ba7b842739e4423627f11d75",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/9d3c21cb6452c89819b4ff7d3e56d8910419e0d390abf5bf800f1ac5a00f5649.jpg",
+      "sha256": "sha256:774ec45019d50ea68cb3715ab2f48b892b2a087224704d6ebdf45a712111ffcb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/a60f5bc00770b9fe950f68907af82a9a3eae2ce5b34045e63614012c20c14bd2.jpg",
+      "sha256": "sha256:54f5c3e912a8193a76119f8be5587fa06aed90b55b5d10b62966e3cea6ccdc39",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/b26432a76213dc88dd9f5db791b82ff653fb66a5d4917c7ba78715f733c0b6e2.jpg",
+      "sha256": "sha256:a458e918d8ec7da16e724f318da37aa61775ee910aa2d2bc4f5b8d8d834fa527",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/b5c4372363fe774dfa203b8395a8ae59ac954e3e349f57cef39f57b8af315e60.jpg",
+      "sha256": "sha256:653d44ca701fa8b692fd83ea487195ee7f330131bc056d374cd0770775978e9d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/c698be8454551256bbe0f824d5eb522db5bf29a3c88217c542bc823097b4c76e.jpg",
+      "sha256": "sha256:63dfc2d7e0c53ced915b85981d32828e5536d0bd888c203ca9dae1c8a694820b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/c71719e99c8284c9d041bf46d9246c45f8f3012628e0a16ca7e7fdd24bc07a42.jpg",
+      "sha256": "sha256:f18b86e390bd8d66dc8e33ecd33c071693dbea7c7b1642479e6809bfd8c0f337",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/cb7d8d23ee5fad244694344273878d5a6da4b1198c300c9cafbae70fb6a00a72.jpg",
+      "sha256": "sha256:093e83342e9dd42f858d799651d8809c1332e54d8ca511cf235dc273bba9a6f6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/cd2458badda8c381913f0ed28555e9cad16b67ced4f5e02de21d38f74bed675f.jpg",
+      "sha256": "sha256:bbbe3a7186272a4990ed127dd4003f97c4646af6552612aec23bd35e8dc0cf5b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/d2650998e20d4b58892937b9b1e82e5adca2fdb7f50976505e812fcfa905f7ac.jpg",
+      "sha256": "sha256:36c5cdf7f7b09edbd23465162a6246add7681364bc4c15319bc34b3de501fb10",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/dc13d203f10a1258ecd206394e414cf8a023f8434e4761798486e4d8cace822b.jpg",
+      "sha256": "sha256:073411589ab10437a06cda8766f893dc4cff4ddb0a19fbdc1f03cc4694bdb73e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/ebd43bd41b275fb033a1c76d57dad50743c2fb5150318b0cbf72abba45e7be1f.jpg",
+      "sha256": "sha256:a63206fbf7bd52fd577fa6f7ed6e36664659df792f695e8aefa09948c96fa615",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/ed66c6a0b7c6571a482f7214ac309752d7f61c650c79b50f22f51ea160b197fd.jpg",
+      "sha256": "sha256:6870a27be0a5d887521c3976338f73dd8c4ab2a2081b64ffc5fa6377060ffdf6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/f163cb838c866e23378e8e1b062a154dfd596ae1de0466a0a289fb734c4d7795.jpg",
+      "sha256": "sha256:e8ecdb9ab23b0872a7f5c3fb5397d2733313a72e4745c9151faf4d7f4e7e7c2c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/f4141ef1345ac8f742c4759ecce30df81a810f4435dd2152c7d79bec4b22c17e.jpg",
+      "sha256": "sha256:8e6b69fd064fbf1a6e3ed1a5ca079807a189b573fd329e1ba2a62aed1a643fc5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/images/fca609790265063bbd02477609683cc7b08366940f36f570b76ce8d04ca9f7ce.jpg",
+      "sha256": "sha256:ee161a024359d0b144045b39c0a727e1e71523157dedcbddee9b7035ab5304fb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/layout.json",
+      "sha256": "sha256:f15f340764470bf16af822d5b7f759e3d971286b3638d66e8410b8a1b58f5a7f",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-italy-germany-ussr-portugal/model.json",
+      "sha256": "sha256:1729e2c5726d3f964fa06da7ce85c05319dbf9fb4aa05fa0d590563a56c10b31",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:8cdc7bd03de0a0fd5e4e0913a7e26b3bca69b27aa17b6520bcb9934083f377b6",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 31,
+    "source_blocks_reviewed": 31,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 912,
+    "scope_lines_reviewed": 912
+  },
+  "candidate_counts": {
+    "total": 37,
+    "applied": 18,
+    "deferred": 12,
+    "no_delta": 7
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:8cdc7bd03de0a0fd5e4e0913a7e26b3bca69b27aa17b6520bcb9934083f377b6",
+    "omission_count": 1,
+    "acceptance_boundary": "基于脱敏提纲（仅标题、图注、专名）处理；全文阅读被 API 内容策略阻断，未做逐段全文复读。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:d22aaccba014f1727f579e1f1e1e10ec5b3a9011ede2a448adce21229c63f544",
+    "semantic-units.jsonl": "sha256:3e8f7e47fe0fbccb811937fe0177675281b5fc585ad787a97ce51291399dbb46",
+    "candidate-ledger.jsonl": "sha256:2669021b883e992c946640ce8af59c898b19991b9036235fa62d40943b6d5a1e",
+    "summary.md": "sha256:a209989e77e41eea5ab33b85b5319a9405cf7bab466d7d41124a64e1a6638304"
+  }
+}

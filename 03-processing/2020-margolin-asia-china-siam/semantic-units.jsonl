@@ -1,0 +1,19 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002"], "semantic_type": "historical_argument", "summary": "中国与东南亚政治经济背景：清末工业化、民国政治、日本侵华与暹罗独立。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b003", "b004", "b005"], "semantic_type": "historical_argument", "summary": "中国手工业与早期工业：通商口岸、大隆铁工厂、机械工业、兵工厂、人力车与舢舨。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b006", "b007"], "semantic_type": "historical_fact", "summary": "艺术教育：蔡元培美育、杭州国立艺术院、刘海粟上海美专与林风眠。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b008", "b009"], "semantic_type": "historical_fact", "summary": "摩登上海：装饰艺术、张光宇家具、四大百货公司与旗袍。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b010", "b011"], "semantic_type": "historical_event", "summary": "国货运动：国货标准、陈列馆、永安采购与新生活运动。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b012", "b013", "b014", "b015"], "semantic_type": "historical_fact", "summary": "月份牌与广告：周慕桥、郑曼陀、杭穉英、英美烟草、南洋兄弟、商务印书馆、黄楚九与克劳。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b016", "b017"], "semantic_type": "historical_fact", "summary": "出版业与期刊：《真相画报》《良友画报》《东方杂志》与商务印书馆。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b018"], "semantic_type": "historical_fact", "summary": "五四出版与书籍封面：鲁迅、陶元庆、陈之佛、钱君匋与比亚兹莱影响。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b019"], "semantic_type": "historical_fact", "summary": "字体与版式：宋体、仿宋体与黑体。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b020"], "semantic_type": "historical_fact", "summary": "漫画与讽刺期刊：丰子恺、叶浅予、张光宇、《上海漫画》与《时代漫画》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b021"], "semantic_type": "historical_fact", "summary": "新兴版画运动与宣传画：鲁迅、珂勒惠支、李桦与《木刻界》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b022"], "semantic_type": "historical_fact", "summary": "暹罗手工艺与经济：拉玛六世、艺术部、年度展览与1925年王国展览会。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b023"], "semantic_type": "historical_fact", "summary": "暹罗平面设计：邮票、拉利斯王子、迦楼罗标志与商业插画。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su014", "source_block_refs": ["b024"], "semantic_type": "historiography", "summary": "文献综述：中国工业设计、上海现代性、月份牌与暹罗平面设计。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su015", "source_block_refs": ["b025"], "semantic_type": "bibliography", "summary": "著作书目。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su016", "source_block_refs": ["b026"], "semantic_type": "bibliography", "summary": "暹罗及东南亚书目。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su017", "source_block_refs": ["b027"], "semantic_type": "bibliography", "summary": "摘录书目。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su018", "source_block_refs": ["b028"], "semantic_type": "bibliography", "summary": "论文书目。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su019", "source_block_refs": ["b029"], "semantic_type": "bibliography", "summary": "网络资料。", "continuity": null, "loss_notes": [], "uncertainty": []}

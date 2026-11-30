@@ -2,89 +2,119 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:9ecfe304a69ac433f406a44641451ceb1804e3d5350a099c33d48d52c8321bac",
+  "baseline_input_fingerprint": "sha256:3cc4b865338891d412f8cf8b86331f2502592d75021347e0902ba86ace22311e",
   "input_state": {
+    "03-processing/2020-margolin-africa/candidate-ledger.jsonl": "sha256:48bd9b968dbedd34a1992d6a57213f040fcada4c961afd507e013473739885b5",
     "03-processing/2020-margolin-art-nouveau/candidate-ledger.jsonl": "sha256:1d8720426a0f033b0f962c514d275b5d3d6bcd499a05541b58d98606f530551c",
     "03-processing/2020-margolin-arts-and-crafts/candidate-ledger.jsonl": "sha256:f2e50629a73b047eeaa20f316ee058f45e64bf5308342a20369bea8ac9ee6a81",
     "03-processing/2020-margolin-asia-africa-americas/candidate-ledger.jsonl": "sha256:8c64574fbaa4da3fce464de15aa554a37d20c5cdf4d9cf1b3ba8c8580ecc3504",
     "03-processing/2020-margolin-asia-africa-preindustrial/candidate-ledger.jsonl": "sha256:270b0b48c6a8c26773e3da924f1a05a5f888fd8570b2f83381864c1ce6b5902b",
+    "03-processing/2020-margolin-asia-china-siam/candidate-ledger.jsonl": "sha256:e505047681a57a7293312287393d8cae7e40166d1fd33001525f1b0b7e1d2fe0",
+    "03-processing/2020-margolin-asia-india-burma/candidate-ledger.jsonl": "sha256:780577d502a85c2623c44d56ff85015a5d337f4497af5ffb7af0cfd35a3b8e8b",
+    "03-processing/2020-margolin-asia-japan/candidate-ledger.jsonl": "sha256:093fc040d55656118449743ea51d8b38dfa258628e0d4c9293b25586273c9e82",
     "03-processing/2020-margolin-avant-garde/candidate-ledger.jsonl": "sha256:beedb7fc2b6641cb8eea07bb7acbb93346570563fe0b0ee9585b2f9aa5793b29",
+    "03-processing/2020-margolin-britain/candidate-ledger.jsonl": "sha256:36cdb81b47af5372bd13781a85c661402e795d5b9cc5df0cbde2c7f097c5eb3e",
     "03-processing/2020-margolin-canada-australia-new-zealand/candidate-ledger.jsonl": "sha256:96e66e6d39f14ce249833857a9373e004123cd4ece62fd4e13307430c728aae2",
+    "03-processing/2020-margolin-central-eastern-europe/candidate-ledger.jsonl": "sha256:4ea8a8a42f5e23182fb140a2abfb11ee1d24e2295298892103a891c9557863b1",
     "03-processing/2020-margolin-classical-early-byzantine/candidate-ledger.jsonl": "sha256:501615b47e9a5f9c7c1dc9d571e7317e88d11a9b295c69b7cf3217bc25567091",
+    "03-processing/2020-margolin-commonwealth-canada-australia-nz/candidate-ledger.jsonl": "sha256:4fa911557eaa5b19ff1db2febfb53c6c573ce3807e33bc0830ecb21eb8befea0",
     "03-processing/2020-margolin-cultural-crossroads/candidate-ledger.jsonl": "sha256:4054756222e2a7dadf8a2b32e68e00547ebce1a666ba52bb1a47b30bae0e2e60",
     "03-processing/2020-margolin-early-civilizations/candidate-ledger.jsonl": "sha256:b58c61cbc2f4a7663fbdf33a311f1e63d80d4633d89bc04cf18ed65bc9f35ddd",
     "03-processing/2020-margolin-early-industrialization/candidate-ledger.jsonl": "sha256:6d82b1d3427a1b0a184165f4fd2eb905cf50c2f4e8cfef10024b49d1c1c18c20",
     "03-processing/2020-margolin-exhibition-era-britain/candidate-ledger.jsonl": "sha256:91b065b8ec9567476facfc20dd514fefd62a6a1de3e195ed274169e6f93ac88c",
     "03-processing/2020-margolin-exhibition-era-europe/candidate-ledger.jsonl": "sha256:394f027c43b99030ce812f315925fbbe6feeb4b4655ebbbc90df7dcab4b512ee",
+    "03-processing/2020-margolin-france/candidate-ledger.jsonl": "sha256:791d7fb0f3acf92afe5917a33c0a26d57d09142d0a0ab41d5785ec986f7110d4",
     "03-processing/2020-margolin-industrial-revolution/candidate-ledger.jsonl": "sha256:d5372d0974f131bc9a5ed50118840a7e159ce60d92d8f27fb299603900567cd3",
+    "03-processing/2020-margolin-italy-germany-ussr-portugal/candidate-ledger.jsonl": "sha256:2669021b883e992c946640ce8af59c898b19991b9036235fa62d40943b6d5a1e",
+    "03-processing/2020-margolin-latin-america-chile-argentina/candidate-ledger.jsonl": "sha256:66b0599933a44b306cf8167477486e163fd2d0867042be23b6e041b0d7029fb9",
+    "03-processing/2020-margolin-latin-america-cuba-mexico-brazil/candidate-ledger.jsonl": "sha256:2a1c74b61152544bcd676aa308009d93220d033b24a969c9b6a6290babdb337d",
     "03-processing/2020-margolin-medieval-europe-islam/candidate-ledger.jsonl": "sha256:c196b9ce13bdf941103cee897b203af8c85f23bc5f641f130f21302b847c5522",
     "03-processing/2020-margolin-modern-design/candidate-ledger.jsonl": "sha256:3e258212da3f359bdb8908e1ee3707518be228a3ec34bbe8e914dd51457b263d",
+    "03-processing/2020-margolin-near-middle-east/candidate-ledger.jsonl": "sha256:e7cb3e6a0444389a11c01d29750a73c6d3c378438ffeb504a5a36a7acddc51c5",
     "03-processing/2020-margolin-prehistory/candidate-ledger.jsonl": "sha256:4d5fd4045d3311a507c6374bb38ff510b81b71b5bd55af8ac96f0006d3e1c157",
     "03-processing/2020-margolin-renaissance-ottoman/candidate-ledger.jsonl": "sha256:82d5951426c06baf97cefedf656449f1d5646deebf50be93fcf449599239d819",
+    "03-processing/2020-margolin-scandinavia/candidate-ledger.jsonl": "sha256:3cd0d2bbc922901246d6ca5d6214ce2c9dc217a74b25a3eb8f018487d7717aae",
+    "03-processing/2020-margolin-soviet-union/candidate-ledger.jsonl": "sha256:82638fff30ab15a0c94495f824030fb61d80932fb43b010cdc0e64582df6fdd8",
     "03-processing/2020-margolin-united-states/candidate-ledger.jsonl": "sha256:f19bb6daa16010da024139a96469936901832602fe08ada2cac297cf35117978",
+    "03-processing/2020-margolin-weimar-germany/candidate-ledger.jsonl": "sha256:eba0881d829a37bf97d8639eb0d4b717447437db9576a073ce278d88f212b201",
     "03-processing/2020-margolin-wwi/candidate-ledger.jsonl": "sha256:d43d6cee03bc3fca054844a55874b9c2523bfd7a62a6303f8de1daf0eee78636",
     "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
   },
   "source_counts": {
+    "03-processing/2020-margolin-africa/candidate-ledger.jsonl": 32,
     "03-processing/2020-margolin-art-nouveau/candidate-ledger.jsonl": 50,
     "03-processing/2020-margolin-arts-and-crafts/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-asia-africa-americas/candidate-ledger.jsonl": 27,
     "03-processing/2020-margolin-asia-africa-preindustrial/candidate-ledger.jsonl": 24,
+    "03-processing/2020-margolin-asia-china-siam/candidate-ledger.jsonl": 34,
+    "03-processing/2020-margolin-asia-india-burma/candidate-ledger.jsonl": 33,
+    "03-processing/2020-margolin-asia-japan/candidate-ledger.jsonl": 36,
     "03-processing/2020-margolin-avant-garde/candidate-ledger.jsonl": 26,
+    "03-processing/2020-margolin-britain/candidate-ledger.jsonl": 63,
     "03-processing/2020-margolin-canada-australia-new-zealand/candidate-ledger.jsonl": 22,
+    "03-processing/2020-margolin-central-eastern-europe/candidate-ledger.jsonl": 45,
     "03-processing/2020-margolin-classical-early-byzantine/candidate-ledger.jsonl": 28,
+    "03-processing/2020-margolin-commonwealth-canada-australia-nz/candidate-ledger.jsonl": 46,
     "03-processing/2020-margolin-cultural-crossroads/candidate-ledger.jsonl": 30,
     "03-processing/2020-margolin-early-civilizations/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-early-industrialization/candidate-ledger.jsonl": 29,
     "03-processing/2020-margolin-exhibition-era-britain/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-exhibition-era-europe/candidate-ledger.jsonl": 33,
+    "03-processing/2020-margolin-france/candidate-ledger.jsonl": 27,
     "03-processing/2020-margolin-industrial-revolution/candidate-ledger.jsonl": 44,
+    "03-processing/2020-margolin-italy-germany-ussr-portugal/candidate-ledger.jsonl": 37,
+    "03-processing/2020-margolin-latin-america-chile-argentina/candidate-ledger.jsonl": 31,
+    "03-processing/2020-margolin-latin-america-cuba-mexico-brazil/candidate-ledger.jsonl": 38,
     "03-processing/2020-margolin-medieval-europe-islam/candidate-ledger.jsonl": 29,
     "03-processing/2020-margolin-modern-design/candidate-ledger.jsonl": 29,
+    "03-processing/2020-margolin-near-middle-east/candidate-ledger.jsonl": 37,
     "03-processing/2020-margolin-prehistory/candidate-ledger.jsonl": 20,
     "03-processing/2020-margolin-renaissance-ottoman/candidate-ledger.jsonl": 41,
+    "03-processing/2020-margolin-scandinavia/candidate-ledger.jsonl": 75,
+    "03-processing/2020-margolin-soviet-union/candidate-ledger.jsonl": 33,
     "03-processing/2020-margolin-united-states/candidate-ledger.jsonl": 33,
+    "03-processing/2020-margolin-weimar-germany/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-wwi/candidate-ledger.jsonl": 12,
     "04-knowledge/quality/relation-candidates.yml": 0
   },
   "candidate_transition_source_counts": {},
   "applied_candidate_transition_counts": {},
   "candidate_counts": {
-    "total": 579,
+    "total": 1180,
     "by_origin_type": {
-      "source": 579
+      "source": 1180
     },
     "by_candidate_type": {
-      "unit": 579
+      "unit": 1180
     },
     "by_state": {
-      "applied": 360,
-      "deferred": 185,
-      "no_delta": 31,
+      "applied": 662,
+      "deferred": 398,
+      "no_delta": 117,
       "rejected": 3
     },
     "by_lifecycle_class": {
-      "active": 185,
-      "terminal": 394
+      "active": 398,
+      "terminal": 782
     }
   },
   "actionable_candidate_counts": {
-    "total": 185,
+    "total": 398,
     "by_origin_type": {
-      "source": 185
+      "source": 398
     },
     "by_candidate_type": {
-      "unit": 185
+      "unit": 398
     },
     "by_state": {
-      "deferred": 185
+      "deferred": 398
     }
   },
   "legacy_projection_normalizations": {
-    "decision_applied_to_approved": 360
+    "decision_applied_to_approved": 633
   },
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:c6b614b47d6353153769ad796b134ba870e8678cc2ccd3f69391b7e9df0b84cd"
+    "06-runtime/state/candidate-index.jsonl": "sha256:0f6af45b8cf6683b7373f684b1686953bef16753f42590aa83fe507324ebb523"
   }
 }

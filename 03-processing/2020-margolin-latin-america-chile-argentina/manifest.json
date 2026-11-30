@@ -1,0 +1,119 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-latin-america-chile-argentina",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md",
+      "sha256": "sha256:3fe462115405d9e893ed4a0ea523751c59df93db7735f977300276e705c011db",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/content_list.json",
+      "sha256": "sha256:603103d23416446a3ea8814ea7ca3efe5fa141ed58bb8abf1c237b1ca6fbdf91",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/content_list_v2.json",
+      "sha256": "sha256:a3d9ae98e098f77eeb875cca1f423c8fd826c3f26a358b9d2ecbad358ada37aa",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/4691e47e6413640f8a9413fe3f560f5e6a2e89d888af61d84b5658416aff8685.jpg",
+      "sha256": "sha256:44251418ded7a7d94f2e87afbc18a190adeef00a6058a243845f2c78f30b0b76",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/7ae9a0c70fcbd50a0e1e8ef4f1de66055afc43fedebe9b9118793a49338e8d5a.jpg",
+      "sha256": "sha256:f2ce76e0a3e38a7a847127b8bc8983451967755be63c48715c3c425d011b9d39",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/81a124a7a5bcd4c894f923056f768ba344a1e9451b65831780e7eba20c2cfab8.jpg",
+      "sha256": "sha256:36195c9e812bf954f6463bba33b672a45ec495740778889cb56175f4993c55d9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/8786389ce323a178c34e1194a31966f9a5f16fb444a14a766fb5d075c839ba79.jpg",
+      "sha256": "sha256:4992cb9f91b328808ffd5f440b2f1c3739c867779ef5660041474f427e9e56a4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/cc83473f8e157f489fad3e7825278b2f2537f2dd51ddc1792b24a8ddd0e56e87.jpg",
+      "sha256": "sha256:019f05469e6b7a40ba7652524b37e5be8d16dfe8649ae40b18957c08b8627643",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/d3f6b7881c6f6e20289ffd0fea622ff8872297050402caf6a033c4dc1ddf90eb.jpg",
+      "sha256": "sha256:8dc2771b44ee8158fca2573199e528da412089a57665a176bc6b96eaa7bdf98f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/images/e9df1cc69440736f6a37b11f3ffd2079b888c4c32ef3fd84396283b656a3c73b.jpg",
+      "sha256": "sha256:8318945d8d564e76a114f975ad1bdd2997a8d69e9570a9a5d0b4a1114cbd7eae",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/layout.json",
+      "sha256": "sha256:3ac78e586506a7ad54e8abe2223fa9d4420c3f682cfeb4c062fbec7231d468b3",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-chile-argentina/model.json",
+      "sha256": "sha256:c1d6289d85b9f1fb854f669c0d2e8208e6292cf0e1cb925387b69d1b57c5e6c3",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:1176a7f9543b9e3bcc2cf8e183b4c093e48d8b3744ed0b45dc31edfc05d8d8ee",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 34,
+    "source_blocks_reviewed": 34,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 557,
+    "scope_lines_reviewed": 557
+  },
+  "candidate_counts": {
+    "total": 31,
+    "applied": 18,
+    "deferred": 12,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:1176a7f9543b9e3bcc2cf8e183b4c093e48d8b3744ed0b45dc31edfc05d8d8ee",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md L1–L557、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e74c341cfe0b866e972be905500072001c16258461693b189c83e8a591d31d6f",
+    "semantic-units.jsonl": "sha256:a322719232ff87b4e58414bbd785a63c44f76af61b1f619f5cdcb4eae52197df",
+    "candidate-ledger.jsonl": "sha256:66b0599933a44b306cf8167477486e163fd2d0867042be23b6e041b0d7029fb9",
+    "summary.md": "sha256:a25edf0bd23f70657b798ba4e96b8a04543387cc37a5867736d1415e08f0fddc"
+  }
+}

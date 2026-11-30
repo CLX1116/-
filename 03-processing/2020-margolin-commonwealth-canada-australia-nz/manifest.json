@@ -1,0 +1,161 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-commonwealth-canada-australia-nz",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/ch31-commonwealth-canada-australia-nz.md",
+      "sha256": "sha256:64611040a8141f685e28d2ae9c21085145424f5469adda204661824059a6d0ed",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/content_list.json",
+      "sha256": "sha256:84cf845f89fcfb6463e951279bec2c3d132977e6843890e5ff3485a6b1668b42",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/content_list_v2.json",
+      "sha256": "sha256:5e8d2accbcfee9aa766775702439fbbaf624dcd86752f430aca6162b0f1c6e8a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/1aa5349fdc7dbe8e9c497d3cd7ec2cc85fe342b18ecfe258bdbfeb69d138ce29.jpg",
+      "sha256": "sha256:9625ab129e61f4981c824bdc5a8da94d643da4e6b968cd3929277a5323794a7a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/1d43160aa8782e9be1f50db6be09e5e3c748a6cac46eca8823717d7629d92fb9.jpg",
+      "sha256": "sha256:375633a68243544e76d66c592ea58e906314ffa147578e7ef22973f307ab3a8c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/4503101fe42415a3d783256cf82a1bf3596458c29eb48b62c2340ec42bb7aaf2.jpg",
+      "sha256": "sha256:b8be99041872abffd3248e470cbf2ed8029538f2cf1dfb09fe310a5f87826e33",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/78f7d387eba935906edf3097028f75c2497a310eb952af021c52d4b705343a5b.jpg",
+      "sha256": "sha256:6735c7481923b0cfeb1238475dbf64dadf96d9a75bd911e1fc21f46d1b8616c6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/7bb35d5390fce01270a4758ca6e5f7536b078786803981b5521dd3dfd0a0d096.jpg",
+      "sha256": "sha256:113b015d6697c0323c4610d52cb9757b8a553963e91bc10329de94721e45871e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/8a1099601a963c9e1cd343b171134b971fdf3c4815b975380a2c6267ec6c1c6a.jpg",
+      "sha256": "sha256:23388bde55a2ee66039f5152ef8ac84d47774a8cbfd902771d7f247b8654638d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/8d404c25ef26251820961ad29d33b9d285b3cc3f6b5fdf2c4b5625029a945c1b.jpg",
+      "sha256": "sha256:6e2d41aa934484b5079d5b78a75fdea17d6eb5a108290ad28fbdb5f54ddb278a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/9dd63f5b88c3dc512f5d72a481cfb848bc37203ed98a7dc92db5aadd6889b719.jpg",
+      "sha256": "sha256:36e75ed78d1957254a7a1c1cc476509c415200a3a8dcf36807cc17a88d98a766",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/ac1135220ed6fdeca72c8b0af301053b76eb929e11186dea1e6a7765ccf7b2ef.jpg",
+      "sha256": "sha256:528da0f5a2e8dbfaa428b5705e79c10db01187628ad2355d3bf5ee5812d5059b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/c4e865cbac410d2da4b8c830100f04f28ad0dbb6c6cb1304e05b9096569e513d.jpg",
+      "sha256": "sha256:053caf39523f8bbdc08bd3c58abaead9539e030fed88c99e3fbb89bd086ee042",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/c72bd348f170080ecb8aaf95917ccf8827792ff4395e68ec92a7d7245f0793c0.jpg",
+      "sha256": "sha256:23c80a57eec9653f63c003c6cfc23d3130772bc78486ffe827aca3f626cf5073",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/ec1481b7aa2c680f301e6ba432fbc78508ae1041ea8f048552500de3ea942c03.jpg",
+      "sha256": "sha256:c42525677491e34dc84a604625f5e6916d0cd28736045e623639ebcd4595c237",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/ec18ea076e314d379ced2d6e8362b2bca74ee955efd11bee72ea7c4703777de0.jpg",
+      "sha256": "sha256:d24db71368db8e9a31e851f2071e865e829b0f267fe895e75391d5fe1fdfac30",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/images/f5e7ce823599f6c877eb89cbd4d040b90f42af3cffe8f3d8b0e7c9da39432cb1.jpg",
+      "sha256": "sha256:017785b6defa51a9823553eac45c0ad3a286e165fb7eb85efd73e318a276041f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/layout.json",
+      "sha256": "sha256:b825a6e265b5e7d019bf05203918de5d49bcb7ddf5270e3f137b452858750bf5",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-commonwealth-canada-australia-nz/model.json",
+      "sha256": "sha256:3d52fa0041cab8fdce21e84583583ede547830893837633901f354da05171569",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:12e83756a36bac0e00ef4565af265c816664df488b444f0f6c9a74611bd6bca7",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-commonwealth-canada-australia-nz/ch31-commonwealth-canada-australia-nz.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 35,
+    "source_blocks_reviewed": 35,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 894,
+    "scope_lines_reviewed": 894
+  },
+  "candidate_counts": {
+    "total": 46,
+    "applied": 20,
+    "deferred": 18,
+    "no_delta": 8
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:12e83756a36bac0e00ef4565af265c816664df488b444f0f6c9a74611bd6bca7",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-commonwealth-canada-australia-nz/ch31-commonwealth-canada-australia-nz.md L1–L894、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:bcb63d42e01ea1498345055433a43e8dafa622dd97253bd4e1051f36cbe86b8a",
+    "semantic-units.jsonl": "sha256:459be655429392582f80e3ddb9d480e0cd04302f0bca76073c85cb9d529034be",
+    "candidate-ledger.jsonl": "sha256:4fa911557eaa5b19ff1db2febfb53c6c573ce3807e33bc0830ecb21eb8befea0",
+    "summary.md": "sha256:00e8952f29608e5705f2a8244d833f3cf31abdb9d874346bd358b88876d70ddc"
+  }
+}

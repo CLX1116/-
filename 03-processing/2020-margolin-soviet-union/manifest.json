@@ -1,0 +1,191 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-soviet-union",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-soviet-union/ch20-soviet-union.md",
+      "sha256": "sha256:8bd83647f865c0dd04765744704ec7f0b7b573228e32a36a334eae67c19eee7d",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/content_list.json",
+      "sha256": "sha256:f01f47e66310020e73eddb72622d06a4ed8d8ca88e1d741077fad91579e39e25",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/content_list_v2.json",
+      "sha256": "sha256:1dd990f32e028476c559a7a68dbb336b1ff65314c499fe602c1d40335655996f",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/01c554bcae7d0dec888c5965b539b1f8e6bac6b6dd916e44eff88c5aed666d60.jpg",
+      "sha256": "sha256:4e6ea37794597b8adf57761e49224c223467059bbee913c65cbc14fe1edf4a7b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/20a3102a8720c2a1a3c44e6b60edd082de12630767332e969f3940a9acf5bc22.jpg",
+      "sha256": "sha256:ad59a0d5ec022914844810faeae7381faa1f7d1134530ca77c760a1e01f54edb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/3cd0559861b75445d627b35c7f89cdfeee34662b98fc4b3bd630e75cc6d950c8.jpg",
+      "sha256": "sha256:ac6aeb2720e4d3ed144a3f080171dd862d79061c11321950feecc9cb6ac228ee",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/526876e6b3ac40951f8fb74e3315fda42fdbd426e246d709c456c475f0a4be32.jpg",
+      "sha256": "sha256:669ae932295ed3ec637c25fa229a71d6773adbbe2d1eeb06894c04b062cb9cc7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/5a6159de340e2cb727b6c910add360ab0db39537b861040eacf30da557df9c29.jpg",
+      "sha256": "sha256:5b9c9e8bea6eca369ebb9f9efb16d762fe364e6a9e3e883fd20f468638bd1ff8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/6b4175011b6c2918bd9de61aeabfc59d2bf31c94c2f3ae8bc5c5aad5b0255cdf.jpg",
+      "sha256": "sha256:f2641c40f769ae81ae2fe78fef34d533a27a0504c54ff920fe1f43d77013d644",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/76f9ed4bcd1119675e0d2868a08d9b8d34b1fc861b3db2015163f612635586a2.jpg",
+      "sha256": "sha256:9e93da4db8a852dcb848586cf487b4479e1bb7a78e3dfca9384e7a2ad6dd0893",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/9b2fbbec23746e594b5c4710cf2674bdcafd89b24ada76c189788fae518bb774.jpg",
+      "sha256": "sha256:7d3a27397c0073644868ecf76616755622e00c710f6a8469b88d2e7c02ee1220",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/9e3027d1aae229000ad72197a924916ece7199cc676204466777333409b83652.jpg",
+      "sha256": "sha256:ef05d4279ae4791aa67c82d40a1cf387db07d19dc7a43e4b45946ce8d3140368",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/a9daf9481f391d4ef91c97c0921132a9503f068fa73afe1a95eb9cd82df137c0.jpg",
+      "sha256": "sha256:f5406e7eafff52032507f9ccd031e79200b146ea91461f5ff7becbfb83adcbb9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/abf1076fac3929f50f4133eace035d53414b05f358e3c08051fd14122d68307b.jpg",
+      "sha256": "sha256:e3560e4cd36109950a96a2380b17022919fc30baf087d3d2483b4df93cc5981c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/b69c196112c9508d205384abe6216c62d45d2508d01ec0f98134fd7715899351.jpg",
+      "sha256": "sha256:ffd492639d5a6c3af3ada2fb35509f6a58b2c0a0cad022dfcf7eeed52f89f580",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/cf4c981679f50abe74779966ace682d8524bc7fc7f0b9661a2edfa3dc6402011.jpg",
+      "sha256": "sha256:b7604eb4faecefa208e5c4ec8ce4d157c4ebcabc5199703fde236980652f7da1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/d59f0492292b4cfcf3c19f27a5aa6f07c3374a8ec5274d5c944c04fad6b2e343.jpg",
+      "sha256": "sha256:5e060c0d95b1fd99f010f377c6ae69db7b9ebda3d6a4e8087792edce041441b9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/e1c3e7d87740e5aef5f3b19ac423312940cabac597e090b81b34a1de573d2ae0.jpg",
+      "sha256": "sha256:e9fb57eb8810a81042b6e2b23986850573a487796c07e4be31ec4d2960fb999a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/e59239f03d21eedf321a44701bac4925c3db9cbe83ecc1a63f9017d6828d41f1.jpg",
+      "sha256": "sha256:008ced9c14500f7ae665864547ea689b9660e50413266d99abaebdc94b761e63",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/f9f566540dffcf02356b778449a98a5ea72d92da08e8c6b1284a7417958a4a2e.jpg",
+      "sha256": "sha256:2f96e672b900a692eb931290d7f968e1cb8c1feb0dd1a91069692053f729fed2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/fb7210993ca5042db208dfa31d9aaba01d3054b38173854ad3710698fe4fb69b.jpg",
+      "sha256": "sha256:2a34758627761e6ebea37df7e3bb4618114b8cabb58c9278a7d20a13f22ddd5f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/images/fb8875dc76586c670f7eb11a53e477d1fc57ceaea8c33d2f66115042b8cf3793.jpg",
+      "sha256": "sha256:f08f4d431dd7c7408dc47efcfe133a73d6d157791a72d57b604a6d076244fa45",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/layout.json",
+      "sha256": "sha256:6ed35db02cf13ba6becd1a05e927cf70a55ba8ef52be4620cbf01da89f2ca95d",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-soviet-union/model.json",
+      "sha256": "sha256:11577df3f2b66f1423482398917e0256773df790c5420c3c4c00c996aea933a6",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:997309731765f52be61f379f2fc5a6aaab1f4e21d59efec933a9fea4840ed4f5",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-soviet-union/ch20-soviet-union.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 51,
+    "source_blocks_reviewed": 51,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 419,
+    "scope_lines_reviewed": 419
+  },
+  "candidate_counts": {
+    "total": 33,
+    "applied": 18,
+    "deferred": 12,
+    "no_delta": 3
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:997309731765f52be61f379f2fc5a6aaab1f4e21d59efec933a9fea4840ed4f5",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-soviet-union/ch20-soviet-union.md L1–L419、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e3397a3b088f327fde3b441fa5711383c117264b809ecadcb6d78aeac280314a",
+    "semantic-units.jsonl": "sha256:2273a1d361ccad27118fda965a28137ee4a023c63fe23e1f38fd49d5fbb613af",
+    "candidate-ledger.jsonl": "sha256:82638fff30ab15a0c94495f824030fb61d80932fb43b010cdc0e64582df6fdd8",
+    "summary.md": "sha256:3863af783c6dd36a5e61e630f1ebb2b66d999bb018452b6349629b6ef06eca65"
+  }
+}

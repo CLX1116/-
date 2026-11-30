@@ -1,0 +1,137 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-asia-india-burma",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/ch34-asia-india-burma.md",
+      "sha256": "sha256:847a0417c8bdfd236c30a06ae18072a44857c5d6a347c12251d9d0753ca9b06b",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/content_list.json",
+      "sha256": "sha256:b6413119cf10c4991add3d854187368f7519df060a898b857f6a9e71fb999f3a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/content_list_v2.json",
+      "sha256": "sha256:ea75c1539bbee2cb6f831ea7707700969985bf10fff87b23b552996eaf400856",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/2cd58f44b636af958b8c55d19819314799417b63df8675adb6124015e01c070e.jpg",
+      "sha256": "sha256:b95eef9d15412d5d084d267a99d041eed08da2b60851b28562aaa9c64f6ed232",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/8f83296c87b31a56711981a0a7d61d419fa8eb21b1ff3bce4d15387d5bd865b9.jpg",
+      "sha256": "sha256:d9ea0f03c922b88c49a7db08e0a42fa0f69bd74cb59b811a641777662176de39",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/94ced439ba854407c5bd9229abcadf2dda1d378f53d265ee36b057c0e80e83e6.jpg",
+      "sha256": "sha256:a10fde8731c4d902060e332134976b44c8c4ea04ca7b5b1ae3a222aa5cbb8038",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/9cf2c545a5104d4944e8716dd4f4576fe6ffbfebd1a932c734946da8751c2a0c.jpg",
+      "sha256": "sha256:8f808bceebe717546f64d82836bb823cb34676a2a64684c29660e09095a3a714",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/ccf13cc2ce883ca491c18b6c264c66ae8d619507e1ee004b8c01d7d0259bba5d.jpg",
+      "sha256": "sha256:975e6bee2f372ccda45e771cc671eeee481ead8dfee6d43fc5d8bdcfcf0e3591",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/d2f7e1a285009c70ba5ae99de27df2e08d9e6cb2e87a325b3bbd9cac98750ddf.jpg",
+      "sha256": "sha256:2eaecf2c0278a209ce16048b5c2e6d657717e21502b48ac8d0d050110ef48e38",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/d9b4d6c95697b904b56b0117531bf833dbd8065e2bd8c8600810edf53f978285.jpg",
+      "sha256": "sha256:32582692aaeaafa5b12c65e938e3e810b6d36b40a3bd72d9f895dca9a9cc997e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/effcea1f179d77c06a3afffe8fda9d6a8eba0cc7f21da8665716c9c994ecc82b.jpg",
+      "sha256": "sha256:721d918a428b73a5fe28f6902c479ce69ce52a4b1f6f5d96ef85eb2f63cc61a1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/f0315369632ed7ba686aa717d65c67642fe965b464b63671e159dd93c62c0d28.jpg",
+      "sha256": "sha256:743650bfc13de3bb009c20d31711e7ad6767871067fc8b63fbe71960265ece83",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/images/fb716225699ddb4b4b190ba4d9428e906d9f942e013d45b7a80771dcd1391776.jpg",
+      "sha256": "sha256:7e2f4a04cbb930573c7e554d115497c8aae25bbf8b93ed590d802ac8d729b91e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/layout.json",
+      "sha256": "sha256:2a34c46661a0cda734c96cb0b0e05c3efe577df0ebf1f46604b0c01a0f486381",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-india-burma/model.json",
+      "sha256": "sha256:59ae35daf36db88324b1080d69d4ded1a3a3ec3261287af7a30e45a5b120966b",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:9f5cae9af540bd506fd941b6565a3ec1fbf45995990dd3b12f8db0971b0bad5c",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-asia-india-burma/ch34-asia-india-burma.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 33,
+    "source_blocks_reviewed": 33,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 416,
+    "scope_lines_reviewed": 416
+  },
+  "candidate_counts": {
+    "total": 33,
+    "applied": 16,
+    "deferred": 9,
+    "no_delta": 8
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:9f5cae9af540bd506fd941b6565a3ec1fbf45995990dd3b12f8db0971b0bad5c",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-india-burma/ch34-asia-india-burma.md L1–L416、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:90c4dbbc95d558256d90ed2ea31fd8fe6c000e6c3cb42f3755d8436428d90a19",
+    "semantic-units.jsonl": "sha256:edbdbee7afc1d639fcf329bb787038ad9e9ad488c7351b6ddec4946045b0ef71",
+    "candidate-ledger.jsonl": "sha256:780577d502a85c2623c44d56ff85015a5d337f4497af5ffb7af0cfd35a3b8e8b",
+    "summary.md": "sha256:27f049b7123a6cb14888b69cbc947a7024d53dd566f1b4f7090b9721e81a106d"
+  }
+}

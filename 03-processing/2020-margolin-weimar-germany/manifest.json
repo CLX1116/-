@@ -1,0 +1,251 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-weimar-germany",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/ch21-weimar-germany.md",
+      "sha256": "sha256:08ee0ed7ad052a261b48e132a75bc4eae2c67b856c068e20cb8b100aeb669c65",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/content_list.json",
+      "sha256": "sha256:f9fb37157f7824d1bc1f8b9fbdfa46de0c3303bdf1a7406ec4dd65ea3cffd0a0",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/content_list_v2.json",
+      "sha256": "sha256:4a036f64267666d68ed41cb60f3464396cdc0664a71a41c55c296156d9b4978a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/04d2ba94fedfc029706044192e2f983b3edf057964ad4878c2545c438ed18ff1.jpg",
+      "sha256": "sha256:d3e168e0a160d6caccb36a12e0a25a976fe3fb95fcbd099ec08af467dcefe3fd",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/054f78008a27f7509e3948dd8785db3ea0852f50b8018d6a2b7239928bb0f1a3.jpg",
+      "sha256": "sha256:cd49cb5d1212ffa06cd0d504b011e1595b3196aa1fa30339e56efec51a11d241",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/05919fdd54eaee71a7361abca48718fa69f7bfb60b4febafc7e4282f8ef21fac.jpg",
+      "sha256": "sha256:015d3aba2fe004d7769fddb3a6c87359e4845ceaa50e081b8016d7f4a529ed91",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/0ab442699b7ee15462d7dfdec5dfb32882ca0e11423d1af6b06d4f40d84de931.jpg",
+      "sha256": "sha256:9ac2a7cd3d0e6c121c6280778a8b0b09ff28e906093a443abf15d06ecc80048c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/0c64ae04632a475bf229d31839e81bcf459239a2d737d981ace8befa43927ac3.jpg",
+      "sha256": "sha256:3204d07e8821982b730d3ee39566bf834d1b237c0cba5bd3c9f43c9864d66ae5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/1503f426eb5b3160972a43421a74c23f8233b3e0c8070d0ea067e0d3de4324be.jpg",
+      "sha256": "sha256:7cbe6e1452cfd125d7eed44c8cb97423b655b62c81b9290f3084c5192e250ba0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/174f4e59d7c3e8467933c86cee17ddd76722be03a350b3f37421a8d16a925b7c.jpg",
+      "sha256": "sha256:06fb2721e914919ae3e21a59d337c370d00152cca2623f3ee0bd0b6e98e6980f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/3dc6cc6c776d81d56ac85c8ba99592f7a4993c59ebbea9e102051a37d0f1d34e.jpg",
+      "sha256": "sha256:1a7bd3db28d193a8619a972747cf5de8b8a8606732453f67818243c644b1ee26",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/3ed2bc2789b58cbb22e53e06b276a5a916c55cdccf6b1048247144be937cfd6c.jpg",
+      "sha256": "sha256:d3d388d673e507d273a2fa5f61153409132277b19d0549819a7326e04feb93e2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/5b74f565a431b08c242704c5db55d7fb5ca840d32fcbb894d78dd66dd3352789.jpg",
+      "sha256": "sha256:8e0f20578894252978a4bc4ac8a729258a40863bba6f22648886c7fc19e9b360",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/6023d5b4e2931f219d73b6e17f56380d8ce24820c9dfed917ee3f900b38dcfaf.jpg",
+      "sha256": "sha256:c6173b4a1b3e03daf52e41f70892acbdaf4710939648e73368c5030fe309cb9d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/683f1fc52551dc813848b553fef3bd70b6d704576fd83bfe967d8e522086d781.jpg",
+      "sha256": "sha256:97c23b3454246a037af26079107207b2a3c8e7edf513b014404310ebfd963291",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/6c7e7a16fbc2f141a3ed60572cc5d92ec7d914e60a8e44a11b09abc6bb1f8037.jpg",
+      "sha256": "sha256:98f110233ba14a5c143411a7f057bc667e98fb90f5fb63754b90b87f5eb19896",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/7f590bd2b05fe039dedcb63af2338121394a9b42b2d846c2a33359740e9ad9f4.jpg",
+      "sha256": "sha256:079652fb1370856e3da746293bf6167494658f5ab613f498e218cb282656dc3f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/83bf81f1a974c4a61e01fc3e79d1fcde4bb381103bb6e428cde97c7c052f44dc.jpg",
+      "sha256": "sha256:c1added0cb3bc304a2e0a6abf8a23ee8b158bacbc19c4e06abf3051bbd0f98f1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/8cd2ba14b6720a0bf64ef2c5a1db9e25e8fb1fecea14bc118b8f9d564737b88c.jpg",
+      "sha256": "sha256:ed2b4c01ff8b618bd81391a3492a4ffd6f8c0b8e1209bed62907ae3df931c7a6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/8daa6593a21cdb45455a7b26b95ed3a03d0a2fcf40652721537e9eb33a5cc7c2.jpg",
+      "sha256": "sha256:f21802eb86f8d6418567d999ce485b42553572169f7ff0b4328f0cbdad8a4e13",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/917081e2271ac43a0fec5518689ec70f230c16121a65af20e4562dcc11f431b5.jpg",
+      "sha256": "sha256:417a3af2684bc48701087c9737929f7ecf17ddd84277b20985fc4f0e84995b01",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/a727d62a12a2344fcbd9627508d155e93d7dd0ad9f44fe5cb1d9ea14cf7f0aee.jpg",
+      "sha256": "sha256:c258491148212908b1efd852bff91151eced46432cf94f409a0cd48bbd775b7a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/ab2d8bee9a8345911e7ae1fb71c8f22704cedf64eb3492de9e5db106f005db1f.jpg",
+      "sha256": "sha256:09248e6bf03787f76ea54a211bb952b142bd5ffe2c8e489c1d40bf69cb530222",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/b4359ce0d0e036e2a8ed8f7c7b19110df024353ca4ef7b993c34c1e889f4db43.jpg",
+      "sha256": "sha256:319387af827728f11dd22e95ca46a56a227986da2a2dc423b8d98f7b52184b35",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/d5ed071c1e7814c583c20baaf1fb95c7df8d34721865e611fbff354c68ee36ac.jpg",
+      "sha256": "sha256:b57357ebc2588aa8cf4d2c04765e758f39b7d0e19ff16d9fe55892ce5fdfc1e8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/f06219367ed5ae7e965b71f67a0c0c73e08c95c8b188e8bd9bf937b8cee841d6.jpg",
+      "sha256": "sha256:9ca9ed7653be514d6b4ca60d868085237cdd10b59272553307dc1140573460ee",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/f2fed7bd519d5330d84d23823114719c9be73d4125f2383a96f63f346dd55990.jpg",
+      "sha256": "sha256:24ede346bbcf52bed88a484e6a2997c6e3514c2845c1d9c685dce7986ef9d29d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/f3a19a4e7c4e83fc00b9fdc17ffecedfe9f06112c7cd887ee9f4bd222b9a8484.jpg",
+      "sha256": "sha256:d021a9a2ba09a22dd1f078813e5b5cfa7c60ce763de28c11af8be747e7e09ded",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/f462b0abf28b0e4b6fce8a8cea9b6e80a87e9721df8a470c53b02604e1ed4e40.jpg",
+      "sha256": "sha256:be01f47b30a9dcb2e7740d30f3b53a67a9e39c4fc78fb77b998ad914178cc4cf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/f653c59ba79e73a6f2c0c52d412e959993271b163737dc4a95afa0152ad8b70f.jpg",
+      "sha256": "sha256:779130bdea7e59e6ea5dba1d9546fdfd527332ec83ca62a109ceebe14b8cd4a8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/fd9ab17f65f24baededa28e500b1e1fdb71e9bf2426b94761a5adc398b98e364.jpg",
+      "sha256": "sha256:8636209b28ccd68970b8dd95dee3e8390246e359dd58ffa886042b33de85122e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/images/ff03a14e109c329a02ed7143e8fa14f4c2d8e4fc0b62ef771faff8c64e9514dc.jpg",
+      "sha256": "sha256:77b12abd11f0a69096131620a39102d4907eb54dad7f6131ac3aa55e0b78e048",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/layout.json",
+      "sha256": "sha256:e04516aff72f284071a6b71dd6427ce2a9a36bc4dc5fe3843098917f7ffe51af",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-weimar-germany/model.json",
+      "sha256": "sha256:7de472db8b254502880e696b71af1855fca5052edb79a4de77ce2ee20fdfba85",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:737694341a7cc9d201a203876ae5fced3b8a51bb185ec3271a2e9067fddd3897",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-weimar-germany/ch21-weimar-germany.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 67,
+    "source_blocks_reviewed": 67,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 588,
+    "scope_lines_reviewed": 588
+  },
+  "candidate_counts": {
+    "total": 34,
+    "applied": 19,
+    "deferred": 6,
+    "no_delta": 9
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:737694341a7cc9d201a203876ae5fced3b8a51bb185ec3271a2e9067fddd3897",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-weimar-germany/ch21-weimar-germany.md L1–L588、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:6096f40a87b7c1a6c0d7f60007ed95267585e3442d7b4069958024fea75f9248",
+    "semantic-units.jsonl": "sha256:d1f0db0faab2db218113c138f4907989fed4b15d1bf65cea8a3f2e2c15bcd0b2",
+    "candidate-ledger.jsonl": "sha256:eba0881d829a37bf97d8639eb0d4b717447437db9576a073ce278d88f212b201",
+    "summary.md": "sha256:3c130f279e03450bd11f52b35d84135117f01311768912f7998d5ef62562ff18"
+  }
+}

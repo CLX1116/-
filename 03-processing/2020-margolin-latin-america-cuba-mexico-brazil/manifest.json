@@ -1,0 +1,185 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-latin-america-cuba-mexico-brazil",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md",
+      "sha256": "sha256:779931550bb21d202d8a366dfe9c70d97a6ed4fc8b05370cefaf40be4dc7181a",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/content_list.json",
+      "sha256": "sha256:f3983991835871c66781e02116aacdb2c3d41242fffd23307aa02bbe8bfb74ac",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/content_list_v2.json",
+      "sha256": "sha256:3d3fdc8d769cf1cce86e6c168d4125b86030c78c776f890bc34597d2a182da1b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/019064447601aa1f1acc05537dc431ee5c15b6994dc7817613bf2726fc9721b0.jpg",
+      "sha256": "sha256:38b8d61826ee4afd38c78f1aba2d1adccb09d07720b88849c308f7dcc5f34bf3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/02840f48b1ef4f45a68ec0839e2755a14952ee61634dbe0f12e9f5147222bba1.jpg",
+      "sha256": "sha256:5cdc4e0a3a2cf68d1ae278ec4a143e5f8222454170bed471acbdc960abd4212a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/1245166b9a2e05b7fac63f000781642b3c8d8ec5f054ef786a31b43ffca91741.jpg",
+      "sha256": "sha256:0d4afbdedfddbe02f037d9011c5e4151e5ccf661ac8bdaa1bde440030ab00f63",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/2f3275801a35564f4b18ae1a74c65092b4d2f8b8606d2f544fbe69e4a659a26b.jpg",
+      "sha256": "sha256:f7a306da7c1e0a7ba384c989934b62d64f9fdf1b022faf8c2140331e6bbd6a52",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/42b2f6f63b9916dcc7478e8313a19f7fcd87cb0434647c0223d671c942c26ba9.jpg",
+      "sha256": "sha256:7916cce68cfeb8f7d620b9e822418bbb1bdeda6f45cb48fe768354cb31592539",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/4380ea7b62f00940b9781d7a8bfec22fa594efb0cd95eebdf4fd1edc18371e46.jpg",
+      "sha256": "sha256:fbb7cbd6ec279e0fcf6250088df970a8f0fd159e535489051be0a8a9bf1ae93f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/59ed28f52b9636227225ed07bf173e8172413844fb27a75454d17ca92af3ae08.jpg",
+      "sha256": "sha256:0350d20d6b95c30701f765b935017cc6a6abc8e18d40a1b456ac65f3fdcedf91",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/602fda44160e84817ea1ef533506414f940b6177dc1d42a6c839344c69fb9cb9.jpg",
+      "sha256": "sha256:8c7b49c59530d90f473cb93092d3aae8a2f6868616ffde54e7458290cb454d14",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/61b4d0408e467286b9649cfe378b113b825322f5e3025dbcba75c77709953dbd.jpg",
+      "sha256": "sha256:a4003a520207b7bee5c8692153c34a144a231ece51ff6aef08d7a758980573f1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/67d3f18ab2392d7b4474bfa66fc58a7bab665276d84e62fba34e5c2aa5ad5374.jpg",
+      "sha256": "sha256:fadc9437f4bbe2f7d3613c5f51cfbd2b5f54a88f6162f0bd5286e9571fb0505c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/747a4f093e108e88bb9281a0876ee12778fe1fd0f69e978ab0db8c4e4ff00c53.jpg",
+      "sha256": "sha256:f40537889d5dfb94172225f040314ef17e0b8905f82cee04386f35519fa6a8c9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/7f4354a5bd8c9d61e1c87428cabe83ed62034c5ef8170a70ac4b13b9f534bc64.jpg",
+      "sha256": "sha256:07f6c8a14adad56590f8875235121c400c41e4d763e5885dae9600d626e49dcb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/8251bb70080fe1013116f4fe295ad09db883320cb06c2b2fa7e304cb43bd32a3.jpg",
+      "sha256": "sha256:9dcd10bb7e82ba3b11fe73f0137eb12dfbbe7e2e8effd8fc0f86ab627866b66a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/89f058f051b030e65acd285a06d00d66f0bb0ae5a79b9424e22d05c599528834.jpg",
+      "sha256": "sha256:9faeaf77e64cdbe317fb1194c6aa3316796404a2fc6cb69a8f8b86d450e4f61f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/90c2559b9cc9edf085f9d5d3dc0c7f27de832eb8625875b2db532801fbd561a3.jpg",
+      "sha256": "sha256:e10c75570b6fe863f7411f459c86e6c1425904fa6828db51e482f06256d0ca8d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/d1625b9369ae64ce2b18a2d1906389ad68fcc184480153f863f84e4ea13b6ff2.jpg",
+      "sha256": "sha256:cb6f887c407c4fa4a39223e3a5dc4228d86035990ba10e559d9e609b67bbeee5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/e2502313ab411c8e4d64c64fa4ef23277a72f8ded6fa55b3e4c986fe67fa2513.jpg",
+      "sha256": "sha256:8403bc9a5233c80fcccc0bc20b1c1a7d0e59ecfacd9c05bc1c1e1e04bad67a47",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/images/e584d38b7d0684b49acc5c9dd6a6e2eeb378e5069f85978f97873a40173000af.jpg",
+      "sha256": "sha256:f5ee5dbe0f2bc8b714c9e745e701aadbd815507bcac1c3823f5921829b0aef97",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/layout.json",
+      "sha256": "sha256:28c16b65593375accfaa68c64d6d6fcdc6d3b43ea6e8ef0cb031afa6014ea607",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/model.json",
+      "sha256": "sha256:de10861a7bc92b3d45545e628ed2d51ff44d7811ce56ff318e430fcb06a89a2d",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:11c81061393df03587336358c24e7c202f36749c7d81755e4217bc845cb2eecd",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 71,
+    "source_blocks_reviewed": 71,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 880,
+    "scope_lines_reviewed": 880
+  },
+  "candidate_counts": {
+    "total": 38,
+    "applied": 20,
+    "deferred": 12,
+    "no_delta": 6
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:11c81061393df03587336358c24e7c202f36749c7d81755e4217bc845cb2eecd",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md L1–L880、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:ba214047b1018255b1e9a372daa1ad7b8517e5971f914a2628521a2064f924fb",
+    "semantic-units.jsonl": "sha256:4a8c9f3cb1a10fdc916fdcf0e0e44a0cb74acf618a5189fd12857778fc097382",
+    "candidate-ledger.jsonl": "sha256:2a1c74b61152544bcd676aa308009d93220d033b24a969c9b6a6290babdb337d",
+    "summary.md": "sha256:cffc85fb436f86aa713ca45abebd605df98af3badfb8197d4975f5fbf0c43469"
+  }
+}

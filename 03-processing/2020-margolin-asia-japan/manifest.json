@@ -1,0 +1,161 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-asia-japan",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-asia-japan/ch36-asia-japan.md",
+      "sha256": "sha256:439aef4c13ed3f54555b187144eeee1ecdbfc0a00fa74b94e30986b5f24969b4",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/content_list.json",
+      "sha256": "sha256:0b67cad203f90e3e849a781f8f6b1b2e6708aa14101d35a5a504576729118de1",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/content_list_v2.json",
+      "sha256": "sha256:4386b34a449578d8543c79b19c0e1e1f8d8eb65fdef6f7fee27a93e157bdbc4a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/0ee9e0c9f8bff07382f419b4336587667d989a71b3fc9a357d4057b5b9185311.jpg",
+      "sha256": "sha256:20049e06b074b088fa655b43b5ee84a9c506d5e0074a64cde936ffbbed6bec42",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/1023098d9daabe99b1ff6e8a49b1916475f0797536cf1d52f5625af89f8e898e.jpg",
+      "sha256": "sha256:ab52b7a841931269771b2a4142158f089edcda338cd26ff957e5037961db4ae7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/3320fa0ea1f36fd1d660b787fb7ab3c4eecf7ba81d05bf500a13f9606aca749e.jpg",
+      "sha256": "sha256:e88dadbcef3824f7be7786bb641c4466c2811716b62ef49057115f1a2b3f98da",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/78726afe66316913d1652e61c4161d8d3a778ff00705c5e856fe5b15e6a29549.jpg",
+      "sha256": "sha256:c51e56df0da605f22022eae8fdc62e2f88af779bd99996215ed3a289c6fb00b5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/842b3ae550968e024d133c007153671d090f578c2989effa3c96de6c7d27d145.jpg",
+      "sha256": "sha256:4964a26b93419816392dafb9c0ebcaea3cb20c75b5c236b84bbd7f8334c02ae3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/8daad9c9eea9a4e30eb56605218e20ef0bbc05be377cc2fb0ebe461eaa5c1aed.jpg",
+      "sha256": "sha256:9a864ed2d3f2e5bc2ca6f112b07e8637fa22ba401f1fb2b9b7a858f0449f85c7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/acf281a29dfa20d79b976e76320924a2d4971793b0e44e2aec75c352c4da81a4.jpg",
+      "sha256": "sha256:dfc474bf4f4b05d112be22e0c821f743a9a03eee9d477a6817f0f36b3d1407c1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/af847fe5974e73c4489ce1215eec3093e2eef61667edafad9c0c8d43bd6735cd.jpg",
+      "sha256": "sha256:b781238689d262243512c2a319f949810cf11f7cfe0a31d1d40f08429129c431",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/b6a632072b32c26b9d19b8aae2eea0a5b31645680472313636d5e495666ea4b5.jpg",
+      "sha256": "sha256:52007ff3b645514770fd5e396c13d61cdfc3fa75f9e03d48f7bc275a244198f5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/b7a3af05e70900e47ddf45577ccd30cfa93ea77163ea26da39a2ac924ff55252.jpg",
+      "sha256": "sha256:ad5500b4137f85a04880165e9f7c42bd788c650963ee955476d439144d05cf6f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/db0716711c58d2106583fbeea98a6294a1c5f7928aeccdfc8a82ef63febf4d84.jpg",
+      "sha256": "sha256:9828e323aa9f2cc8a5ac8998abe5393bd2b4a54619357f73a9d3d759120bc0c0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/ddc6750579fff7ac041f286945fde0ae19a19f53047bb328f015637c4b54b010.jpg",
+      "sha256": "sha256:3ff67c31b0a2c638d4fdaf8bb46fd6755a47e9c6387772f50a463ec78362c09c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/e33c181d6ac7601603ad9b7677de30833156f5c1f14233a8c3701156c55e5e05.jpg",
+      "sha256": "sha256:41b375c0ee3ae10a7dc52a972ce6f2370b92edf2a707ce7dec5ef6d786e3365c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/images/faf5da2d36593ed65d54831c2912645aaaddcb160178e6397688fa15cb932cf8.jpg",
+      "sha256": "sha256:65fa1cc54b884724751e564cbefe398b0994a81dbdd3843b80d433849f0e7f07",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/layout.json",
+      "sha256": "sha256:5c0edd7480ecbf488d4fcfae342f01b558bc70e691d209ea933a49faff90f204",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-japan/model.json",
+      "sha256": "sha256:cacbc7627cf4cc47886c206a9e3363046d0722ab9f476b64905cad8d22a19f05",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:120addc51badd981200452e0f6b161edb514648388a445f29af6b39f8ba1639c",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-asia-japan/ch36-asia-japan.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 25,
+    "source_blocks_reviewed": 25,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 656,
+    "scope_lines_reviewed": 656
+  },
+  "candidate_counts": {
+    "total": 36,
+    "applied": 18,
+    "deferred": 15,
+    "no_delta": 3
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:120addc51badd981200452e0f6b161edb514648388a445f29af6b39f8ba1639c",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-japan/ch36-asia-japan.md L1–L656、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:0a64fb9fbd9375cbd863efc9b25f8cfb5038afe9d5de6ea6c95914e793f1c802",
+    "semantic-units.jsonl": "sha256:f6a2e7b3641d35d7ea180097dc66a227713ed3cd43f1224830d6c9fcfcbadfbc",
+    "candidate-ledger.jsonl": "sha256:093fc040d55656118449743ea51d8b38dfa258628e0d4c9293b25586273c9e82",
+    "summary.md": "sha256:39d8427914ddfab044a42df9da9dc0263c2a4331dd054d5c3694fb4f496d4c28"
+  }
+}

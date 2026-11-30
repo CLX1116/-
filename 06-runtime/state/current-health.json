@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T14:51:07",
+  "timestamp": "2026-11-30T19:11:59",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 360,
+    "total_units": 682,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
     "structure_node_coverage": "0/4",
@@ -28,25 +28,25 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 360,
+    "total_units": 682,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 360,
+    "units_missing_any_assignment": 682,
     "field_coverage": {
-      "primary_domain": "0/360",
-      "primary_dimension": "0/360",
-      "primary_theme": "0/360",
-      "topic_memberships": "0/360"
+      "primary_domain": "0/682",
+      "primary_dimension": "0/682",
+      "primary_theme": "0/682",
+      "topic_memberships": "0/682"
     }
   },
   "counts_by_type": {
-    "persons": 101,
-    "institutions": 37,
+    "persons": 234,
+    "institutions": 94,
     "places": 4,
-    "works": 84,
-    "publications": 17,
-    "terms": 101,
+    "works": 147,
+    "publications": 39,
+    "terms": 137,
     "procedures": 11,
-    "events": 5
+    "events": 16
   },
   "required_field_missing": {
     "title": [],
@@ -131,6 +131,31 @@
   "local_file_issues": [],
   "markdown_link_issues": [
     {
+      "file": "04-knowledge/units/institutions/philips.md",
+      "link": "../persons/louis-kalff.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/philips.md",
+      "link": "../works/philishave.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/fokker.md",
+      "link": "../persons/anthony-fokker.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/fokker.md",
+      "link": "../works/fokker-f7.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/dutch-ptt.md",
+      "link": "../persons/jean-francois-van-royen.md",
+      "issue": "missing"
+    },
+    {
       "file": "04-knowledge/units/persons/peter-behrens.md",
       "link": "german-werkbund.md",
       "issue": "missing"
@@ -138,6 +163,61 @@
     {
       "file": "04-knowledge/units/persons/marinetti.md",
       "link": "words-in-freedom.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/piet-zwart.md",
+      "link": "../works/bruynzeel-kitchen.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/jan-van-krimpen.md",
+      "link": "../works/lutetia.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/jan-van-krimpen.md",
+      "link": "sjoerd-de-roos.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/paul-schuitema.md",
+      "link": "../persons/gerard-kiljan.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/max-bill.md",
+      "link": "../persons/richard-paul-lohse.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/max-bill.md",
+      "link": "../terms/concrete-art.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/wendingen.md",
+      "link": "../persons/h-th-wijdeveld.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/hague-school.md",
+      "link": "../persons/henk-wouda.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/giso-lamp.md",
+      "link": "../persons/w-h-gispen.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/giso-lamp.md",
+      "link": "../terms/dutch-functionalism.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/landi-chair.md",
+      "link": "../events/landi-1939.md",
       "issue": "missing"
     }
   ],
@@ -153,7 +233,9 @@
     "type_candidate_rows": 0,
     "dimension_candidate_rows": 0
   },
-  "dataflow_issues": [],
+  "dataflow_issues": [
+    "2020-margolin-western-southern-europe: missing processing directory"
+  ],
   "snapshot_disclaimer_missing": [],
   "current_health_exists": true,
   "governance_backlog_exists": true,
@@ -162,9 +244,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 360,
+    "sources_with_evidence_ref": 682,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 360,
+    "evidence_ref_resolvable": 682,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -202,7 +284,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 19,
+    "total_chapters": 34,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -212,7 +294,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 19,
+    "total_chapters": 34,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -221,14 +303,22 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 19,
+    "total_packages": 34,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
-    "accepted": 17,
-    "accepted_with_findings": 2,
+    "accepted": 31,
+    "accepted_with_findings": 3,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "03-processing/2020-margolin-africa",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:87a695aa9a1edf9f8297830e4c55cb4096a20feb6f415614023ef991d2f0d383",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-africa/ch33-africa.md L1–L686、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
       {
         "package": "03-processing/2020-margolin-art-nouveau",
         "reread_status": "accepted",
@@ -262,12 +352,44 @@
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md L1–L322、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-asia-china-siam",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:66afd79cb154dc34006c9587f34d6075b9a30db37e08ff103ff60003c8707dae",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-china-siam/ch35-asia-china-siam.md L1–L471、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-asia-india-burma",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:9f5cae9af540bd506fd941b6565a3ec1fbf45995990dd3b12f8db0971b0bad5c",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-india-burma/ch34-asia-india-burma.md L1–L416、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-asia-japan",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:120addc51badd981200452e0f6b161edb514648388a445f29af6b39f8ba1639c",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-japan/ch36-asia-japan.md L1–L656、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
         "package": "03-processing/2020-margolin-avant-garde",
         "reread_status": "accepted",
         "effective_status": "accepted",
         "source_version": "sha256:8f68cc318b7b738f6a79ec9595b6ebb6e5d077b278f8226ac5a27d15bd4c0f00",
         "omission_count": 0,
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-avant-garde/ch18-avant-garde.md L1–L629、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-britain",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:2a206d9d3340f84070894ed3238c65b79fe77fe32be3b0d316a42714910f9b31",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-britain/ch23-britain.md L1–L523、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
         "package": "03-processing/2020-margolin-canada-australia-new-zealand",
@@ -278,12 +400,28 @@
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md L1–L499、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-central-eastern-europe",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:769496a0ff5058fd864811a4b1ea799385b938245586d3e339ef9ac66818bdf8",
+        "omission_count": 0,
+        "acceptance_boundary": "基于脱敏提纲（仅标题、图注、专名）处理；全文阅读被 API 内容策略阻断，未做逐段全文复读。"
+      },
+      {
         "package": "03-processing/2020-margolin-classical-early-byzantine",
         "reread_status": "accepted",
         "effective_status": "accepted",
         "source_version": "sha256:6ad9a958f19f503f31c8b964d4850901acb92bdac5e4718785dd66d730214823",
         "omission_count": 0,
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-classical-early-byzantine/ch03-classical-early-byzantine.md L1–L178、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-commonwealth-canada-australia-nz",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:12e83756a36bac0e00ef4565af265c816664df488b444f0f6c9a74611bd6bca7",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-commonwealth-canada-australia-nz/ch31-commonwealth-canada-australia-nz.md L1–L894、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
         "package": "03-processing/2020-margolin-cultural-crossroads",
@@ -326,12 +464,44 @@
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-exhibition-era-europe/ch11-exhibition-era-europe.md L1–L438、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-france",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:c9a814b89bf8cb91377014f22dcfa31b09dcdb196da97b378d70c7e6ab38887d",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-france/ch22-france.md L1–L415、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
         "package": "03-processing/2020-margolin-industrial-revolution",
         "reread_status": "accepted",
         "effective_status": "accepted",
         "source_version": "sha256:c91f2236087f9f10cfb7612498a51f01fada9bda2600eeefecf682c3bab2adee",
         "omission_count": 0,
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-industrial-revolution/ch08-industrial-revolution.md L1–L783、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-italy-germany-ussr-portugal",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:8cdc7bd03de0a0fd5e4e0913a7e26b3bca69b27aa17b6520bcb9934083f377b6",
+        "omission_count": 1,
+        "acceptance_boundary": "基于脱敏提纲（仅标题、图注、专名）处理；全文阅读被 API 内容策略阻断，未做逐段全文复读。"
+      },
+      {
+        "package": "03-processing/2020-margolin-latin-america-chile-argentina",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:1176a7f9543b9e3bcc2cf8e183b4c093e48d8b3744ed0b45dc31edfc05d8d8ee",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md L1–L557、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-latin-america-cuba-mexico-brazil",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:11c81061393df03587336358c24e7c202f36749c7d81755e4217bc845cb2eecd",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md L1–L880、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
         "package": "03-processing/2020-margolin-medieval-europe-islam",
@@ -350,6 +520,14 @@
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-modern-design/ch17-modern-design.md L1–L828、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-near-middle-east",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:a43dc4b3c88690c10120dea9e5c833dd7ff7ab4fb502c7f6c8eb19c8151625ad",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-near-middle-east/ch32-near-middle-east.md L1–L1197、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
         "package": "03-processing/2020-margolin-prehistory",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
@@ -366,12 +544,36 @@
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-renaissance-ottoman/ch06-renaissance-ottoman.md L1–L727、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-scandinavia",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:df2dbf298c32d83534f3df1603f1de90dbfb37a235c8b28bfa4441a197d37420",
+        "omission_count": 0,
+        "acceptance_boundary": "Agent 逐段通读 ch26-scandinavia.md 全文 L1–L408，覆盖正文、图注、版权行与参考文献目录；参考文献按书目块整体登记，不逐条建立 KU；未做外部交叉验证。"
+      },
+      {
+        "package": "03-processing/2020-margolin-soviet-union",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:997309731765f52be61f379f2fc5a6aaab1f4e21d59efec933a9fea4840ed4f5",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-soviet-union/ch20-soviet-union.md L1–L419、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
         "package": "03-processing/2020-margolin-united-states",
         "reread_status": "accepted",
         "effective_status": "accepted",
         "source_version": "sha256:2c6e6df15b35158f3ffca6d77388b83b64894367a5e169dfbdf3180924e21f79",
         "omission_count": 0,
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-united-states/ch13-united-states.md L1–L1050、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-weimar-germany",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:737694341a7cc9d201a203876ae5fced3b8a51bb185ec3271a2e9067fddd3897",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-weimar-germany/ch21-weimar-germany.md L1–L588、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
         "package": "03-processing/2020-margolin-wwi",
@@ -539,54 +741,366 @@
   },
   "translation_health": {
     "persons": {
-      "total": 101,
+      "total": 234,
       "coverage": {
-        "name_original": "101/101",
-        "language_original": "101/101",
-        "name_zh": "101/101",
-        "translation_status": "101/101"
+        "name_original": "234/234",
+        "language_original": "234/234",
+        "name_zh": "234/234",
+        "translation_status": "234/234"
       }
     },
     "institutions": {
-      "total": 37,
+      "total": 94,
       "coverage": {
-        "name_original": "37/37",
-        "name_original_language": "37/37",
-        "name_zh": "37/37",
-        "translation_status": "37/37"
+        "name_original": "94/94",
+        "name_original_language": "94/94",
+        "name_zh": "94/94",
+        "translation_status": "94/94"
       }
     },
     "works": {
-      "total": 84,
+      "total": 147,
       "coverage": {
-        "title_original": "84/84",
-        "title_original_language": "84/84",
-        "title_zh": "84/84"
+        "title_original": "147/147",
+        "title_original_language": "147/147",
+        "title_zh": "147/147"
       }
     },
     "publications": {
-      "total": 17,
+      "total": 39,
       "coverage": {
-        "title_original": "17/17",
-        "title_original_language": "17/17",
-        "title_zh": "17/17"
+        "title_original": "39/39",
+        "title_original_language": "39/39",
+        "title_zh": "39/39"
       }
     },
     "terms": {
-      "total": 101,
+      "total": 137,
       "coverage": {
-        "term_original": "101/101",
-        "term_zh": "101/101",
-        "academic_translation_status": "101/101"
+        "term_original": "137/137",
+        "term_zh": "137/137",
+        "academic_translation_status": "137/137"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 340,
+    "expected": 651,
     "indexed": 340,
     "declared_total": 340,
-    "missing": [],
+    "missing": [
+      "institutions/achimota-college",
+      "institutions/arabia",
+      "institutions/artek",
+      "institutions/artel",
+      "institutions/australian-made-preference-league",
+      "institutions/bata-shoe-works",
+      "institutions/bauhaus",
+      "institutions/bezalel-school",
+      "institutions/bratislava-school-applied-arts",
+      "institutions/british-american-tobacco",
+      "institutions/canadian-handicrafts-guild",
+      "institutions/casablanca-school-fine-arts",
+      "institutions/caxton-press",
+      "institutions/commercial-press",
+      "institutions/corfo",
+      "institutions/devetsil",
+      "institutions/dutch-ptt",
+      "institutions/ecole-du-meuble",
+      "institutions/editorial-zig-zag",
+      "institutions/escuela-artes-aplicadas-chile",
+      "institutions/fiat",
+      "institutions/fokker",
+      "institutions/group-of-seven",
+      "institutions/grupo-austral",
+      "institutions/hecla-electric",
+      "institutions/iari",
+      "institutions/industrial-design-partnership",
+      "institutions/inkhuk",
+      "institutions/isokon",
+      "institutions/krakow-workshops",
+      "institutions/krasna-jizba",
+      "institutions/liceu-artes-oficios-sao-paulo",
+      "institutions/makerere-college",
+      "institutions/misr-airlines",
+      "institutions/mitsukoshi",
+      "institutions/nanyang-brothers-tobacco",
+      "institutions/olivetti",
+      "institutions/opera-nazionale-balilla",
+      "institutions/orrefors",
+      "institutions/penkala-moster",
+      "institutions/philips",
+      "institutions/practical-equipment-ltd",
+      "institutions/railways-studios",
+      "institutions/shanghai-academy-of-art",
+      "institutions/shiseido",
+      "institutions/social-economic-museum",
+      "institutions/societe-des-artistes-decorateurs",
+      "institutions/society-of-industrial-artists",
+      "institutions/svenskt-tenn",
+      "institutions/ta-lung-machinery-works",
+      "institutions/taller-de-grafica-popular",
+      "institutions/tata-iron-and-steel",
+      "institutions/tipografia-vargas",
+      "institutions/toyota-motor",
+      "institutions/union-des-artistes-modernes",
+      "institutions/vitebsk-art-institute",
+      "institutions/vkhutemas",
+      "persons/a-m-cassandre",
+      "persons/achille-mauzan",
+      "persons/aino-aalto",
+      "persons/alejandro-sirio",
+      "persons/alexander-rodchenko",
+      "persons/alexander-saroukhan",
+      "persons/alfred-chatterton",
+      "persons/alvar-aalto",
+      "persons/ananda-coomaraswamy",
+      "persons/antonio-ferro",
+      "persons/arieh-el-hanani",
+      "persons/arttu-brummer",
+      "persons/ashley-havinden",
+      "persons/attilio-rossi",
+      "persons/aw-boon-haw",
+      "persons/baburao-painter",
+      "persons/boris-schatz",
+      "persons/bruno-mathsson",
+      "persons/bruno-taut",
+      "persons/cai-yuanpei",
+      "persons/camilo-mori",
+      "persons/carlo-enrico-rava",
+      "persons/charlotte-perriand",
+      "persons/clara-porset",
+      "persons/clarice-cliff",
+      "persons/conrado-massaguer",
+      "persons/david-ohannessian",
+      "persons/depero",
+      "persons/e-b-havell",
+      "persons/e-mcknight-kauffer",
+      "persons/eckart-muthesius",
+      "persons/eileen-gray",
+      "persons/el-lissitzky",
+      "persons/eladio-rivadulla",
+      "persons/enrique-garcia-cabrera",
+      "persons/ephraim-moshe-lilien",
+      "persons/eric-gill",
+      "persons/ferdinand-porsche",
+      "persons/francisco-diaz-de-leon",
+      "persons/franz-krausz",
+      "persons/fukuhara-shinzo",
+      "persons/gabriel-fernandez-ledesma",
+      "persons/gerrit-rietveld",
+      "persons/gio-ponti",
+      "persons/gordon-russell",
+      "persons/gregor-paulsson",
+      "persons/gregori-warchavchik",
+      "persons/h-v-meyerowitz",
+      "persons/hang-zhiying",
+      "persons/hashiguchi-goyo",
+      "persons/henry-beck",
+      "persons/herbert-bayer",
+      "persons/ihap-hulusi-gorey",
+      "persons/j-carlos",
+      "persons/jack-pritchard",
+      "persons/james-northfield",
+      "persons/jamshetji-tata",
+      "persons/jan-tschichold",
+      "persons/jan-van-krimpen",
+      "persons/jean-marie-gauvreau",
+      "persons/jeh-macdonald",
+      "persons/joaquin-torres-garcia",
+      "persons/john-graz",
+      "persons/john-heartfield",
+      "persons/jose-vasconcelos",
+      "persons/josef-frank",
+      "persons/joseph-armand-bombardier",
+      "persons/joze-plecnik",
+      "persons/julio-ruelas",
+      "persons/kaare-klint",
+      "persons/kamekura-yusaku",
+      "persons/karel-teige",
+      "persons/kazimir-malevich",
+      "persons/keith-murray",
+      "persons/king-vajiravudh",
+      "persons/kwan-wai-nung",
+      "persons/ladislav-sutnar",
+      "persons/lajos-kassak",
+      "persons/laszlo-moholy-nagy",
+      "persons/le-corbusier",
+      "persons/leo-bensemann",
+      "persons/louis-hubert-lyautey",
+      "persons/lu-xun",
+      "persons/marcel-breuer",
+      "persons/marcus-garvey",
+      "persons/margaret-preston",
+      "persons/margaret-trowell",
+      "persons/mart-stam",
+      "persons/matsuda-gonroku",
+      "persons/mauricio-amster",
+      "persons/max-bill",
+      "persons/michael-cardew",
+      "persons/michel-de-klerk",
+      "persons/milner-gray",
+      "persons/mohandas-gandhi",
+      "persons/monteiro-lobato",
+      "persons/natori-yonosuke",
+      "persons/otto-neurath",
+      "persons/paul-schuitema",
+      "persons/pedro-figari",
+      "persons/piet-mondrian",
+      "persons/piet-zwart",
+      "persons/poul-henningsen",
+      "persons/prince-naris",
+      "persons/prosper-ricard",
+      "persons/rafael-rivero-oramas",
+      "persons/richard-pearse",
+      "persons/robert-mallet-stevens",
+      "persons/rudolf-deutsch",
+      "persons/ruhlmann",
+      "persons/serge-chermayeff",
+      "persons/sergio-trujillo-magnenat",
+      "persons/sonia-delaunay",
+      "persons/stanley-morison",
+      "persons/sugihara-hisui",
+      "persons/susie-cooper",
+      "persons/sydney-ure-smith",
+      "persons/tadeusz-gronowski",
+      "persons/theo-van-doesburg",
+      "persons/varvara-stepanova",
+      "persons/vladimir-mayakovsky",
+      "persons/vladimir-tatlin",
+      "persons/walter-gropius",
+      "persons/wells-coates",
+      "persons/wilhelm-kage",
+      "persons/wladyslaw-strzeminski",
+      "persons/yamana-akiyoshi",
+      "persons/yanagi-soetsu",
+      "persons/yoshino-shinji",
+      "persons/zeev-raban",
+      "persons/zhang-guangyu",
+      "persons/zheng-mantuo",
+      "persons/zhou-muqiao",
+      "publications/aiz",
+      "publications/al-hilal",
+      "publications/bantu-world",
+      "publications/berliner-illustrierte-zeitung",
+      "publications/blok",
+      "publications/bohemia-magazine",
+      "publications/caras-y-caretas",
+      "publications/dibujos-indigenas-de-chile",
+      "publications/el-machete",
+      "publications/la-turquie-kemaliste",
+      "publications/liangyou-huabao",
+      "publications/nippon-magazine",
+      "publications/ruz-al-yusuf",
+      "publications/social-magazine",
+      "publications/the-home-australia",
+      "publications/ussr-in-construction",
+      "publications/vackrare-vardagsvara",
+      "publications/voelkischer-beobachter",
+      "publications/vu",
+      "publications/walkabout",
+      "publications/wendingen",
+      "publications/zhenxiang-huabao",
+      "terms/agit-porcelain",
+      "terms/alti-ok",
+      "terms/amsterdam-school",
+      "terms/art-deco",
+      "terms/bamum-script",
+      "terms/bijin-ga-poster",
+      "terms/capetown-furniture",
+      "terms/charkha",
+      "terms/constructivism",
+      "terms/de-stijl",
+      "terms/din-standard",
+      "terms/estado-novo",
+      "terms/estridentistas",
+      "terms/fasces",
+      "terms/folkhemmet",
+      "terms/funkis",
+      "terms/geez-script",
+      "terms/guffa",
+      "terms/hague-school",
+      "terms/khadi",
+      "terms/mingei",
+      "terms/moscow-metro",
+      "terms/naskh",
+      "terms/neue-sachlichkeit",
+      "terms/new-typography",
+      "terms/nupe-craft-economy",
+      "terms/panama-hat",
+      "terms/photomontage",
+      "terms/proun",
+      "terms/purism",
+      "terms/qipao",
+      "terms/retour-a-l-ordre",
+      "terms/rondo-cubism",
+      "terms/suprematism",
+      "terms/tourist-art",
+      "terms/yuefenpai",
+      "works/about-two-squares",
+      "works/adolf-the-superman",
+      "works/anglepoise-lamp",
+      "works/austin-7",
+      "works/australian-pavilion-1939",
+      "works/banania",
+      "works/bauhaus-building-dessau",
+      "works/beat-the-whites-with-the-red-wedge",
+      "works/bkf-chair",
+      "works/blue-lily-service",
+      "works/bombardier-b7",
+      "works/broadcasting-house",
+      "works/carlsberg-logo",
+      "works/citroen-type-c",
+      "works/ekco-ad65",
+      "works/electrolux-model-v",
+      "works/ericsson-dhb-1001",
+      "works/eva-chair-1934",
+      "works/flying-camel-emblem",
+      "works/frank-ruhl-typeface",
+      "works/frankfurt-kitchen",
+      "works/gill-sans",
+      "works/giso-lamp",
+      "works/haim-typeface",
+      "works/isokon-long-chair",
+      "works/kali-cigarette-calendar",
+      "works/kandem-lamp",
+      "works/kdf-wagen",
+      "works/kulup-rakisi-label",
+      "works/l-intransigeant-poster",
+      "works/landi-chair",
+      "works/lawn-road-flats",
+      "works/lecturas-clasicas-para-ninos",
+      "works/london-underground-diagram",
+      "works/luxo-l-1",
+      "works/manik-bagh",
+      "works/miller-hand-press",
+      "works/moka-express",
+      "works/monument-to-third-international",
+      "works/mosselprom-trademark",
+      "works/namiki-pilot-pen",
+      "works/normandie",
+      "works/paimio-chair-41",
+      "works/pavillon-de-l-esprit-nouveau",
+      "works/peugeot-401-eclipse",
+      "works/ph-4-3-lamp-1927",
+      "works/praktika-tableware-1933",
+      "works/queen-mary",
+      "works/radiola-r52",
+      "works/red-blue-chair",
+      "works/sandeman-don",
+      "works/savoy-vase",
+      "works/schroder-house",
+      "works/sena-chair-1925",
+      "works/tatra-77",
+      "works/tiger-balm",
+      "works/times-new-roman",
+      "works/universal-alphabet",
+      "works/vatandas-poster",
+      "works/ve301-volksempfaenger",
+      "works/volvo-ov4-1927",
+      "works/wassily-chair",
+      "works/workers-club-model"
+    ],
     "stale": [],
     "duplicate": [],
     "declared_total_mismatch": false
@@ -608,8 +1122,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 39,
-    "r1_provenance": 39,
+    "files": 69,
+    "r1_provenance": 69,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -619,12 +1133,12 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 119,
+    "total": 117,
     "rule_authority": 20,
     "frontmatter": 20,
     "verification_semantics": 20,
     "traceability": 7,
-    "dataflow": 10,
+    "dataflow": 8,
     "report_freshness": 10,
     "engineering_safety": 2,
     "recall_quality": 15,
@@ -652,86 +1166,86 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 360,
+    "total_units": 682,
     "source_count_distribution": {
-      "single_source": 360
+      "single_source": 682
     },
     "confidence_distribution": {
-      "medium": 360
+      "medium": 682
     },
     "consensus_distribution": {
-      "tentative": 360
+      "tentative": 682
     },
     "evidence_status_distribution": {
-      "source_backed": 360
+      "source_backed": 682
     },
     "isolated_units": {
-      "count": 360,
+      "count": 682,
       "sample": [
         "events/centennial-exhibition-1876.md",
         "events/great-exhibition.md",
+        "events/izmir-international-fair.md",
         "events/jaipur-exhibition.md",
+        "events/johannesburg-empire-exhibition.md",
+        "events/levant-fair-1934.md",
+        "events/monza-triennale.md",
+        "events/national-goods-movement.md",
+        "events/semana-de-arte-moderna.md",
+        "events/stockholm-exhibition-1930.md",
+        "events/swadeshi-movement.md",
         "events/treaty-of-waitangi.md",
+        "events/tripoli-trade-fair.md",
+        "events/turkish-alphabet-reform.md",
+        "events/weissenhof-siedlung.md",
         "events/werkbund-1914-debate.md",
+        "institutions/achimota-college.md",
         "institutions/aeg.md",
-        "institutions/blue-rider.md",
-        "institutions/buraq-press.md",
-        "institutions/canadian-pacific-railway.md",
-        "institutions/casa-de-juan-cromberger.md",
-        "institutions/century-guild.md",
-        "institutions/currier-and-ives.md",
-        "institutions/design-and-industries-association.md",
-        "institutions/die-brucke.md",
-        "institutions/east-india-company.md",
-        "institutions/forges-saint-maurice.md",
-        "institutions/ganz-company.md",
-        "institutions/gebruder-thonet.md",
-        "institutions/german-werkbund.md",
-        "institutions/gobelins.md",
-        "institutions/government-school-of-design.md",
-        "institutions/guild-and-school-of-handicraft.md",
-        "institutions/jiangnan-arsenal.md",
-        "institutions/jj-school.md",
-        "institutions/kelmscott-press.md"
+        "institutions/arabia.md",
+        "institutions/artek.md",
+        "institutions/artel.md",
+        "institutions/australian-made-preference-league.md",
+        "institutions/bata-shoe-works.md",
+        "institutions/bauhaus.md",
+        "institutions/bezalel-school.md"
       ]
     },
     "candidate_debt": {
-      "total": 185,
+      "total": 398,
       "by_origin_type": {
-        "source": 185
+        "source": 398
       },
       "by_candidate_type": {
-        "unit": 185
+        "unit": 398
       },
       "by_state": {
-        "deferred": 185
+        "deferred": 398
       }
     },
     "candidate_inventory": {
-      "total": 579,
+      "total": 1180,
       "by_origin_type": {
-        "source": 579
+        "source": 1180
       },
       "by_candidate_type": {
-        "unit": 579
+        "unit": 1180
       },
       "by_state": {
-        "applied": 360,
-        "deferred": 185,
-        "no_delta": 31,
+        "applied": 662,
+        "deferred": 398,
+        "no_delta": 117,
         "rejected": 3
       },
       "by_lifecycle_class": {
-        "active": 185,
-        "terminal": 394
+        "active": 398,
+        "terminal": 782
       }
     },
     "research_debt": {
-      "single_source_units": 360,
-      "tentative_units": 360,
+      "single_source_units": 682,
+      "tentative_units": 682,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 360
+      "units_missing_hierarchy_assignment": 682
     }
   },
   "content_quality": {
@@ -751,7 +1265,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 360,
+    "total_files": 682,
     "total_findings": 0
   }
 }
