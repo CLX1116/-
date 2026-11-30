@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T19:11:59",
+  "timestamp": "2026-11-30T20:41:58",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 682,
+    "total_units": 725,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
     "structure_node_coverage": "0/4",
@@ -28,25 +28,25 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 682,
+    "total_units": 725,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 682,
+    "units_missing_any_assignment": 725,
     "field_coverage": {
-      "primary_domain": "0/682",
-      "primary_dimension": "0/682",
-      "primary_theme": "0/682",
-      "topic_memberships": "0/682"
+      "primary_domain": "0/725",
+      "primary_dimension": "0/725",
+      "primary_theme": "0/725",
+      "topic_memberships": "0/725"
     }
   },
   "counts_by_type": {
-    "persons": 234,
-    "institutions": 94,
+    "persons": 254,
+    "institutions": 100,
     "places": 4,
-    "works": 147,
-    "publications": 39,
-    "terms": 137,
+    "works": 155,
+    "publications": 41,
+    "terms": 143,
     "procedures": 11,
-    "events": 16
+    "events": 17
   },
   "required_field_missing": {
     "title": [],
@@ -244,9 +244,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 682,
+    "sources_with_evidence_ref": 725,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 682,
+    "evidence_ref_resolvable": 725,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -284,7 +284,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 34,
+    "total_chapters": 35,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -294,7 +294,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 34,
+    "total_chapters": 35,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -303,10 +303,10 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 34,
+    "total_packages": 35,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
-    "accepted": 31,
+    "accepted": 32,
     "accepted_with_findings": 3,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
@@ -568,6 +568,14 @@
         "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-united-states/ch13-united-states.md L1–L1050、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-united-states-1918-1945",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:5b37e9c6ecd6c8e2a0ceab620b9b6ffdf096ba6fe79a7225d27a3bbaa5f5a287",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-united-states-1918-1945/ch28-united-states.md L1–L1349、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
         "package": "03-processing/2020-margolin-weimar-germany",
         "reread_status": "accepted",
         "effective_status": "accepted",
@@ -741,51 +749,51 @@
   },
   "translation_health": {
     "persons": {
-      "total": 234,
+      "total": 254,
       "coverage": {
-        "name_original": "234/234",
-        "language_original": "234/234",
-        "name_zh": "234/234",
-        "translation_status": "234/234"
+        "name_original": "254/254",
+        "language_original": "254/254",
+        "name_zh": "254/254",
+        "translation_status": "254/254"
       }
     },
     "institutions": {
-      "total": 94,
+      "total": 100,
       "coverage": {
-        "name_original": "94/94",
-        "name_original_language": "94/94",
-        "name_zh": "94/94",
-        "translation_status": "94/94"
+        "name_original": "100/100",
+        "name_original_language": "100/100",
+        "name_zh": "100/100",
+        "translation_status": "100/100"
       }
     },
     "works": {
-      "total": 147,
+      "total": 155,
       "coverage": {
-        "title_original": "147/147",
-        "title_original_language": "147/147",
-        "title_zh": "147/147"
+        "title_original": "155/155",
+        "title_original_language": "155/155",
+        "title_zh": "155/155"
       }
     },
     "publications": {
-      "total": 39,
+      "total": 41,
       "coverage": {
-        "title_original": "39/39",
-        "title_original_language": "39/39",
-        "title_zh": "39/39"
+        "title_original": "41/41",
+        "title_original_language": "41/41",
+        "title_zh": "41/41"
       }
     },
     "terms": {
-      "total": 137,
+      "total": 143,
       "coverage": {
-        "term_original": "137/137",
-        "term_zh": "137/137",
-        "academic_translation_status": "137/137"
+        "term_original": "143/143",
+        "term_zh": "143/143",
+        "academic_translation_status": "143/143"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 651,
+    "expected": 693,
     "indexed": 340,
     "declared_total": 340,
     "missing": [
@@ -804,6 +812,7 @@
       "institutions/caxton-press",
       "institutions/commercial-press",
       "institutions/corfo",
+      "institutions/cranbrook-academy-of-art",
       "institutions/devetsil",
       "institutions/dutch-ptt",
       "institutions/ecole-du-meuble",
@@ -811,9 +820,11 @@
       "institutions/escuela-artes-aplicadas-chile",
       "institutions/fiat",
       "institutions/fokker",
+      "institutions/gosizdat",
       "institutions/group-of-seven",
       "institutions/grupo-austral",
       "institutions/hecla-electric",
+      "institutions/herman-miller",
       "institutions/iari",
       "institutions/industrial-design-partnership",
       "institutions/inkhuk",
@@ -824,7 +835,9 @@
       "institutions/makerere-college",
       "institutions/misr-airlines",
       "institutions/mitsukoshi",
+      "institutions/museum-of-modern-art",
       "institutions/nanyang-brothers-tobacco",
+      "institutions/new-bauhaus",
       "institutions/olivetti",
       "institutions/opera-nazionale-balilla",
       "institutions/orrefors",
@@ -832,6 +845,7 @@
       "institutions/philips",
       "institutions/practical-equipment-ltd",
       "institutions/railways-studios",
+      "institutions/rosta",
       "institutions/shanghai-academy-of-art",
       "institutions/shiseido",
       "institutions/social-economic-museum",
@@ -852,6 +866,7 @@
       "persons/alejandro-sirio",
       "persons/alexander-rodchenko",
       "persons/alexander-saroukhan",
+      "persons/alexei-gan",
       "persons/alfred-chatterton",
       "persons/alvar-aalto",
       "persons/ananda-coomaraswamy",
@@ -865,6 +880,7 @@
       "persons/boris-schatz",
       "persons/bruno-mathsson",
       "persons/bruno-taut",
+      "persons/buckminster-fuller",
       "persons/cai-yuanpei",
       "persons/camilo-mori",
       "persons/carlo-enrico-rava",
@@ -874,6 +890,8 @@
       "persons/conrado-massaguer",
       "persons/david-ohannessian",
       "persons/depero",
+      "persons/donald-deskey",
+      "persons/dziga-vertov",
       "persons/e-b-havell",
       "persons/e-mcknight-kauffer",
       "persons/eckart-muthesius",
@@ -885,18 +903,23 @@
       "persons/eric-gill",
       "persons/ferdinand-porsche",
       "persons/francisco-diaz-de-leon",
+      "persons/frank-lloyd-wright",
       "persons/franz-krausz",
       "persons/fukuhara-shinzo",
       "persons/gabriel-fernandez-ledesma",
       "persons/gerrit-rietveld",
+      "persons/gilbert-rohde",
       "persons/gio-ponti",
       "persons/gordon-russell",
       "persons/gregor-paulsson",
       "persons/gregori-warchavchik",
+      "persons/gustav-klutsis",
       "persons/h-v-meyerowitz",
       "persons/hang-zhiying",
+      "persons/harley-earl",
       "persons/hashiguchi-goyo",
       "persons/henry-beck",
+      "persons/henry-dreyfuss",
       "persons/herbert-bayer",
       "persons/ihap-hulusi-gorey",
       "persons/j-carlos",
@@ -929,6 +952,7 @@
       "persons/leo-bensemann",
       "persons/louis-hubert-lyautey",
       "persons/lu-xun",
+      "persons/lyubov-popova",
       "persons/marcel-breuer",
       "persons/marcus-garvey",
       "persons/margaret-preston",
@@ -943,7 +967,11 @@
       "persons/mohandas-gandhi",
       "persons/monteiro-lobato",
       "persons/natori-yonosuke",
+      "persons/norman-bel-geddes",
+      "persons/olga-rozanova",
+      "persons/osip-brik",
       "persons/otto-neurath",
+      "persons/paul-rand",
       "persons/paul-schuitema",
       "persons/pedro-figari",
       "persons/piet-mondrian",
@@ -952,11 +980,14 @@
       "persons/prince-naris",
       "persons/prosper-ricard",
       "persons/rafael-rivero-oramas",
+      "persons/raymond-loewy",
       "persons/richard-pearse",
       "persons/robert-mallet-stevens",
       "persons/rudolf-deutsch",
       "persons/ruhlmann",
+      "persons/russel-wright",
       "persons/serge-chermayeff",
+      "persons/sergei-chekhonin",
       "persons/sergio-trujillo-magnenat",
       "persons/sonia-delaunay",
       "persons/stanley-morison",
@@ -968,6 +999,9 @@
       "persons/varvara-stepanova",
       "persons/vladimir-mayakovsky",
       "persons/vladimir-tatlin",
+      "persons/vsevolod-meyerhold",
+      "persons/w-a-dwiggins",
+      "persons/walter-dorwin-teague",
       "persons/walter-gropius",
       "persons/wells-coates",
       "persons/wilhelm-kage",
@@ -988,7 +1022,9 @@
       "publications/caras-y-caretas",
       "publications/dibujos-indigenas-de-chile",
       "publications/el-machete",
+      "publications/horizons",
       "publications/la-turquie-kemaliste",
+      "publications/lef",
       "publications/liangyou-huabao",
       "publications/nippon-magazine",
       "publications/ruz-al-yusuf",
@@ -1010,6 +1046,7 @@
       "terms/capetown-furniture",
       "terms/charkha",
       "terms/constructivism",
+      "terms/consumer-engineering",
       "terms/de-stijl",
       "terms/din-standard",
       "terms/estado-novo",
@@ -1020,7 +1057,9 @@
       "terms/geez-script",
       "terms/guffa",
       "terms/hague-school",
+      "terms/hammer-and-sickle",
       "terms/khadi",
+      "terms/lubok",
       "terms/mingei",
       "terms/moscow-metro",
       "terms/naskh",
@@ -1029,16 +1068,20 @@
       "terms/nupe-craft-economy",
       "terms/panama-hat",
       "terms/photomontage",
+      "terms/planned-obsolescence",
+      "terms/production-art",
       "terms/proun",
       "terms/purism",
       "terms/qipao",
       "terms/retour-a-l-ordre",
       "terms/rondo-cubism",
+      "terms/streamlining",
       "terms/suprematism",
       "terms/tourist-art",
       "terms/yuefenpai",
       "works/about-two-squares",
       "works/adolf-the-superman",
+      "works/agitation-trains-1918-1921",
       "works/anglepoise-lamp",
       "works/austin-7",
       "works/australian-pavilion-1939",
@@ -1050,7 +1093,9 @@
       "works/bombardier-b7",
       "works/broadcasting-house",
       "works/carlsberg-logo",
+      "works/chrysler-airflow",
       "works/citroen-type-c",
+      "works/douglas-dc-3",
       "works/ekco-ad65",
       "works/electrolux-model-v",
       "works/ericsson-dhb-1001",
@@ -1058,8 +1103,10 @@
       "works/flying-camel-emblem",
       "works/frank-ruhl-typeface",
       "works/frankfurt-kitchen",
+      "works/futurama",
       "works/gill-sans",
       "works/giso-lamp",
+      "works/gossip-poster-1928",
       "works/haim-typeface",
       "works/isokon-long-chair",
       "works/kali-cigarette-calendar",
@@ -1084,9 +1131,12 @@
       "works/peugeot-401-eclipse",
       "works/ph-4-3-lamp-1927",
       "works/praktika-tableware-1933",
+      "works/pro-eto-1923",
       "works/queen-mary",
+      "works/radio-city-music-hall",
       "works/radiola-r52",
       "works/red-blue-chair",
+      "works/rosta-windows-1919-1921",
       "works/sandeman-don",
       "works/savoy-vase",
       "works/schroder-house",
@@ -1122,8 +1172,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 69,
-    "r1_provenance": 69,
+    "files": 76,
+    "r1_provenance": 76,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -1166,21 +1216,21 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 682,
+    "total_units": 725,
     "source_count_distribution": {
-      "single_source": 682
+      "single_source": 725
     },
     "confidence_distribution": {
-      "medium": 682
+      "medium": 725
     },
     "consensus_distribution": {
-      "tentative": 682
+      "tentative": 725
     },
     "evidence_status_distribution": {
-      "source_backed": 682
+      "source_backed": 725
     },
     "isolated_units": {
-      "count": 682,
+      "count": 725,
       "sample": [
         "events/centennial-exhibition-1876.md",
         "events/great-exhibition.md",
@@ -1190,6 +1240,7 @@
         "events/levant-fair-1934.md",
         "events/monza-triennale.md",
         "events/national-goods-movement.md",
+        "events/new-york-worlds-fair-1939.md",
         "events/semana-de-arte-moderna.md",
         "events/stockholm-exhibition-1930.md",
         "events/swadeshi-movement.md",
@@ -1205,47 +1256,46 @@
         "institutions/artel.md",
         "institutions/australian-made-preference-league.md",
         "institutions/bata-shoe-works.md",
-        "institutions/bauhaus.md",
-        "institutions/bezalel-school.md"
+        "institutions/bauhaus.md"
       ]
     },
     "candidate_debt": {
-      "total": 398,
+      "total": 408,
       "by_origin_type": {
-        "source": 398
+        "source": 408
       },
       "by_candidate_type": {
-        "unit": 398
+        "unit": 408
       },
       "by_state": {
-        "deferred": 398
+        "deferred": 408
       }
     },
     "candidate_inventory": {
-      "total": 1180,
+      "total": 1241,
       "by_origin_type": {
-        "source": 1180
+        "source": 1241
       },
       "by_candidate_type": {
-        "unit": 1180
+        "unit": 1241
       },
       "by_state": {
-        "applied": 662,
-        "deferred": 398,
-        "no_delta": 117,
+        "applied": 705,
+        "deferred": 408,
+        "no_delta": 125,
         "rejected": 3
       },
       "by_lifecycle_class": {
-        "active": 398,
-        "terminal": 782
+        "active": 408,
+        "terminal": 833
       }
     },
     "research_debt": {
-      "single_source_units": 682,
-      "tentative_units": 682,
+      "single_source_units": 725,
+      "tentative_units": 725,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 682
+      "units_missing_hierarchy_assignment": 725
     }
   },
   "content_quality": {
@@ -1255,7 +1305,7 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 0,
+    "title_format_issues": 1,
     "duplicate_titles": 0,
     "cross_type_same_name": 0,
     "body_verify_vs_fm": 0,
@@ -1265,7 +1315,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 682,
-    "total_findings": 0
+    "total_files": 725,
+    "total_findings": 1
   }
 }

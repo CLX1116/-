@@ -1,0 +1,58 @@
+{
+  "work_package_id": "2026-11-30-ingest-ch20-supplement",
+  "goal": "补齐 2020-margolin-soviet-union 第20章摄入的 deferred 与缺口知识元",
+  "source_doc_id": "2020-margolin-soviet-union",
+  "source_version": "sha256:997309731765f52be61f379f2fc5a6aaab1f4e21d59efec933a9fea4840ed4f5",
+  "processing_package": "03-processing/2020-margolin-soviet-union",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-soviet-union/ch20-soviet-union.md"
+    ]
+  },
+  "semantic_reread": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T20:40:00+08:00",
+    "source_lines": "L1–L419",
+    "omission_count": 0,
+    "acceptance_boundary": "全文复读 ch20-soviet-union.md L1–L419、图注与图20.01–20.18；补充裁决 deferred 8 项并新增 10 项；不含外部事实验证、正式 relation 与层级挂载。"
+  },
+  "candidate_counts": {
+    "new_candidates": 10,
+    "promoted_from_deferred": 8,
+    "no_delta": 0,
+    "applied_total": 18
+  },
+  "artifacts": [
+    "candidate-ledger.jsonl",
+    "candidate-decision-ledger.jsonl",
+    "apply-plan.jsonl",
+    "manifest.json",
+    "summary.md"
+  ],
+  "outputs": [
+    "04-knowledge/units/persons/lyubov-popova.md",
+    "04-knowledge/units/persons/dziga-vertov.md",
+    "04-knowledge/units/persons/alexei-gan.md",
+    "04-knowledge/units/persons/osip-brik.md",
+    "04-knowledge/units/persons/olga-rozanova.md",
+    "04-knowledge/units/persons/sergei-chekhonin.md",
+    "04-knowledge/units/persons/vsevolod-meyerhold.md",
+    "04-knowledge/units/persons/gustav-klutsis.md",
+    "04-knowledge/units/publications/lef.md",
+    "04-knowledge/units/works/pro-eto-1923.md",
+    "04-knowledge/units/works/rosta-windows-1919-1921.md",
+    "04-knowledge/units/works/agitation-trains-1918-1921.md",
+    "04-knowledge/units/works/gossip-poster-1928.md",
+    "04-knowledge/units/terms/lubok.md",
+    "04-knowledge/units/terms/hammer-and-sickle.md",
+    "04-knowledge/units/terms/production-art.md",
+    "04-knowledge/units/institutions/rosta.md",
+    "04-knowledge/units/institutions/gosizdat.md"
+  ],
+  "status": "completed",
+  "created_at": "2026-11-30T20:40:00+08:00",
+  "updated_at": "2026-11-30T20:40:00+08:00"
+}

@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `34`
-- Files: `69`
-- Size: `199674` bytes
+- Batch directories: `36`
+- Files: `76`
+- Size: `230420` bytes
 
 ## Retention Signals
 
@@ -16,7 +16,7 @@
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
 - Ephemeral residue: `0`
-- R1 provenance: `69` files
+- R1 provenance: `76` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `0` files
@@ -32,7 +32,7 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 34 | [summary](2026-11-30-ingest-ch36/summary.md) |
+| `other` | 36 | [summary](2026-11-30-ingest-ch36/summary.md) |
 
 ## Recent Batches (15)
 
@@ -44,13 +44,13 @@
 - [2026-11-30-ingest-ch31](2026-11-30-ingest-ch31/summary.md)
 - [2026-11-30-ingest-ch30](2026-11-30-ingest-ch30/summary.md)
 - [2026-11-30-ingest-ch29](2026-11-30-ingest-ch29/summary.md)
+- [2026-11-30-ingest-ch28](2026-11-30-ingest-ch28/summary.md)
 - [2026-11-30-ingest-ch27](2026-11-30-ingest-ch27/summary.md)
 - [2026-11-30-ingest-ch26](2026-11-30-ingest-ch26/summary.md)
 - [2026-11-30-ingest-ch25](2026-11-30-ingest-ch25/summary.md)
 - [2026-11-30-ingest-ch23](2026-11-30-ingest-ch23/summary.md)
 - [2026-11-30-ingest-ch22](2026-11-30-ingest-ch22/summary.md)
 - [2026-11-30-ingest-ch21](2026-11-30-ingest-ch21/summary.md)
-- [2026-11-30-ingest-ch20](2026-11-30-ingest-ch20/summary.md)
 
 ## Current State
 
