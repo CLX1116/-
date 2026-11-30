@@ -1,0 +1,185 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-early-industrialization",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/ch15-early-industrialization.md",
+      "sha256": "sha256:f2d09f5f8a54bf6c919a2017bcc1574f75c3a7dfce71a05d73f89e2fe350a071",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/content_list.json",
+      "sha256": "sha256:9815ac2f0babfbb1e48db07f17cb41641f26de48345943c5d97e97ed15bc7ff7",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/content_list_v2.json",
+      "sha256": "sha256:3c06ca0bb0a931092410c5f9b116f6c48af345c7377108299fce1b30bec0dc5f",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/0670a6ef2723485d17e30b52bffd845cf88f1d483b302f094c0c61893c8fdcd4.jpg",
+      "sha256": "sha256:e701cfec0e41eed1d0bbf47d5a5adb5bcb451430168c5844a3139e1f5e5e4941",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/06a6361f175bf95661daa75b7b1ff43986f16e30017102abc51b62c9ef6300d5.jpg",
+      "sha256": "sha256:14f52fcfa1a5f6f68edeadeb95176f31b76b2df8e6bf341175d3464bcc673d6a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/18c66d64e8dbad6de4b4188037f973c108df0ab9f255b1b1c143a855586aca03.jpg",
+      "sha256": "sha256:8e28fabcf80cb5ae6c1d48a4b76ee1c99bf0952db91ba886098c39fe2a12e78c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/1c9cfe957b107de73cb8b9c0a845d2ea3681b8b88c0e5a9d6db0a224c00e6062.jpg",
+      "sha256": "sha256:25a751838139cf65591b99f7f52b1999e4a166272f3ca6f8f731e905485f04ee",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/319b856bb4ca32c863afa5417c54f221795bc2e09d747193e564a32bbe97ac39.jpg",
+      "sha256": "sha256:2cb00a0d8d1e9b91e4a960336b13444901b96e82498187365a3788bb3faa37b8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/3573e030ebcf64f8482a361af71e4f186dd705c64d7c23c454b85be91d2f73f7.jpg",
+      "sha256": "sha256:7b238f25af39936d145ce311641853989871fba0b5d61acb695e79634c49cbe6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+      "sha256": "sha256:4efa7a7efdf5a0741b3786f32affacba64728de85f7548cad1b0442c549e6afb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+      "sha256": "sha256:600c0c3400671a3a8fbc5a8df36e8ff6ea87c07eaf565a24b948d063ba24e69c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/6f2e2e82acd273d9fa10bbfdbd1d83769c3fab8739848417206996808548d9be.jpg",
+      "sha256": "sha256:e1aaa06845584565d31c2385a81be2ed0f085c7cd5839c14bd9666783ff0360f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/732c02289fbe6b6062a5eee9a5bf114151c8e6d542dce753dfd04f0c1658a776.jpg",
+      "sha256": "sha256:24fd0e92cc00c2026d9e4ba3b7aec21dbf9726f2d2f4f2c9e1a5898ef13f5837",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/9e0813f76d4f3db4f52db470dc6a5f6f58e8a94a60b02f7b0b7942a0def19208.jpg",
+      "sha256": "sha256:bcc8ef74978ca9cc862861d988f4be67339b28280b1bdba529d87912d2b36ae5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/b8ebb8dc53612022b1ac65919a913199a9c6ea5486f3357c5747472acac5ee4d.jpg",
+      "sha256": "sha256:6e614ed46746175d1e4c9a380dbdf14a9d9be7c493a7fa734557455ff8d6982b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+      "sha256": "sha256:9a4837744284c83dec0cc2a80be1927e48c69541c2893128f06325540cb883eb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/bd2dbcb30727c476f31a14459feab9f68bb87e268adb10964304566e872ee911.jpg",
+      "sha256": "sha256:cb91d134f4aa0b0cab9748399bdb898f13c543ad3ef6c2d7dba577b0b3e9618c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/d19cc1c84315ca48366df41cc5da4990a1fdc16d05f23051990316d8da13667f.jpg",
+      "sha256": "sha256:558feff8ff1441f9ffbf6cf1774489ce398285c86ae68d0e12db49b74dfd0017",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+      "sha256": "sha256:6d8ac646763bd6264cd4b0ae3dee899a6aa586c4f26c6e076e4f67ead8d5b23f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/e42c02de584e725af5c27990ca8cbb31c9bab94fadc80f7f5aaa5219be118940.jpg",
+      "sha256": "sha256:5bfb1e22c3aed0a4a700377eaca1eea359f21e916add3e3a73d7808e9754e0eb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/images/f7694f2d8357f76ba1156ad750fc093bf48f40b2f8d331964a23261855efc1ca.jpg",
+      "sha256": "sha256:61d810c50391b5a8fedf39b62311574dd4e1a37fe099c97992755b677c6f5aef",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/layout.json",
+      "sha256": "sha256:3d341f610866106841f81a2fe101c98ba231d344681c48a11e8045d439d542b7",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-early-industrialization/model.json",
+      "sha256": "sha256:af50277feed931ec0007b98c51aea76976dce31857ef4bb4c0743f219fa43c07",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:37982020b3a803800056562a15573bccc88d14779a48246bc381dc3d01f7a0d2",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-early-industrialization/ch15-early-industrialization.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 27,
+    "source_blocks_reviewed": 27,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 603,
+    "scope_lines_reviewed": 603
+  },
+  "candidate_counts": {
+    "total": 29,
+    "applied": 20,
+    "deferred": 9,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:37982020b3a803800056562a15573bccc88d14779a48246bc381dc3d01f7a0d2",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-early-industrialization/ch15-early-industrialization.md L1–L603、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:ad3a6feaed4aa43db82de8302e72eca7da7ad32d83e50903ad63c2b6f0972a33",
+    "semantic-units.jsonl": "sha256:ea7a8b602366b3b78044ee83478f852bd9523d1181bfe2e49f9518d9befddec7",
+    "candidate-ledger.jsonl": "sha256:6d82b1d3427a1b0a184165f4fd2eb905cf50c2f4e8cfef10024b49d1c1c18c20",
+    "summary.md": "sha256:69fa351255b42d81d3db0b87475207395b98fe5d071b12a1a2a3ccc156869774"
+  }
+}

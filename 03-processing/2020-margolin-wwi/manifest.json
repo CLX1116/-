@@ -1,0 +1,113 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-wwi",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-wwi/ch19-wwi.md",
+      "sha256": "sha256:cc1d7e1047c8c68e3f52e2ee07f59b47c74be7ad081a312ca9b2d223f2353d7c",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/content_list.json",
+      "sha256": "sha256:1364df1accdf34f9c35e3324923ad81abc773a41e845c59e4828b54d15ecae63",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/content_list_v2.json",
+      "sha256": "sha256:e65c4155427e9a3ba17dbc42e6e560dc561a7cf9c260558b7407d179cf30a4e9",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/images/0050394c03db68e3bd786465e93ef4dfca1e7ae79c049984a2ddf8f6176c9609.jpg",
+      "sha256": "sha256:1c1de42cb73a57036448317648e2b0fdf100c423c1b08c8f9519b90d0368320b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/images/4f4dc0c99e8391bdd44ea807a1a9cc076565cc1d32b8087e37fbb525b283f586.jpg",
+      "sha256": "sha256:1f42f57fa3875252230665fe04cdc73f70ec5609004c16ad2ac24b96d905cf58",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/images/7f39bf7fbd0a24b8b58fcfdf4402adce5b44ad21baa1dccaf4d30d66c68230db.jpg",
+      "sha256": "sha256:ff9c4041647446ffa768697cb486703a800a7c014ca61f88697787cb45c87f40",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/images/999ac63360d7d68c551946069d3413fa9514d36d78f3adc5bc89c99206d4d322.jpg",
+      "sha256": "sha256:84de5eca7275d299a1bd16b5668fff71f1c77e21da2f22974141392585185539",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/images/f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+      "sha256": "sha256:a957316836b196520876e3abd9aa04f98382887b3fc82ce0aaff1ff557322ed6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/images/fe26770f3e90784c88f92d878c3fa4799195ed1995ba8a721e6493c6d6c31166.jpg",
+      "sha256": "sha256:48c09b7cd2587765a2837a928bdc6024e1e44242b318255692264375f68fa3fc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/layout.json",
+      "sha256": "sha256:f1056590ca47e7cf6459c63c8b9ae7489bbde1c72ed4b3a14ad527a92f844df5",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-wwi/model.json",
+      "sha256": "sha256:5d9c20940068123b32e3d8923c8165af59f1e2ec742d321aa77a8b057eb9f6fa",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:9bcd8c50c0ab74a5ed9fde260b674e8a5fde100514ec41ca29aaf6ec5435489c",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-wwi/ch19-wwi.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 9,
+    "source_blocks_reviewed": 9,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 121,
+    "scope_lines_reviewed": 121
+  },
+  "candidate_counts": {
+    "total": 12,
+    "applied": 9,
+    "deferred": 2,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:9bcd8c50c0ab74a5ed9fde260b674e8a5fde100514ec41ca29aaf6ec5435489c",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-wwi/ch19-wwi.md L1–L121、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:8f7d6cefae42811a40055fdb11f5309a5540e13499ea6085ec090afcdbb38e77",
+    "semantic-units.jsonl": "sha256:51a1b59c33f4a233688ae27e6b268d45ff3ad31815b1918f3106abd3b22ca4d1",
+    "candidate-ledger.jsonl": "sha256:d43d6cee03bc3fca054844a55874b9c2523bfd7a62a6303f8de1daf0eee78636",
+    "summary.md": "sha256:c372c17b6d5be4724a4965224ccde75670bcdece049d81304e3781bf02141dd8"
+  }
+}

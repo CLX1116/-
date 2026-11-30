@@ -1,0 +1,191 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-cultural-crossroads",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/ch07-cultural-crossroads.md",
+      "sha256": "sha256:98d41076474dab5301c2fd70accb62c481fc446835dbd1793ef5b1e592f31fea",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/content_list.json",
+      "sha256": "sha256:70b6850d2fe010a03860fb0d2b29e93eac6cd2c0733f997dbc8c064c94970081",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/content_list_v2.json",
+      "sha256": "sha256:e46c997e8f5e92ecf8d74753398ac011325a34792e88b210d7a86ea30a653125",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/00d48d5ce1be8f9af0d05c0335a480d75ac4a780d03824cda324f3c47edf3d0b.jpg",
+      "sha256": "sha256:15f77e8a8a4f10aa712a9e088cfbde87b57ca64c9c71ba414b8a3a14c9ca0b1a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/099ad7c34d9cc73f672853079c891a3239fe200c9fd9cc6ddb1f7bf251b4f6f8.jpg",
+      "sha256": "sha256:7392d965eee6cafe9842bceee0d7d99221cb4fb6c055aa2f28b5e4a0ef2c365a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/21e80942f46d519e0ac8c92a89c60520d6cdaf19190a1245310f83d8a05580ae.jpg",
+      "sha256": "sha256:c39f132617818468597e7705aa5d594d2624d9d36e66aedb46f4db54bc7a4783",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/58f0f59feed062a707bbe5b58641ef3e1bb6db144ed55b431c4c7bbb52a1e5fb.jpg",
+      "sha256": "sha256:c33d593852568d375dfa483010655462ec8784727e292e7ab8a7f75756e1a184",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/7b92f512c976d4f2a0f4cb6e3f544d8e9c26ad20864105025f853e1c9c7fb07b.jpg",
+      "sha256": "sha256:38b471891333161f39804c8ac0c9675167c12dd36bd641a0984a9670640069ff",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/814a3693998b763037df1f876d3b17f66b121622744d0a9b847bee94b1db4344.jpg",
+      "sha256": "sha256:19c0b92b863680303400eb702c8d224b1b91bb20bff7b73f574fd862730e3579",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/95be00cdfff77d4d3cb6355fa8897b016ef28b240413350209a8191df68bc728.jpg",
+      "sha256": "sha256:d9a839297b5f408d190d99d0613bf5f5b3ea352df5210a7a465ca34127d72568",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/963a9e2ccff2b8bacf8148de5fe99adc7194f4c6745a2687726d45dd77d75307.jpg",
+      "sha256": "sha256:921ca5fd43595204f869a1a628d22d0c2404e1ce1ffcb2a5e81a2e5d482459ef",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/a136533de9a66b70543d1fabcb64571e577bfbd9af7f5f3c2bfab53f61e612e6.jpg",
+      "sha256": "sha256:bafd28f5e40b770b3727da78b9d277d7d07f0920fba454f7dfa9e7469855d82b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/a42a5f71745b4b8b7c58e0be0a29784218ef65f4e5ad6e272c7da274503a21c9.jpg",
+      "sha256": "sha256:4d1ecb5e962a41b0bb69eb8d66cddbedacb489ff853e7d1bbafae16528a82f12",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/b85c72af0db3944647622c0f77f76f4d32985fc989f52aa132331ddbda7b35d3.jpg",
+      "sha256": "sha256:48012b19274cbbf1341e003c646043e3165a9fc4003bc73acca9c0c1d02bc4c3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/bbfdf614b189e347a4cdc424603848647ec21169b68e5b46f10efa1759325195.jpg",
+      "sha256": "sha256:e00d148f01c611379ccccdd39c5f534143024c06c9cb645819f374ecd4f57a3b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/d873c574dac19a9b18662a29417c70807f029705df304baf3d4308b29b58604e.jpg",
+      "sha256": "sha256:08951b0fec03d41001f7a6181acc261459dc939631077839a7929f05fdf3c74e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/dc527878478c15fb7d8232967b86b38aafc70e94c21c5493f4d5499111ba62cb.jpg",
+      "sha256": "sha256:415f5012fafa0b0ef4a9391bac55d029308f4f22b77b0e668b2d4665ea4741fd",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/dfc0843b6a2e8477ed3c35b29aec9583dd8717f692614500fb74139470138b84.jpg",
+      "sha256": "sha256:40d35e8f6224e716fb1846338aacec9744b5e31af259d669e52f08f969e8a316",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/f80bbe00c64b7236f5e72b9485f6d5f74aca1d952afaffa780bd4c8a2a916930.jpg",
+      "sha256": "sha256:edc3cb839102348581645a473f6295e43050df5ec4018e66eb42290d01c080df",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/f969fe62a69e5712925237764192df0244327f215d2def612175a28295514765.jpg",
+      "sha256": "sha256:199ee4284f3422c293b72b0273fbdf3c94571db06d7be25731c3dac4b2fce273",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/fd7d08a11608020d79599cf5742c8134382c2adcf0f8efa8893678e6c35175b5.jpg",
+      "sha256": "sha256:c066f6eb251606cc92a900763ea16085d4d89380f8627cba8b08d8758577a4f3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/images/ff3aae3aa0f7cf5e6dd2a0c90a0632ffe2232904f4e5d7b47edd43d381913950.jpg",
+      "sha256": "sha256:76127e3be9866f4bf61bc5b7b5fd8bcde4a220dc6b43fe4d225ca9c1ecebdf55",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/layout.json",
+      "sha256": "sha256:54bb98ba4b54b65b378e06024f6c4eccf437649108362102ed42a29d42a88244",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-cultural-crossroads/model.json",
+      "sha256": "sha256:09973c9992c0b9177231b3368ed9652034048b1fc2d8853879ad5b254d7a2c1f",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:c40df0e209e5cedfb5c30ffba4e32efb0cec048295465f91a968c7f8a54fb6f2",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-cultural-crossroads/ch07-cultural-crossroads.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 46,
+    "source_blocks_reviewed": 46,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 566,
+    "scope_lines_reviewed": 566
+  },
+  "candidate_counts": {
+    "total": 30,
+    "applied": 18,
+    "deferred": 11,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:c40df0e209e5cedfb5c30ffba4e32efb0cec048295465f91a968c7f8a54fb6f2",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-cultural-crossroads/ch07-cultural-crossroads.md L1–L566、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:5a088661441ec71036f89bfba302cbbd0cd5dcd365aedaa45a65343d4e0f22cf",
+    "semantic-units.jsonl": "sha256:e1d685765dbc0feea5bc8347901397c9ab5af712f8aa28ccc0e5e607b95dda1b",
+    "candidate-ledger.jsonl": "sha256:4054756222e2a7dadf8a2b32e68e00547ebce1a666ba52bb1a47b30bae0e2e60",
+    "summary.md": "sha256:1a969e25c33a4dca89b4fccc97fdb5972707098c65abfd27903a3a33d265f944"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T20:44:42",
+  "timestamp": "2026-11-30T14:51:07",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,9 +12,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 39,
-    "type_coverage": "6/8",
-    "base_type_coverage": "6/8",
+    "total_units": 360,
+    "type_coverage": "8/8",
+    "base_type_coverage": "8/8",
     "structure_node_coverage": "0/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
@@ -28,25 +28,25 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 39,
+    "total_units": 360,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 39,
+    "units_missing_any_assignment": 360,
     "field_coverage": {
-      "primary_domain": "0/39",
-      "primary_dimension": "0/39",
-      "primary_theme": "0/39",
-      "topic_memberships": "0/39"
+      "primary_domain": "0/360",
+      "primary_dimension": "0/360",
+      "primary_theme": "0/360",
+      "topic_memberships": "0/360"
     }
   },
   "counts_by_type": {
-    "persons": 4,
-    "institutions": 0,
-    "places": 2,
-    "works": 7,
-    "publications": 2,
-    "terms": 22,
-    "procedures": 2,
-    "events": 0
+    "persons": 101,
+    "institutions": 37,
+    "places": 4,
+    "works": 84,
+    "publications": 17,
+    "terms": 101,
+    "procedures": 11,
+    "events": 5
   },
   "required_field_missing": {
     "title": [],
@@ -69,6 +69,11 @@
   },
   "recommended_field_missing_by_type": {
     "persons": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "institutions": {
       "sub_type": 0,
       "tags": 0,
       "evidence_status": 0
@@ -97,6 +102,11 @@
       "sub_type": 0,
       "tags": 0,
       "evidence_status": 0
+    },
+    "events": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
     }
   },
   "frontmatter_missing": [],
@@ -119,7 +129,18 @@
   "migration_todo_sources": [],
   "obsidian_syntax": [],
   "local_file_issues": [],
-  "markdown_link_issues": [],
+  "markdown_link_issues": [
+    {
+      "file": "04-knowledge/units/persons/peter-behrens.md",
+      "link": "german-werkbund.md",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/marinetti.md",
+      "link": "words-in-freedom.md",
+      "issue": "missing"
+    }
+  ],
   "duplicate_basenames": {},
   "disambiguation": {
     "duplicate_basenames": 0,
@@ -141,9 +162,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 39,
+    "sources_with_evidence_ref": 360,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 39,
+    "evidence_ref_resolvable": 360,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -181,7 +202,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 2,
+    "total_chapters": 19,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -191,7 +212,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 2,
+    "total_chapters": 19,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -200,14 +221,78 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 2,
+    "total_packages": 19,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
-    "accepted": 0,
+    "accepted": 17,
     "accepted_with_findings": 2,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "03-processing/2020-margolin-art-nouveau",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:09c556f74ca13125556002cec8bbef53ce6b29399da49a8138499e6da9281d74",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-art-nouveau/ch12-art-nouveau.md L1–L727、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-arts-and-crafts",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:7d9060e099015f8d6d606cab7e023966463a3ca6aeca6f30d095a942e6b6defd",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-arts-and-crafts/ch10-arts-and-crafts.md L1–L432、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-asia-africa-americas",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:4953c73bcc9c58aefbf23f16b5367b22ec8c88cfbff3768f5d0e2ee59d056110",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-africa-americas/ch05-asia-africa-americas.md L1–L263、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-asia-africa-preindustrial",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:575ea67e3297fe398f89d118f1c0d24751e9d3d9dab88b0b71f3eb4c5cfa1411",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md L1–L322、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-avant-garde",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:8f68cc318b7b738f6a79ec9595b6ebb6e5d077b278f8226ac5a27d15bd4c0f00",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-avant-garde/ch18-avant-garde.md L1–L629、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-canada-australia-new-zealand",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:20a744c0273f07a2d29fb883512f77fd95b666709476decb809a91e2110a574c",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md L1–L499、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-classical-early-byzantine",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:6ad9a958f19f503f31c8b964d4850901acb92bdac5e4718785dd66d730214823",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-classical-early-byzantine/ch03-classical-early-byzantine.md L1–L178、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-cultural-crossroads",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:c40df0e209e5cedfb5c30ffba4e32efb0cec048295465f91a968c7f8a54fb6f2",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-cultural-crossroads/ch07-cultural-crossroads.md L1–L566、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
       {
         "package": "03-processing/2020-margolin-early-civilizations",
         "reread_status": "accepted_with_findings",
@@ -217,12 +302,84 @@
         "acceptance_boundary": "已全文阅读 md L1–L266、图注与 11 张图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       },
       {
+        "package": "03-processing/2020-margolin-early-industrialization",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:37982020b3a803800056562a15573bccc88d14779a48246bc381dc3d01f7a0d2",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-early-industrialization/ch15-early-industrialization.md L1–L603、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-exhibition-era-britain",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:8a2ed46587307a9fdb51f152f6baf5ef622a6cb4be28d103a9c1d04d8adc4251",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-exhibition-era-britain/ch09-exhibition-era-britain.md L1–L331、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-exhibition-era-europe",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:e85d0e8ee535794afafe27fce199619d462d19249d8f64bdfd92fa8deb4911ca",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-exhibition-era-europe/ch11-exhibition-era-europe.md L1–L438、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-industrial-revolution",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:c91f2236087f9f10cfb7612498a51f01fada9bda2600eeefecf682c3bab2adee",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-industrial-revolution/ch08-industrial-revolution.md L1–L783、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-medieval-europe-islam",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:6c3c05faadf572eb05b0bee1d8cae2726871012f1b458d6075ffe7e798780503",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-medieval-europe-islam/ch04-medieval-europe-islam.md L1–L242、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-modern-design",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:65e28e9e8262fbc5db78e8b7b624d0b1bcae539187f7bd92824c5ce940f06d6a",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-modern-design/ch17-modern-design.md L1–L828、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
         "package": "03-processing/2020-margolin-prehistory",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:75d9d8a1fc77fe395dff187f310a31d4037ab29d80a1b59bfa6e19f1e3cc99f6",
         "omission_count": 2,
         "acceptance_boundary": "已全文阅读 md L1–L112、PDF p.1–p.10 与 6 张图片；发现 2 处页边界文本缺失并用 PDF 对照补读；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-renaissance-ottoman",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:bc00952da3ca65341174636655e11a974051967f410434d0da0fb6022233b1ba",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-renaissance-ottoman/ch06-renaissance-ottoman.md L1–L727、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-united-states",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:2c6e6df15b35158f3ffca6d77388b83b64894367a5e169dfbdf3180924e21f79",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-united-states/ch13-united-states.md L1–L1050、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+      },
+      {
+        "package": "03-processing/2020-margolin-wwi",
+        "reread_status": "accepted",
+        "effective_status": "accepted",
+        "source_version": "sha256:9bcd8c50c0ab74a5ed9fde260b674e8a5fde100514ec41ca29aaf6ec5435489c",
+        "omission_count": 0,
+        "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-wwi/ch19-wwi.md L1–L121、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
       }
     ]
   },
@@ -382,53 +539,53 @@
   },
   "translation_health": {
     "persons": {
-      "total": 4,
+      "total": 101,
       "coverage": {
-        "name_original": "4/4",
-        "language_original": "4/4",
-        "name_zh": "4/4",
-        "translation_status": "4/4"
+        "name_original": "101/101",
+        "language_original": "101/101",
+        "name_zh": "101/101",
+        "translation_status": "101/101"
       }
     },
     "institutions": {
-      "total": 0,
+      "total": 37,
       "coverage": {
-        "name_original": "0/0",
-        "name_original_language": "0/0",
-        "name_zh": "0/0",
-        "translation_status": "0/0"
+        "name_original": "37/37",
+        "name_original_language": "37/37",
+        "name_zh": "37/37",
+        "translation_status": "37/37"
       }
     },
     "works": {
-      "total": 7,
+      "total": 84,
       "coverage": {
-        "title_original": "7/7",
-        "title_original_language": "7/7",
-        "title_zh": "7/7"
+        "title_original": "84/84",
+        "title_original_language": "84/84",
+        "title_zh": "84/84"
       }
     },
     "publications": {
-      "total": 2,
+      "total": 17,
       "coverage": {
-        "title_original": "2/2",
-        "title_original_language": "2/2",
-        "title_zh": "2/2"
+        "title_original": "17/17",
+        "title_original_language": "17/17",
+        "title_zh": "17/17"
       }
     },
     "terms": {
-      "total": 22,
+      "total": 101,
       "coverage": {
-        "term_original": "22/22",
-        "term_zh": "22/22",
-        "academic_translation_status": "22/22"
+        "term_original": "101/101",
+        "term_zh": "101/101",
+        "academic_translation_status": "101/101"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 35,
-    "indexed": 35,
-    "declared_total": 35,
+    "expected": 340,
+    "indexed": 340,
+    "declared_total": 340,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -451,8 +608,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 5,
-    "r1_provenance": 5,
+    "files": 39,
+    "r1_provenance": 39,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -495,85 +652,86 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 39,
+    "total_units": 360,
     "source_count_distribution": {
-      "single_source": 39
+      "single_source": 360
     },
     "confidence_distribution": {
-      "medium": 39
+      "medium": 360
     },
     "consensus_distribution": {
-      "tentative": 39
+      "tentative": 360
     },
     "evidence_status_distribution": {
-      "source_backed": 39
+      "source_backed": 360
     },
     "isolated_units": {
-      "count": 39,
+      "count": 360,
       "sample": [
-        "persons/christian-jurgensen-thomsen.md",
-        "persons/croesus.md",
-        "persons/daniel-wilson.md",
-        "persons/louis-leakey.md",
-        "places/mohenjo-daro.md",
-        "places/olduvai-gorge.md",
-        "procedures/levallois-technique.md",
-        "procedures/potters-wheel.md",
-        "publications/book-of-the-dead.md",
-        "publications/kaogong-ji.md",
-        "terms/acheulean.md",
-        "terms/aurignacian.md",
-        "terms/bireme.md",
-        "terms/cave-art.md",
-        "terms/cuneiform.md",
-        "terms/cylinder-seal.md",
-        "terms/egyptian-hieroglyphs.md",
-        "terms/erlitou.md",
-        "terms/indus-seal.md",
-        "terms/jomon-pottery.md",
-        "terms/microlith.md",
-        "terms/mousterian.md",
-        "terms/oldowan.md",
-        "terms/olmec.md",
-        "terms/oracle-bone-script.md"
+        "events/centennial-exhibition-1876.md",
+        "events/great-exhibition.md",
+        "events/jaipur-exhibition.md",
+        "events/treaty-of-waitangi.md",
+        "events/werkbund-1914-debate.md",
+        "institutions/aeg.md",
+        "institutions/blue-rider.md",
+        "institutions/buraq-press.md",
+        "institutions/canadian-pacific-railway.md",
+        "institutions/casa-de-juan-cromberger.md",
+        "institutions/century-guild.md",
+        "institutions/currier-and-ives.md",
+        "institutions/design-and-industries-association.md",
+        "institutions/die-brucke.md",
+        "institutions/east-india-company.md",
+        "institutions/forges-saint-maurice.md",
+        "institutions/ganz-company.md",
+        "institutions/gebruder-thonet.md",
+        "institutions/german-werkbund.md",
+        "institutions/gobelins.md",
+        "institutions/government-school-of-design.md",
+        "institutions/guild-and-school-of-handicraft.md",
+        "institutions/jiangnan-arsenal.md",
+        "institutions/jj-school.md",
+        "institutions/kelmscott-press.md"
       ]
     },
     "candidate_debt": {
-      "total": 14,
+      "total": 185,
       "by_origin_type": {
-        "source": 14
+        "source": 185
       },
       "by_candidate_type": {
-        "unit": 14
+        "unit": 185
       },
       "by_state": {
-        "deferred": 14
+        "deferred": 185
       }
     },
     "candidate_inventory": {
-      "total": 54,
+      "total": 579,
       "by_origin_type": {
-        "source": 54
+        "source": 579
       },
       "by_candidate_type": {
-        "unit": 54
+        "unit": 579
       },
       "by_state": {
-        "applied": 39,
-        "deferred": 14,
-        "no_delta": 1
+        "applied": 360,
+        "deferred": 185,
+        "no_delta": 31,
+        "rejected": 3
       },
       "by_lifecycle_class": {
-        "active": 14,
-        "terminal": 40
+        "active": 185,
+        "terminal": 394
       }
     },
     "research_debt": {
-      "single_source_units": 39,
-      "tentative_units": 39,
+      "single_source_units": 360,
+      "tentative_units": 360,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 39
+      "units_missing_hierarchy_assignment": 360
     }
   },
   "content_quality": {
@@ -593,7 +751,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 39,
+    "total_files": 360,
     "total_findings": 0
   }
 }

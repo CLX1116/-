@@ -1,0 +1,185 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-canada-australia-new-zealand",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md",
+      "sha256": "sha256:cdc15987d187e81261baaadf76b3728e0413dce2b73160165a88dd665ab770a8",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/content_list.json",
+      "sha256": "sha256:cf5213701b95c952db4fc6f9756bb4ef006737e7c9415258768cf0bfa3bbffd1",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/content_list_v2.json",
+      "sha256": "sha256:8da52c9a663a6800d6377d086d168605d20ad411728ca8483e0dea064dae3f36",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/12d204e200391f7d5fc3333e625d2a30f46ee33dcc8570306f64d3124689f99b.jpg",
+      "sha256": "sha256:7be5e91ac10e592f59bd25d0adf06674b5de63d6f4d325109599e74b77e2a5b4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/215a5d5b076585c5e98c4cbd577b3cd229306aa5f147ff8866ab0265c8d8d032.jpg",
+      "sha256": "sha256:965de7cfe981ad16bf772819cea6b362787433f909d985fbd52e34cccd86a26a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/238a9c2ec6715fc97c4720d3f16ec4f8e63f11f65d71fe24084ecf073dd6aef9.jpg",
+      "sha256": "sha256:164537d780784b75c0cdadfb4a50b4423bc4cd84c74e2a9b494e555fce3aaae1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/2580986aa72e8e692d87f9541650da46e5ca7e506e1f4958c8714384667824fe.jpg",
+      "sha256": "sha256:e960239214bc00505a1ec6ce40bff0c4f546bca5330a35fc3b515ac85a81a603",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/2e5f9118e0e3639edf8c65845c5f86a6a7118c08d274e95a29a8a299eb3acc7f.jpg",
+      "sha256": "sha256:4b30775bbeb47e23c86dcd41caf24ec78ad00dfc4728f5350d36d26a405a8ac3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/3e17f1136da8d411b2a5167067429fc9eb4a6a9757f5ab936f3b54ecdbf39a77.jpg",
+      "sha256": "sha256:ce8426eba4ac042b40e61b2118f4e22cc3199d994da4d944310369ceee3ffc10",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/432409288d2b3303dc68b37b29c8bad63e186d22ad1480cbdffe4a8f0dbf6822.jpg",
+      "sha256": "sha256:a1d3d284030911b6244151842f8c5f1058ba1c62ec419fb4c28d74ba3e99a594",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/456430be1aa457d563e54049e0976af9202b673419f302a78a807df1e3aae8f5.jpg",
+      "sha256": "sha256:19b92d8b2c742ab868ed89bb164d75cd700f154f819a5d07610ba34ed586ec11",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/49962f326b3486df1695e5b0f7c3236164db3130d48a5d4053144ad87ad5981a.jpg",
+      "sha256": "sha256:588e95de900e30235055f0abf1630692199ea1b2b27ff5a8473437697978eac7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/7d00f4589e3789a9549f16236f1992dfdd745be80c75b61f20a4623404cbea1f.jpg",
+      "sha256": "sha256:750d1d0a6c96d81ca989b83343791466b576aa61d687d5912b6225afb7e40826",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/950bec647e3a39eefda5d7a5e30dd9b30fdbb12900e66156b17390edc05d9019.jpg",
+      "sha256": "sha256:dce75a6052585c4775830be474ff3523c7036d4fb86b5633f65aa53f148eb358",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/98ca2c8bda3052f568ef5c4aedb13a436c30c3f8819b577c4f60a91553624921.jpg",
+      "sha256": "sha256:7508af74d3c06a707c4a1ca335254f32f95c51fb07384c3639b734c77bdfee1b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/a1eb6037f5d3a3a434832d332ff0f3fcb74d0aba7e4bff644741eff75ede8fbe.jpg",
+      "sha256": "sha256:d54fc826ff2803533f228d76da9a10273fba86278497077235b65261ae95380e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/dd82cc48f9ec15f9483ce779d376b265f1659d19e13462e39e78462b924d9a78.jpg",
+      "sha256": "sha256:53251128031ab17aebcc86f7633597e6a632f007c72be370e256198ff31558ea",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+      "sha256": "sha256:a8cdf94b45b1a652807b33c8f1dfba6a5fa0625c52ada93abc31ba908aba111a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/f7b836f9eb6db958d422910cc9d73cbdfeb3dfb4318e1195947e7371999cd397.jpg",
+      "sha256": "sha256:7017a5ae09dc815a736d85a81c3fbaf72312bd97de472e8a4c0060a5008132d1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/f8a87ae843ea203d14d7446893b52cbad2207680aa20b3930ea4b6afb1aee95b.jpg",
+      "sha256": "sha256:4717a4c6bf43fc666dd1613294679447e7f088a4fcb723ef2ac2727a046fbc38",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/images/ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+      "sha256": "sha256:c62c22e1d8c77300c5b85430d8cf5a41a5124ce7d51a87b2603e5f51e9d98989",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/layout.json",
+      "sha256": "sha256:9221299e89c1c943f3d5db866a7fd8398717aefef74c603381c8e15aadcab3ef",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-canada-australia-new-zealand/model.json",
+      "sha256": "sha256:20218541c15316d04b22f9eff697e15aad34f687af1e4ca26c3902df4ef0200e",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:20a744c0273f07a2d29fb883512f77fd95b666709476decb809a91e2110a574c",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 38,
+    "source_blocks_reviewed": 38,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 499,
+    "scope_lines_reviewed": 499
+  },
+  "candidate_counts": {
+    "total": 22,
+    "applied": 18,
+    "deferred": 4,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:20a744c0273f07a2d29fb883512f77fd95b666709476decb809a91e2110a574c",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-canada-australia-new-zealand/ch14-canada-australia-new-zealand.md L1–L499、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:93fbb91d9fce0fb0090910d5138fbe0e8e1455371aaeb12a66cf080b0174e3f7",
+    "semantic-units.jsonl": "sha256:2e57b5d9155bfea336927e685b1ddf4fd3f4fbd26a8dcdb8dc12a2c750a718e3",
+    "candidate-ledger.jsonl": "sha256:96e66e6d39f14ce249833857a9373e004123cd4ece62fd4e13307430c728aae2",
+    "summary.md": "sha256:e2b11749c7a74e79db73abeb417433e0ca873b2ffd57c26494aa3e4cf42d564a"
+  }
+}

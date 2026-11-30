@@ -1,0 +1,173 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-arts-and-crafts",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/ch10-arts-and-crafts.md",
+      "sha256": "sha256:8679f85bcd34926497019860d99af6be56e8749c82b0d50ff2acae0b1faee830",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/content_list.json",
+      "sha256": "sha256:c036e535aba3a31f335922fecebc5adff2d15cdfb6bb6837c52247014fec8ae1",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/content_list_v2.json",
+      "sha256": "sha256:dabdb038b0518bc69a4a4dd291b082103c453de916bbd2912667b90c19c7f506",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/1246f14769982d1f77ef672081c4de54f3f0b1847792da90a709490b929c0d89.jpg",
+      "sha256": "sha256:9ae68f68b89ef25688eeae1771d14cc6ec039e80e9ce73027353bd0451108c2f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/188331e0b00c4fa142983fc713449f040c352f41795c0bb159a1d2d295a51dd5.jpg",
+      "sha256": "sha256:a9104a353ec4a30fb44b08b7c0ce3d4a8cf7364af6dcbfb939e6f3dbcb33d425",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/18c6d6f2818f8e3067375d956623492afd9667e2fd80653f68c503ea68cc330b.jpg",
+      "sha256": "sha256:277c60abfc6f24ebd5cb45a84f39deb3e1b66fa51ad3cab2d3c20bc54c7f7211",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/27f49ef3d11abd59240dcc1aa660d2721a1b57eeaf397399d2f6c563c1ade537.jpg",
+      "sha256": "sha256:42a6c16cd4a80e8cc6920ae49f1c8797ba289a3dbcf89d8d2a3126e8fc71f018",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/3b63f7b7c3314707490bfbea70c8e2c4b200cea8fa2e6c059a654478655cf136.jpg",
+      "sha256": "sha256:0037c7282fc913d9438e4c9b4f3e07a3b8cb75a0dc5ffbefc36d8f484b9b34eb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/3be92fea14011ad912564d3814d175aef9c9590035411c353c20dbd515f95316.jpg",
+      "sha256": "sha256:307a0637db612fefd696fdc62c877d35f38d523b833d7513d601e572ec14e389",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/9e086db392a3f8e46cfec848323554cfe33f4a6e53a7708a79c2d91661498d2d.jpg",
+      "sha256": "sha256:04064384eea4d06a78dd9a7c230beeb7feabc077f798c7eb604a20dae58ffd6d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/a2ce64ea7cd8a994daef8906779b1674ce4e469cde971ad41217c856445699d0.jpg",
+      "sha256": "sha256:b47d26ce854f02aa707bf8b538790efe5e4dfa74e2b418c1d8a5c4936cdf0191",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/ac35764cfea83916cbada9de285a0eeb252ae887290fe3260c5cd929c01808f8.jpg",
+      "sha256": "sha256:2b49f38fb420b1550f363996abbb3a2f54253a3874a02308aa9139202bdf24b0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/c595167366236155f415abeb79ddad25ed093c1d22f9d6c45f8baf9d303dd2df.jpg",
+      "sha256": "sha256:b2d6a3e9f230ff899a06b7053f5e9869536bd6a335f864e74525daedf811156d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/cbd3787aba7ef3640e00258ba747b2596c813fc562c96e47f237cc05ec996535.jpg",
+      "sha256": "sha256:823b047d1a54efc371364108d79d887ac9a26dc5c538ec7d71fc20a8e6ea0edb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/cc26d54dfabae2398cf752f2ba2a7580183409c021171d5f5857cf03ab1e4bc6.jpg",
+      "sha256": "sha256:65a3274c1ab36665b13ca685dba5eec4879570fa2e669d9bb5f0a3a79b56443d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/d268fbcd8d9d056d6f6890a775c2fc2eae260fe84397468798b1df87c4b9b6c5.jpg",
+      "sha256": "sha256:a0b454c4845993f748da7d4e9781c94eefe1688c87a0015f957829b06a723274",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/d2715579f60490b11682bce65948ab02f9661db50e0032e9127d413189b0cc18.jpg",
+      "sha256": "sha256:f5c1cf359be7de94c4465b59f7f77883354782d1a9938652cd65e39b736915ab",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/e6a6220cb469d93f70d86ec64788867dbbbef8fca06d07924a813543ba2e0952.jpg",
+      "sha256": "sha256:96b7e9839e68791eea253b81f6ee6a5ef67cb43c9b5f553b59a5df9b11b3a199",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/images/f0497cca4c0f9a04ac64f478d9e88f2d607663222a3d408c84f6bdbd906e7433.jpg",
+      "sha256": "sha256:bda90acb9d893f1f85189b993ab9d8ec50b3bf8182e2de25f6285083db408785",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/layout.json",
+      "sha256": "sha256:df4965c3b25ec9b22b2d3b7cc26ee24764a32de95591daafca83e9a0fee771e9",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-arts-and-crafts/model.json",
+      "sha256": "sha256:bb62d2a1b821ebba35ada88fc3c7b3fc739b273d886fd0762bc871d7abb109ec",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:7d9060e099015f8d6d606cab7e023966463a3ca6aeca6f30d095a942e6b6defd",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-arts-and-crafts/ch10-arts-and-crafts.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 32,
+    "source_blocks_reviewed": 32,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 432,
+    "scope_lines_reviewed": 432
+  },
+  "candidate_counts": {
+    "total": 34,
+    "applied": 18,
+    "deferred": 16,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:7d9060e099015f8d6d606cab7e023966463a3ca6aeca6f30d095a942e6b6defd",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-arts-and-crafts/ch10-arts-and-crafts.md L1–L432、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:99b8e8d775bf874e1c4bdfc095dccae0a8da7bc82005cfa744895d5013b9c2db",
+    "semantic-units.jsonl": "sha256:b3ca4791d7cce7c7ecd554f7cefcd806b33431cfc10bd6e5bb4a5656e886b541",
+    "candidate-ledger.jsonl": "sha256:f2e50629a73b047eeaa20f316ee058f45e64bf5308342a20369bea8ac9ee6a81",
+    "summary.md": "sha256:18edce4f9b03b7fe80644be10ec78d478c88087037814a4cc81bde140faee2c2"
+  }
+}

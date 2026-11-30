@@ -1,0 +1,317 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-united-states",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-united-states/ch13-united-states.md",
+      "sha256": "sha256:0c9aaaed0a0d4e144dbe07311689e6238fb103149d7fb74811f2e847d06eff00",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/content_list.json",
+      "sha256": "sha256:79381344b2504a8b5b75c0aba46efcaffc91ba48fff83e399b78a19b87af8cf4",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/content_list_v2.json",
+      "sha256": "sha256:6d882a1f26d8b6a09c84c54609510a13f44267759844fc538ab62cb9d013d086",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/03b14f663e36f52fc95bc6ef902a51e874d4270de5c1921c2606de653a1d4e11.jpg",
+      "sha256": "sha256:6d72bbf517d04c63fbdf2e5d7582ba597116fa3d97dbb7a58222a36a50b5acc1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/0ed5d1c3d0a9626a23dfada90af33cb1e25b339270e25c9577d09543ba6cc720.jpg",
+      "sha256": "sha256:3b209ff656d0128cccb54b2c698b5c48964d7793af1b13ff434af021a46e3f9b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg",
+      "sha256": "sha256:341a51252dcea6217dff35eeb89af3fbce00e4b65999a793b45c59a3a8cbe33b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/140adf51de095414f91707b94d2b9d4a6b9d005d2709fc832005fb6eadfa01a6.jpg",
+      "sha256": "sha256:5569a87c8d5e2d9baea8ce0f068e1a1d24ccb461562bf87aabeb2248fd04c54c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/20ba86b587ecd1df0d8de583478bb73a8d6013469ce244d09087345ad3e82225.jpg",
+      "sha256": "sha256:0074f601cb38e25d241f24b85f40019c4615008f1cba7e2a9a1ae600508d9ba5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/2aacd9835e4c2f0c78cfeca2f77d282e36d52e9c923932d4a6a755217bb20081.jpg",
+      "sha256": "sha256:1ba809bd7a0191ab3bc4060e25fc81f0f1650d9bed2f09c9874aff84074301d2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/3c2c94125b57be671286453a7ee001e224d72e5b64fbb78122a37849f7502c6a.jpg",
+      "sha256": "sha256:82fa8849e83dc629c67e44eb43c65eaa7a2e3d2bbd7c1240a6d59c9a4273688f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/408a8d01d35b45b6b313ce4f7be3ae457cd876aca13a0956dd027d8bc7f39e8c.jpg",
+      "sha256": "sha256:ec8185127bdc683248d92e017fd39ce5baae76c0b286b8dceab4256679fdb51a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg",
+      "sha256": "sha256:186f58ea84c4f960783a454ddec9cfc75acd35af59425d5a0e98bb8cc0dc9cc9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/4354a1f3aba3a31d56e22dedee57b086e2562f8753a9ec51ced7ff9b4f5cac93.jpg",
+      "sha256": "sha256:58a6ae9fa357419c8358fc47c3e5404c8d37f66da30e54ae31c4a56acc9c00e3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/47ec202892faed0742db1ea2360f6d19eaf41ec1de2a062315318537df6cce90.jpg",
+      "sha256": "sha256:949fb473a80a6ab4564b5ee50041bd9c7c4185bbbc8242d64697f7279b52aad8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/54ce731441166ee805b580da31ef03bfc89503477e446c87f6ffbbd2cbea6bd8.jpg",
+      "sha256": "sha256:c31dce727e46c51b440f26bd85207d21f825c67906b24321f5e8b15a30e809c6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/594c3f558fa1ce827c8f8e54b439f0da7d28c55f8c9c88a18ccdec0a14c009d1.jpg",
+      "sha256": "sha256:26525c7a97116a14a6ffbe3523019472a13711eb260b113b0b416513e57f0b07",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/5ff0e61eb39666fd178aa87d00e9d04735b064548031533d06f3f9ca2659f27a.jpg",
+      "sha256": "sha256:4ac6cf9362c6437008c392e6a2c038eec1e0d6dd6420039f89b82d4ee9c5c6f3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg",
+      "sha256": "sha256:f4738713db432af57744d6eeb76fc9d24b482124386c245ef575e40603c098d6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/788e19331bb557d66191adec0883fadaf87c7a489b94da4edc0c3e0d3465e48d.jpg",
+      "sha256": "sha256:1210fd8f1c79ecdbec1bf7951a74dbef7fb0b6461090eb14005216200c649483",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/7ccb40ed29220869f875aa84075c15be8ce07b3227f1c6e05bd04cd383fc48af.jpg",
+      "sha256": "sha256:6e0f6359e0106316eaf90648f994947748677f65bf6559531d6a0f15e6a080c0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/7cec9b8187154b229501ad4aaae300b57a9cc357b0a6051a0a4653b465e3a1ec.jpg",
+      "sha256": "sha256:8de00a6e587ca72920013f079bf77bf3f09418cd4065d27a627eb743e51c2159",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/7e373f864f2ce4615f5d56d1c02d9ae9911ab36ab405b224a2da3c7fb30f80bf.jpg",
+      "sha256": "sha256:dcc355121c93e24e6c7d1dc1ae94b6c2308bde2a21bd83960adc32f4aaebd17f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/827523b9129c0b20a8016246fea477a6b36257de54f45f1b394c34ce853ed218.jpg",
+      "sha256": "sha256:3dc9eba6778b593a87ab83e1f28685c9f9ceaa1929657c692d46852da29c02c7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg",
+      "sha256": "sha256:7c34682c265e85f6f0147e6dc5cd8e6ff09cb6ca4ab057029a5f173a81c27549",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/8d78097048cf20733a95a51dc142f8a19df5798d12ce01b20eebc7141f0de50e.jpg",
+      "sha256": "sha256:fc262a2060b67ab71ff71a821da6d94c1ee5945f84e50bfefa5e72918e3c2a61",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/9b13dcaba46c455b809c99b24ba085c231d80cd40667b703ee3e6625aa1898f0.jpg",
+      "sha256": "sha256:e907f504ee4e6d8b65bcf632467941ed6b35e1c896aa6774d2b2d2e8c425571a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg",
+      "sha256": "sha256:538f2ed98da55f43b5a81d790ce4f48eff5b1179499d17ee21d93de4fb52bab4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/b649201642f1b706c0ce6d20b0fbd7fb10c79a99623a167a6c80875a415c05af.jpg",
+      "sha256": "sha256:e7c111ab52a8e904687ab5a03b3cceca14469db41a5dc9e0898101b7273978f0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/b91856b523529ce36e2175d6460728d94ce9a46b768a898858b0dd25e16204be.jpg",
+      "sha256": "sha256:2011d4201a6f75a1cf7f5859f574f3d8929345bd312a4090d45e5d7e024723fe",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/ba531c0bfd7775d8a06ce9761bdf6a744d982141f0e9ebffe7c938d0c2843e89.jpg",
+      "sha256": "sha256:a75179bc0d665dffe181c3f8aa388354a51b80ef8f7ac30ce7129db0578e87b5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/bccf87a693d6894ade0aaa00e9d68fe6dae759ef239452025c092d224e7b3370.jpg",
+      "sha256": "sha256:c26fcb8d92fa3f32936c684215bf10d9f05d89753c1ff6fc60def10dfbe47de9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg",
+      "sha256": "sha256:15ab68e149264609016ac3e6f7122395b0c68aba06c56ff1f39ee9e7056cfd2c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/d274cdd54bfe83d80dfb16d67b9f8a9d084ebac6899fa3dad83118623b12f2d0.jpg",
+      "sha256": "sha256:4cafafdfe2093b1165f89afe67396bce8524833256867c991adb66a88f9b41a5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/d2dc1dd48ae8060895a22a7f96659c3071e20768729f348b0f93c7798718c1b9.jpg",
+      "sha256": "sha256:c38db91310b7122a43f0690e60c16dafd7733f8c60bfac5485a946aa211afade",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/dd66f91f833e8634d69906ed493f8fc40b19743c79e037df2c512b59f72684c8.jpg",
+      "sha256": "sha256:bb3bac990463da1bbcc10dc119d1c4dfdaf4fa049eb09e3ca92918b588b36ff8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/e0ee36e3bc664a93947a9c4edf9125cbfc2160a212ad92182ac302308515221b.jpg",
+      "sha256": "sha256:6ec74ffb3ca85328fdefb099f593e78306771ace2f566a773ae0330d7f0d3efc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/e1ffbba42362f199ef619c55e5ee35a511f2720783d4014bc9d0a28bc2c90dc2.jpg",
+      "sha256": "sha256:b05b2268a90d74bc8d21c4faebaf739c3794438cd507701256edf339189e8eef",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/ec2cce3c28d6f3d4136472bfa43973d0869df962b605037148fd70ae1c95fccb.jpg",
+      "sha256": "sha256:231eeed537f26c820d527bb19f3c60482c94decb2cea6a5a12b152390448cc55",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg",
+      "sha256": "sha256:907fb5e705999eaeecdb8b3549092d05397a44b10f702bb348d06db9dd2f4d70",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/ed763d268a22f90b40da0a5def8c4e1757beb3149fc84e8ff575796b790e57c0.jpg",
+      "sha256": "sha256:e84806db27de19c7a3596394e61a3ffe52303d653d5ffbedb66677400201b62f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg",
+      "sha256": "sha256:c05f0c1760e1319c3b95c13122676c9d1eb9f9d5b3f3d05664b9d0a3953b7330",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/f45cf897f4df35946856483f9d49c41e6136b11ba7be1c2a3c0556f57092be05.jpg",
+      "sha256": "sha256:ba254ec70085df137c5a42f20be92ee1c7dd2877fd408573b4b2416f4e823b57",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/images/f5cad1af7854db1f21fa65bd69de46927a893bb3d5690fbcc63c5ebfe95a8dd7.jpg",
+      "sha256": "sha256:734dce96c361243f8138f49f0b59e55d42265638a08a5df388a79474481b6c96",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/layout.json",
+      "sha256": "sha256:dd8df4119b9e4709b45719c2a0cf1ecaced1954c6c535d373808d365572dc905",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-united-states/model.json",
+      "sha256": "sha256:e67f687b83784fe2eb8fec51e8ecaaa4ffbf92b52233d425373ec3a11766426c",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:2c6e6df15b35158f3ffca6d77388b83b64894367a5e169dfbdf3180924e21f79",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-united-states/ch13-united-states.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 48,
+    "source_blocks_reviewed": 48,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1050,
+    "scope_lines_reviewed": 1050
+  },
+  "candidate_counts": {
+    "total": 33,
+    "applied": 25,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:2c6e6df15b35158f3ffca6d77388b83b64894367a5e169dfbdf3180924e21f79",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-united-states/ch13-united-states.md L1–L1050、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:83793aef286cc5e7d8f9a99dd2b56977b22d742e3b15d070790b18baa26bd091",
+    "semantic-units.jsonl": "sha256:06d1c18ba37ee8c2685718b4b51c9026465c2045d83400ceac92eeaf604b7001",
+    "candidate-ledger.jsonl": "sha256:f19bb6daa16010da024139a96469936901832602fe08ada2cac297cf35117978",
+    "summary.md": "sha256:38010f43afaa346b0050c6eca03c9e99ced9df600510b122cac5b8bcfba52d0c"
+  }
+}

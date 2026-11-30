@@ -1,0 +1,281 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-art-nouveau",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/ch12-art-nouveau.md",
+      "sha256": "sha256:ccf1d71c2d2ef0ac3f92d73f7057cdc4a9e73a27ac1e850480f12eb4514f7d52",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/content_list.json",
+      "sha256": "sha256:e4264d50dbe6eb969b3e86e2937e20e98b4fe35e55db31bb1419886a87ba02e5",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/content_list_v2.json",
+      "sha256": "sha256:f12d46f5442788cc9d40bb80946b884c78cbccfc1f0377dea20e9034fc407294",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/096a37b04299391159822fd5c4286316d95f78ace9410ac8213c1ab879b86748.jpg",
+      "sha256": "sha256:ae29f6485df344d161e54c6f365233565a56b80958b8a1dd5fb672982ca4e41e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/1016ba7c4a52715600a4f4d028574bac73b0ffeaaed7cccc57e9e78dda32fa04.jpg",
+      "sha256": "sha256:92b9a020a23e1c99fdf41b2e2bec0dc21ebc09cb74b46a9d7a2775937cc229c9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/19cfae64f552996e5ae64563a1e549260bcc5b1bbfd80499d2916d80ebcc3eaf.jpg",
+      "sha256": "sha256:8ed3a9e5be88c3f62c6ebfe686379360a9798ffaf2e80482eb6b4c59c8940968",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/299cec30fe2d5d6e12d6f546c0f7c7c8e97dc890e70c07e8d62ca6a04b1c966b.jpg",
+      "sha256": "sha256:969206e084fcc765852ac4408cc8578be2ca3bb8628e86c75300f7018960e7f0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/2bb16cca6d95ac75bbcab7cfbc327ed5cae851811ff612f65c9d1e3088161507.jpg",
+      "sha256": "sha256:22fc12a9279cc0f121f989dd18e84ff2e5ef3997b7e5c636af5144fdfc411683",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/305f6d1a7f3775da329fa192ff569ef35e50faa3b495a2957cc91d18739c00d2.jpg",
+      "sha256": "sha256:b0189e5ac33dfff45429e188587135a8f299cbf84a365259ec84b1131ce969fc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/337c55775a9b3dcb0f8e9f17e13790a272d0be7dca559b6c9466a01f9873a269.jpg",
+      "sha256": "sha256:3ac6aa9172261fbf28ac0d42cd6ce9895bf16bb61d0ea8394237249c6960f06e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/365b99503a3794bf29adf8665a30f1c98cc387f411875f6664be627757a682cb.jpg",
+      "sha256": "sha256:e48d184404f205fcfe3bea13b1de1cf640848245cbd7a6b4949bf1209e526b0a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/43a413ed4308726302668d00aafa62cc15cce9ca3f03cd2a19c92d4b56c439a5.jpg",
+      "sha256": "sha256:70d6eda08b37a6a6fec20f958c32e9d096768352041fd17f07befda1754e046d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/4bf248160aaaedafa5140384d37f02735a89be3545f124d23cc9eb38fb6b4d9b.jpg",
+      "sha256": "sha256:be147bbab508bd60daaa84df5ca8b54080a4e689ea0b83bf4b8d6cf83e2b9c8e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/4f3eda7688f4f6a803499454c8a08028ad2448c681ccad2e0722e3dffc801485.jpg",
+      "sha256": "sha256:9f08a4c5c9ae0aa1956ef566702cf7d2a952aaf3f86751c03473afbd6b4965c1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/51ca1e7e5e48f9df497a0edac7026f17b2ed222e2badf4b4c610ea90b621ceb8.jpg",
+      "sha256": "sha256:7d9dfc32ee3f5ea2e6bd49d9404b3789090aabf11f859ab4ead6d7984e85589f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/551c05f4a36637ed08a334401ce4868821db618bea0ea7a074cd6f1556f303eb.jpg",
+      "sha256": "sha256:a57c0b818b27fd7f1db64480f0593769c8cfd48f44f55dec703e1a7c4c00856e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/5cd45e4c59657d26253c7934391d03f76d00f6d423103ef4e7a9cfd0138a8295.jpg",
+      "sha256": "sha256:8ca32692bad0618a10b8e7a4a395a06e61ebda5a5c7047ad16dbd24700e86758",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/5f886bb89e8902aa9fc93d1f1df1411af816d8c186fe532ae405638d950a3090.jpg",
+      "sha256": "sha256:085b160eee654bf92d33810cad69e1d0a179bcdebc4eba3045264ecf2e24342c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/6501b0bf5a9bba62e992fef472506a7157a0e655ad47ca1795f58ed3bb7c6dc7.jpg",
+      "sha256": "sha256:25dc929b965ce1a0378bdb2ce7405c2374694438e1196a253f96f77548a8ed2e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/656fc466a655cb94cb252f13968422aeb843387c6b05c3919b925c308549c35e.jpg",
+      "sha256": "sha256:b0edf09e152a7d695be84508dbb2fb2e608104cc9516c7391ade767fae617f3e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/6588b2494b859958b35dd5dd470a64236202e4b9fe6bca0d2c6f41c21fc8e19f.jpg",
+      "sha256": "sha256:1da3414b723fca0d15e4ef597c802299f7aaaf35f2f8dec280955c755795cddc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/66632c030ce08a00e744a7647ba71645091a391960bc1a804bd39bf0435e2638.jpg",
+      "sha256": "sha256:610df75a1566bc403fce0e8c8650e7007de7acf9f8278b9ab1b8db3c22f866fe",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/6af636cc4d9fe0c57d0946df27afb41a7ae46cc7871afec164b34db7bdcb5657.jpg",
+      "sha256": "sha256:40b161c2bdac49cfe3ece54c73087ade49636ef83fdeb8ab2f9c30b5b47ef62b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/75fcec8481447bc7acfad23f62df71ddcd46be3be433f75d3be15e0d53d2d87b.jpg",
+      "sha256": "sha256:d4f1d943adeb456632f44b18ab007d61df9afbc0937599bbdf79cdbae2c41e54",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/79294da8240acb9d91eb59d993406910b9a8e868d4ef839337698f2d903ed209.jpg",
+      "sha256": "sha256:13486b88f323f64b91d0fd6a95e4f547373a09eb79377b24ab502da1ca290f41",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/8239fd52bac2b5a3ae9e08058b7f0cb1b569183a6eef3e05f8965116f0f588c3.jpg",
+      "sha256": "sha256:eea5ae09c2e44ab4a2d9de6168167186f3362dd57478d3891e11e3be7aea651a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/85e6b0d84a4e01d27bc59169e606c55ba1a85f108c9336390243156211fd8cbe.jpg",
+      "sha256": "sha256:8ff22abe27ba842c52109beade5f0db366b261baaebbbc2ab6b2d0688005d11a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/8a58ccda842160ecfb1ea6584de17d518b41740b7c968878548eeb81f50f46b8.jpg",
+      "sha256": "sha256:a846a30e23ea9d0eb33a70aa0d29280ae7df9be265fde73714fad8955288f6cc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/a78cba5e2673748ecca8aee6b04db82438f8ddbc4c328be6b6cb9d9831f317eb.jpg",
+      "sha256": "sha256:6b082d80705861aa1fd79b13ef23cb7e5477cd6cde9260da0e9b757aa6a335cf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/acb5dcf2152733ee4403f8d3c8d5a21b9e24582c9948c00f487e8a000b4e5b57.jpg",
+      "sha256": "sha256:e466e74b0e6b33734cbe3a758fe4a491ca6b60baf040f468306ddc38e691aab4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/b736d7f8961cd007600e96173ac64578d90297b556aa0a8cdd9070f5d9bcab30.jpg",
+      "sha256": "sha256:dacd253f0632ec2cb8e7bda17c420ab3858e55bfe4f5872798dcb8518139d583",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/c172255e1d3fcd5c52b2e36520418eceda88845a6fe49c440a063d0b2d6a6b4d.jpg",
+      "sha256": "sha256:114cc25ee8b53b4738229e4c7a676fe3b67a8c58a7fffd5abd32379fab783bc1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/ccb482dbb65549c34e927929e10b01e4511c8dcdb3cb5ece737fc4b610c6938c.jpg",
+      "sha256": "sha256:f2c5242694b4f3d9d728e11db2b1554707a436346c53a7cd86ab689f44375d5e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/cf2339bc79ed1dc3c7734c582e34cdac6917ef9a84d4569c583369e76d1aa01a.jpg",
+      "sha256": "sha256:4642724b0d659382b7b09e365b7250f2461ccd944a5468606b07890e65d3db58",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/d24cdaa61237864414f3f7f80d3cbeb7bdf11035d3d6cd06b71a9b169bb2e140.jpg",
+      "sha256": "sha256:2782e0f69fcbadc1154014d0e801e1f745f55a8bf5156666e1be0967b22a1a7d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/d87d5b3f8af32599f6c69283c48f47410fc3c267907294847158ace70a010ec6.jpg",
+      "sha256": "sha256:5b85e5a9caa6dcbe33dead8e0ef8bfd053de8db963f9a00b907d54ea5c2a2c40",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/images/e5755fdb595b488acf1c51c529cc54374c5f7e2244e753725f9f6fbde1024639.jpg",
+      "sha256": "sha256:bf9f37d05de7a992cd730dd2f8c53fef90d945d37800496994ddce82ead3fa74",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/layout.json",
+      "sha256": "sha256:40048be30bb28ec641d3a6dd6ba277b0e32da8704dcd6bf609966c781de706b2",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-art-nouveau/model.json",
+      "sha256": "sha256:523fbcee2c02b61d9b2cdb8faad404790eb00fc12e2f5961c124305fe98d543f",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:09c556f74ca13125556002cec8bbef53ce6b29399da49a8138499e6da9281d74",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-art-nouveau/ch12-art-nouveau.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 29,
+    "source_blocks_reviewed": 29,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 727,
+    "scope_lines_reviewed": 727
+  },
+  "candidate_counts": {
+    "total": 50,
+    "applied": 20,
+    "deferred": 15,
+    "no_delta": 15
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:09c556f74ca13125556002cec8bbef53ce6b29399da49a8138499e6da9281d74",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-art-nouveau/ch12-art-nouveau.md L1–L727、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e7690cb701a714f63fd92f181389ba3059fdb19c9849cc619a4f3c70978f2a68",
+    "semantic-units.jsonl": "sha256:3eeb79f8aa4030dc95ad717cd07dc643dab74bb2b1517dee44a4bbce091e8066",
+    "candidate-ledger.jsonl": "sha256:1d8720426a0f033b0f962c514d275b5d3d6bcd499a05541b58d98606f530551c",
+    "summary.md": "sha256:d05b2bc310c5818df6e2e7ddef7f3d2f95cfc1606b37ee0a67104e0c760dff94"
+  }
+}

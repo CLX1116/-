@@ -1,0 +1,13 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002", "b003", "b004", "b005"], "semantic_type": "historical_argument", "summary": "简介：水晶宫之后科尔的设计推动、卡莱尔的机械时代批评、拉斯金的道德与手工艺准则及其对莫里斯一代的影响。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b006"], "semantic_type": "historical_argument", "summary": "艺术与手工艺名称的由来、共同信念与内部差异。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b007", "b008", "b009", "b010", "b011", "b012", "b013", "b014"], "semantic_type": "historical_fact", "summary": "威廉·莫里斯、红屋、莫里斯公司及其彩绘玻璃、家具、壁纸、织物、挂毯与政治活动。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b015", "b016"], "semantic_type": "historical_fact", "summary": "马克穆多与世纪行会：宗旨、设计与《雷恩市教堂》扉页。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b017", "b018"], "semantic_type": "historical_fact", "summary": "艺术运动、日本美学、戈德温家具与惠斯勒孔雀厅。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b019"], "semantic_type": "historical_fact", "summary": "新的书籍插图：玩具书、克兰、格林纳威与比亚兹莱。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b020"], "semantic_type": "historical_fact", "summary": "其他行会与工作室：艺术工作者协会、阿什比的手工艺行会、吉姆森、希尔与本森。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b021"], "semantic_type": "historical_fact", "summary": "利伯提公司：进口、生产、Cymric/Tudric与设计师网络。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b022", "b023", "b024", "b025"], "semantic_type": "historical_fact", "summary": "私人出版运动：《木马》、凯尔姆斯哥特印刷厂、字体与后续私人印刷厂。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b026"], "semantic_type": "historical_fact", "summary": "设计教育：莱斯比、中央工艺美术学校、克兰与约翰斯顿。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b027"], "semantic_type": "historical_fact", "summary": "艺术与手工艺运动的国际传播渠道与《工作室》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b028"], "semantic_type": "historiography", "summary": "文献综述：佩夫斯纳以来的艺术与手工艺研究。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b029", "b030", "b031", "b032"], "semantic_type": "bibliography", "summary": "著作、著作章节、论文与学位论文目录。", "continuity": null, "loss_notes": [], "uncertainty": []}

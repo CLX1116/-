@@ -1,0 +1,12 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002"], "semantic_type": "historical_argument", "summary": "1900—1917年电力、内燃机与交通变革；设计职能重组与德意志制造联盟的兴起。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b003", "b004", "b005", "b006", "b007"], "semantic_type": "historical_fact", "summary": "汽车起源与早期欧美汽车：戴姆勒/本茨、米其林、法国车身与道路、布加蒂、早期美国汽车。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b008", "b009", "b010"], "semantic_type": "historical_fact", "summary": "福特T型车、高地公园流水线、汽车设计教育与早期航空。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b011", "b012", "b013"], "semantic_type": "historical_fact", "summary": "德国：制造联盟、穆特修斯、凡·德·维尔德、AEG、贝伦斯与1914年标准化论争。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b014", "b015"], "semantic_type": "historical_fact", "summary": "德国商业艺术：适当的海报派、伯恩哈德、海报与字体/书籍设计。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b016"], "semantic_type": "historical_fact", "summary": "法国装饰艺术、波烈与马丁工作室、时装插画、立体派宅院与勒·柯布西耶。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b017", "b018"], "semantic_type": "historical_fact", "summary": "英国：工艺美术余波、欧米茄工坊、DIA、丘纳德轮船与伦敦地铁视觉系统。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b019", "b020", "b021"], "semantic_type": "historical_fact", "summary": "意大利：蒙台梭利教育设计、奥利维蒂、海报与威尼斯字体；批量生产与工艺的总结。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b022", "b023", "b024"], "semantic_type": "historical_fact", "summary": "斯堪的纳维亚、荷兰与俄国的工业与设计组织。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b025"], "semantic_type": "historical_fact", "summary": "美国科学管理、泰勒/吉尔布雷斯、时间记录、办公与零售设计、审美标准与达纳展览。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b026", "b027", "b028"], "semantic_type": "historical_fact", "summary": "美国广告心理学、商标包装、插图与排版字体。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b029", "b030"], "semantic_type": "bibliography", "summary": "参考文献、文献综述与著作表。", "continuity": null, "loss_notes": [], "uncertainty": []}

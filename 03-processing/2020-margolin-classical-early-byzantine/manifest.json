@@ -1,0 +1,119 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-classical-early-byzantine",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/ch03-classical-early-byzantine.md",
+      "sha256": "sha256:f6921697e1dc28f4d95e82879641d3ba0534f925481dee7e0f2f6c076dd773ae",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/content_list.json",
+      "sha256": "sha256:6e59994a57caddb8952eaa368d82dcc57564c737f9cf4bcb1bc9e24503e27bd6",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/content_list_v2.json",
+      "sha256": "sha256:a0ab283c767d7054821e0e30128d5438584c0bb727af39ddc2618e3d4f88fe12",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "sha256": "sha256:77ededf546bf730aea031428b975f1d1eef5752afac73b8df83a591cf8b03d7f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "sha256": "sha256:eb276a94d8e2457bc1244cc7a645492cdecaae51f05357abbf69fb95d13170f0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "sha256": "sha256:d6fc87e54b6c2675ff7e9595b1b6f816d36b04eb69d029abfd047edd20a07fc1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "sha256": "sha256:8a36d0d6cb1d740ce577a21adcfdd241b7c9ca5f6dcf6acee6ff3e3d5db49190",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "sha256": "sha256:b42ae9faa8a29d226211a8e854b6744749fad474f527d1baf595a4b8a2948c1f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "sha256": "sha256:172cea1751c5fc9894cb3c6b9803dac399670c5106d3cfdf51a2fc4ea3763c74",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/images/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "sha256": "sha256:abcd2f6c9e32961191c5c9599e1b1ca7c2133888a1576288b9259d30ffcd4be3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/layout.json",
+      "sha256": "sha256:dd94ae8d29980ae4620da99841728f871abb76f9c859712ec70ecaa74356f985",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-classical-early-byzantine/model.json",
+      "sha256": "sha256:490d7fdd2c31bf5fce12aa3525b151ab18071a2cd48e34b00136556134254c00",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:6ad9a958f19f503f31c8b964d4850901acb92bdac5e4718785dd66d730214823",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-classical-early-byzantine/ch03-classical-early-byzantine.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 42,
+    "source_blocks_reviewed": 42,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 178,
+    "scope_lines_reviewed": 178
+  },
+  "candidate_counts": {
+    "total": 28,
+    "applied": 19,
+    "deferred": 8,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:6ad9a958f19f503f31c8b964d4850901acb92bdac5e4718785dd66d730214823",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-classical-early-byzantine/ch03-classical-early-byzantine.md L1–L178、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b89f1782ca1e18bc647fca81b3e90fdca198cad4a39474d031739b4eb259e57d",
+    "semantic-units.jsonl": "sha256:8928e162eecba365f51628938bf6de98cd61c50e72ddc58aa640ca1a358e839c",
+    "candidate-ledger.jsonl": "sha256:501615b47e9a5f9c7c1dc9d571e7317e88d11a9b295c69b7cf3217bc25567091",
+    "summary.md": "sha256:98b0d5742edce374ebe627411f11b7100ecc1e5571aa2e8f16b2b471bcbf6cae"
+  }
+}

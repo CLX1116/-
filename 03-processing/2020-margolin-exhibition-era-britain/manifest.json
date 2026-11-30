@@ -1,0 +1,143 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-exhibition-era-britain",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/ch09-exhibition-era-britain.md",
+      "sha256": "sha256:d4b05fe3f670ab1270127d7b4f4240b9208c1febb322efb461cc83f3fb013b03",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/content_list.json",
+      "sha256": "sha256:e277113c3ffd396245d5be890c498b78fea880565f4bbef75c4795f54a83940c",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/content_list_v2.json",
+      "sha256": "sha256:a4385b0443c6bc7e148a4c529af8f9cb33ade1c3d7370649ee00962b59aee390",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/014ec7068db32251e98e2aa4d8229495be120cd18c98f25e4a9e8e74248d5f54.jpg",
+      "sha256": "sha256:fb4adad546353ab54a0671c44aab8d260b997d850903595dabbf077c4fb92117",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/03334a2edae4496321edb9fa0507f3bf9b0ee65864cbf16d5885e6ab5c4efda5.jpg",
+      "sha256": "sha256:5ea42af7b0f903e77c4360aa6123138f1291c8d86be7c3f38ca7990d96fc68d9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/0aa5585f6af7ed21fe4f05e104ac69570af37760acaa906430452b85f3fbd3c7.jpg",
+      "sha256": "sha256:54500ede7bd74cd07923f3fe09ece0d59d91a42d1abab083aaba607ccc699b14",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/296b0b927559129e8c0876f2d2f8a089f1eb5d323c42168ddc8d65be14dcdaa4.jpg",
+      "sha256": "sha256:2926f818e0885bf6a5f5debcec1813c897e9116b4ba7023b6ba4d7705bcd7e73",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/2d4789de059508b9c9e29023ec60457ea565953f868e965998abbe19afb5deb3.jpg",
+      "sha256": "sha256:2bfac1de211ac9ba50f11672cdb8bf014146763520c2ae2c7203998709a9bfa4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/471800da043af2eaaef9eb65ed8ac18582d9352d8dd31b1f8dfc159ba59dd017.jpg",
+      "sha256": "sha256:78aa95dccaaec0b6af83476d6887e2b27a51272370c47b419d1cb501bc920fbf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/5b4808baf8c03438e31f1a66790fe5161d76782fb55f547e6061200606ddeee4.jpg",
+      "sha256": "sha256:9cf1f02899d1471c5860462bc46dbd042f62868f796814e024eedc05ad84be99",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/cf2025bdadc9dbf321172ae86ef68a33150303632100d472676ade32ef48e05a.jpg",
+      "sha256": "sha256:8d9a4c00d44f8879a05924a9d93b98151a688566f256c9d03fd2a8bafe9b6614",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/e82618d752af090704b93b6cd8e233690397fd101a33d7aa43ab52b80247d7db.jpg",
+      "sha256": "sha256:6674b242af795b21f2b2dd3161ec1d32177ed606773258990691beca0483f276",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/fd09fb5a85da811a263335e8310837fb2a8df188baa49a09edebde1efcf2c84f.jpg",
+      "sha256": "sha256:79309dc8284805bc8f0547ae9f2c6f90290b14e642a74f1383c447702b348050",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/images/ff19610bfd552cabc0207e6fb902b5e7effd75b2cd38dd7aa22bc1cbadcb0f2b.jpg",
+      "sha256": "sha256:782cf458f8201136467b9423fe678dd755593222f8b43e7aff206d8bc34525fa",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/layout.json",
+      "sha256": "sha256:c499c3b5cc20c93d1daad00ef6a6619381c519355ceebca7c0dbeb3333fa5ca4",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-britain/model.json",
+      "sha256": "sha256:926f0011dfcbc1c385c0e53168409606f2389807f2e89b1cb62f7d9e1655b80b",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:8a2ed46587307a9fdb51f152f6baf5ef622a6cb4be28d103a9c1d04d8adc4251",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-exhibition-era-britain/ch09-exhibition-era-britain.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 331,
+    "scope_lines_reviewed": 331
+  },
+  "candidate_counts": {
+    "total": 34,
+    "applied": 18,
+    "deferred": 10,
+    "no_delta": 5
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:8a2ed46587307a9fdb51f152f6baf5ef622a6cb4be28d103a9c1d04d8adc4251",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-exhibition-era-britain/ch09-exhibition-era-britain.md L1–L331、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:766414928e94c7ec02582da05189f030bfb9eb955ecd2997778b6a0da250116d",
+    "semantic-units.jsonl": "sha256:ce6e9c4e48794eb52903eef0d6851b73d77315c0250f0a62b627cbf2ea854cd5",
+    "candidate-ledger.jsonl": "sha256:91b065b8ec9567476facfc20dd514fefd62a6a1de3e195ed274169e6f93ac88c",
+    "summary.md": "sha256:9625db7268eb0768cdfbc9c31e10fdb8c55bafce63d53ba3289c9378869f2f92"
+  }
+}

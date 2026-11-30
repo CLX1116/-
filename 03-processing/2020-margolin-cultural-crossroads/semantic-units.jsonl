@@ -1,0 +1,17 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002"], "semantic_type": "historical_argument", "summary": "导论：16—18世纪国际贸易、殖民主义与奴隶贸易网络；英国崛起。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b003", "b004", "b005"], "semantic_type": "historical_fact", "summary": "西非贝宁王国与阿桑特王国的宫廷工艺、工匠行会与黄铜砝码。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b006", "b007"], "semantic_type": "historical_fact", "summary": "非洲头枕、编织垫与阿桑特埃斯皮孟座椅。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b008", "b009"], "semantic_type": "historical_fact", "summary": "拉丁美洲征服背景与阿兹特克太阳石。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b010", "b011", "b012"], "semantic_type": "historical_fact", "summary": "阿兹特克与印加陶器、Urpu 与 Quipu 结绳记事。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b013"], "semantic_type": "historical_fact", "summary": "殖民地工匠、行会与混血工匠。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b014", "b015", "b016", "b017", "b018"], "semantic_type": "historical_fact", "summary": "美洲古抄本、萨哈贡《新西班牙风物通志》与古阿曼·波马插图编年史。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b019", "b020"], "semantic_type": "historical_fact", "summary": "美洲印刷业：墨西哥、利马、巴西与加勒比。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b021", "b022", "b023", "b024"], "semantic_type": "historical_fact", "summary": "北美土著造物（桦树皮独木舟、圆锥帐篷）与英国殖民者的工具改良。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b025", "b026"], "semantic_type": "historical_fact", "summary": "殖民地家具风格与温莎椅。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b027", "b028", "b029"], "semantic_type": "historical_fact", "summary": "殖民地印刷、字体与《海湾圣诗》；《独立宣言》版面。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b030", "b031"], "semantic_type": "historical_fact", "summary": "富兰克林的报纸设计、广告与《加入或灭亡》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b032", "b033", "b034", "b035"], "semantic_type": "historical_fact", "summary": "印度莫卧儿工艺、泰姬陵、印欧家具与白棉布贸易。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su014", "source_block_refs": ["b036", "b037", "b038", "b039"], "semantic_type": "historical_fact", "summary": "中国明清青花瓷、景德镇、家具与李渔。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su015", "source_block_refs": ["b040", "b041", "b042", "b043", "b044"], "semantic_type": "historical_fact", "summary": "日本幕府工艺、船舶、刀剑、茶道陶瓷、家纹、印刷，以及朝鲜活字与谚文。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su016", "source_block_refs": ["b045"], "semantic_type": "historiography", "summary": "文献综述：非洲、拉美、印度、中国与日本工艺研究。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su017", "source_block_refs": ["b046"], "semantic_type": "bibliography", "summary": "参考文献表。", "continuity": null, "loss_notes": [], "uncertainty": []}

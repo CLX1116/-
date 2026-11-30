@@ -1,0 +1,131 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-medieval-europe-islam",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/ch04-medieval-europe-islam.md",
+      "sha256": "sha256:f47eed6d1ab8e9195d6e673ffd1b410d499defe3d99466b29e6a2833517066cf",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/content_list.json",
+      "sha256": "sha256:d958ead5ec5c28877274b41bbbdd031c6bf59e00f802f0ff5cdaf3165ae67fa0",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/content_list_v2.json",
+      "sha256": "sha256:640927a377e9ad61fb2c0361e2392b2219732e771f3e7d5642905fb40f51611b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/25185705adcc21c99555489ada4cc29d20c3b5e8555ae2f0d878eef307d33c8c.jpg",
+      "sha256": "sha256:31f85c595a95d4fef846c30eacd2dc40cb67c51eec8f3501656aef51751e80b8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/2aa4fb831f9007c130f9281525b0228493f42186f70add16762979fb8abba96a.jpg",
+      "sha256": "sha256:b9a879146ccfc311f605090571e8509441588db0f96a98dc73246736b058410c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/4106ce1061dc02112f07068df182eed464be1d88926e5465da2a3fc132c2f62c.jpg",
+      "sha256": "sha256:fe74f52b0ad580ec604187802670364bd2c75b2e644b48d2c455a8b7adeee10e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/4398d6a000df317839f5a3c3a97c66feba28ff79b15ef53e54bb63b1a2cb2b1d.jpg",
+      "sha256": "sha256:7e5acaf335fe2b9f97701d49429b3156b2fb24135a8c74375f2a3fa3e6ccfb55",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/6b1e881575485ef034b25915bce1bf0fe943f522447dd3ee83e4ac8abd1e94fe.jpg",
+      "sha256": "sha256:37c583488ef98817b3f6246126487879f44a925a23d927a4b2b2796b34fec14a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/765c505addb272398a6cccdd3b2070d0c8a2ff3e519bfce466a12a38a82c313e.jpg",
+      "sha256": "sha256:e1bfd51954e625620a2dc0092e1689446d33fb688b2259d2cdbbef6a54dbfa90",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/91a3b7edf49eb08e67a4e49f37011ca638787a244d6357994e71ce93d91fc6f0.jpg",
+      "sha256": "sha256:28bfd971ec1f752f15005c2462c97983225fea072bdd966f843c99331aff55c4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/b6ee3523178b8dd63f831087e9387efa7a5bf5cadfd680b530eda38f8bbe23f6.jpg",
+      "sha256": "sha256:77473ed10cb3751d07ae186285fa2efcde7f812ba878bfb038a98183d3b1c97f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/images/b9700bb08f95b6c8777e984a3037f2fcc48a67516d4a96c34247a98846107914.jpg",
+      "sha256": "sha256:9fd1e5c752f3ddf14091951f21ae9153325c8d8a17967fe8dc0a2cafc2f0b3ac",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/layout.json",
+      "sha256": "sha256:1c1ccbbbc7c3cedc90e77baedc8109df0c0bdc42ad3f4a85f162680b83c75949",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-medieval-europe-islam/model.json",
+      "sha256": "sha256:58a3345edf8c753539edbb6055ae395fc9da9425cfd7d41844f38d112f27170c",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:6c3c05faadf572eb05b0bee1d8cae2726871012f1b458d6075ffe7e798780503",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-medieval-europe-islam/ch04-medieval-europe-islam.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 59,
+    "source_blocks_reviewed": 59,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 242,
+    "scope_lines_reviewed": 242
+  },
+  "candidate_counts": {
+    "total": 29,
+    "applied": 18,
+    "deferred": 10,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:6c3c05faadf572eb05b0bee1d8cae2726871012f1b458d6075ffe7e798780503",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-medieval-europe-islam/ch04-medieval-europe-islam.md L1–L242、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:238e725ae73778c6d9238b712d5600bab48f61eac162c5cf0e57b83c3260e62b",
+    "semantic-units.jsonl": "sha256:34194c0c1b9c66ffd4792db9e5ec6c2543b2b38b37428c9d3114fb0755970595",
+    "candidate-ledger.jsonl": "sha256:c196b9ce13bdf941103cee897b203af8c85f23bc5f641f130f21302b847c5522",
+    "summary.md": "sha256:86b4ee5946135d0f6088a3078f7ec26cf445f02bae390bf7847851338d06f174"
+  }
+}

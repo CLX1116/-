@@ -1,0 +1,6 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001"], "semantic_type": "historical_argument", "summary": "第一次世界大战的爆发、阵营、机械化战争与伤亡规模。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b002"], "semantic_type": "historical_fact", "summary": "武器与火炮：维克斯机枪、克虏伯贝尔莎/长马克斯、马克I坦克。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b003"], "semantic_type": "historical_fact", "summary": "海上战争：U型潜艇、卢西塔尼亚号与协约国反潜技术。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b004", "b005"], "semantic_type": "historical_fact", "summary": "空中战争：DH4、福克协调装置、容克斯与齐柏林飞艇。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b006", "b007"], "semantic_type": "historical_fact", "summary": "宣传：宣传定义、英德机构、美国公共信息委员会与弗拉格海报。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b008", "b009"], "semantic_type": "bibliography", "summary": "参考文献、文献综述与著作表。", "continuity": null, "loss_notes": [], "uncertainty": []}

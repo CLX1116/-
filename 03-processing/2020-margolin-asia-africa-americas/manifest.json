@@ -1,0 +1,143 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-asia-africa-americas",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/ch05-asia-africa-americas.md",
+      "sha256": "sha256:68be4608a202e7f1deb3db4998f6159634254e632110ace9b942c4330612056b",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/content_list.json",
+      "sha256": "sha256:084f736e7619ce92f653dc4b182573df9811565efe211e199b2506efeabb1a4b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/content_list_v2.json",
+      "sha256": "sha256:859efd54cefc9e0c4c87fcc15b5be6fbcdccbbecac9ace32ef8c7126e1435cac",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/0c1c3a88bfc258ced8ab1f1ef39372a49a8e970a630c3c38acbf6ad12f13156a.jpg",
+      "sha256": "sha256:81efc4ddb9025647d2f4689de7f1aeb99279ceb594e48bc36d1fb00f8de6fc6f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/3461e32c37bd2f361eaf70d07e593e2c191a664ab1e52ed6c3d8b30ada88d680.jpg",
+      "sha256": "sha256:9e5707d8bb6e53472c0199a75afff7c240aa58fda52c77bb8fcaed0076682b1c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/3de5f45627009f8bc877fc89436e3e8a64db06800af8f1ab05df4e2aaad09d6d.jpg",
+      "sha256": "sha256:61cb57df4fc59f875791ad167d0bdb4b73e2fbf215e2c87fa09e77cc53b0e42b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+      "sha256": "sha256:c9f56b7e961bdcd0c7a76bd4ce6524b90c7ffb9261623dacd866cd3adf8094f7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/4c8e32737d18e6bfe12dda23a813a0cd2fc4cccfb5749bb6f2691cf48d973d89.jpg",
+      "sha256": "sha256:5c679edb53c3c860b579ff621799d1eff472a2678128a493b3ea9a18d4e848b6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/501a620fe2ce031c4aeccc3e706a7dfb7c365673aa553411175c061e748d0bc4.jpg",
+      "sha256": "sha256:d9bfd4f9b9d3a44b5bc96afe71c49decbb3cc6771f9d63367d7e56e259adf182",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/5d36800c9fd04b449b2628aec8cb5fba99fc6e00169cf8d98a3f7e1713e28835.jpg",
+      "sha256": "sha256:9c8bcdf96043812087173fae80e17a79e0f645fa729f4906a8da8e508b14c338",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/72187fff33a644a49674733bd1ab0ffd03196a106fbf5e27024aa09a700ed1c2.jpg",
+      "sha256": "sha256:e002e5999212e6d7dfa7c2c0301d4cef19ed2065e9a14f038520d03fcf01382a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/aedaa882516081bf0200b4385ee10521391e18de04aec7bf71e7bd8ac2bb4f53.jpg",
+      "sha256": "sha256:dbb85fc8f250a138bf3ef324e172bea08363a4f709448fbdbfea4755578964e9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/dcd59f91b34eac9b10e0cc2a06b980add57904ee393b33cf40bee0e8ae8a1db6.jpg",
+      "sha256": "sha256:365c2627ae9455b57ea25272fbfef4afc1803513c03ae80dcc87ac21b44da23a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/images/ff5cc477f0edd77e0004d741355288bb7b2b64231150ff35152924144fb71e92.jpg",
+      "sha256": "sha256:cd27372ceeb52a93df14eed39cddfa309a27acefff6567554d3a42d193707480",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/layout.json",
+      "sha256": "sha256:477e925678bc9f88aeef4b716f0b009fe7186e056406d7fa048921e85ed3c992",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-americas/model.json",
+      "sha256": "sha256:d5b8a4a4338dc8c4fbdca488286279f881a498f1d7676411fbf566152d26e64f",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:4953c73bcc9c58aefbf23f16b5367b22ec8c88cfbff3768f5d0e2ee59d056110",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-asia-africa-americas/ch05-asia-africa-americas.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 68,
+    "source_blocks_reviewed": 68,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 263,
+    "scope_lines_reviewed": 263
+  },
+  "candidate_counts": {
+    "total": 27,
+    "applied": 18,
+    "deferred": 8,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:4953c73bcc9c58aefbf23f16b5367b22ec8c88cfbff3768f5d0e2ee59d056110",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-africa-americas/ch05-asia-africa-americas.md L1–L263、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:bd98dd32b84f8f39ed4d440ca7b64d9d060b7945275efaf25ea143ff2be0e560",
+    "semantic-units.jsonl": "sha256:f9fef468dd10d2ca28924a3734816daed432f103f4278ebabf6fac1e728e6fa2",
+    "candidate-ledger.jsonl": "sha256:8c64574fbaa4da3fce464de15aa554a37d20c5cdf4d9cf1b3ba8c8580ecc3504",
+    "summary.md": "sha256:ee9ee3bd56e2ec190e37cd6dda5ac713509dea10ec03a9c8ef66bd289b3177bd"
+  }
+}

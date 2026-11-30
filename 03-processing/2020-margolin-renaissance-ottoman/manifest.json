@@ -1,0 +1,299 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-renaissance-ottoman",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/ch06-renaissance-ottoman.md",
+      "sha256": "sha256:12868832742c455002915da8193afa49bcb480557930dfe00ef87eb1f9bc4d51",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/content_list.json",
+      "sha256": "sha256:9b04319464046ba8a6b667ba2f95af41deb7f6c4e570d48b53adec373b46e978",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/content_list_v2.json",
+      "sha256": "sha256:0e2932c0d2b24d676b3ef5481a1102b4da841d673ad81ad27116065ed9d21869",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/0c3c091800d563b52f49de302dc05b97fe7206e65edbda1b3bc00de2979fc50d.jpg",
+      "sha256": "sha256:cc763a924c9bb5723e1a380ae92a79f34382cb42100ae0ffe8838846662584c5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/13d69f1c4b96827f5a7b66e95b68592871748bece53b46595cf771bd339cf815.jpg",
+      "sha256": "sha256:cf201edd1691e96c25e37eca7c75584234293f281d95cc77b26f0bebe03854f8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/18edb732934b9ac6e86e0b76a3a9315d0a7fd44aac61342087e08c9d72b47f78.jpg",
+      "sha256": "sha256:36844d37803145ecc4bdaf5af64d19a96c42da91ae12dc7d3ac397b1ec347e85",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/2c227e5a3553a7b862ca7f5aabf426827c63a7e790a87f15bee86c089e4172d0.jpg",
+      "sha256": "sha256:97ca6e4dd4e71455dbeb5b2593aba263375591b26f53819c48a3aa931d230189",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/3193ccb88b0a4fdf53b08b5d02c3b17a89bca46269b8c2f992449af071bb35f5.jpg",
+      "sha256": "sha256:7f4ae74863f57564ca4d1b39c3b2af69ad9ca45c8cfdae147a737f1dc9451c32",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/3e1b223e3cbb9f2ed468d47ac84ec675e3cd5937460e48f275406af1a25f28a9.jpg",
+      "sha256": "sha256:f8d18251d276e64ffce69d2755e52cf797063d7398090a6a7393852a2d0b0ecb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/4a351d72eeb84f3e29fb19986d19bef16789dab27974f8c79b74ddba5dd29454.jpg",
+      "sha256": "sha256:0925694c73ab0ce2593044022e9388e058f2d4ea8d2adc2ca257ae1ba5f8c8a0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/4c65fb77f447475b5e9bc628ce01f2dce5f10cc33a0b63db9808a87ed4ece3af.jpg",
+      "sha256": "sha256:6590cdcd45eb3f7d9bbed9a488e041ed522a73b5ac0d6b22396c4ed3b465c58d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/4d27174afb089503218c5b51e5b997ee21d4406ae886e635c5b5d857c42e5ca6.jpg",
+      "sha256": "sha256:3cd71b8609d4b11d19f50b51682e30e42777421b98a96a75fabee1261f2af786",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/5233663c7a4f9b9116f86b3b81b80ec05d59c32bf2ac58d06c7948298d319e20.jpg",
+      "sha256": "sha256:e471b921afbf473bbf7a216375962b953f582e92e7a5c730aaaf4ac6ef63a22d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/5a41b4ddb926b9d53a05f186f4d984fb73169b44fedca54a6949ce47040b046f.jpg",
+      "sha256": "sha256:b6556c8187061b5f82443ca138667e6a5d11208b38d241a18c1dbd70f3653a42",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/665310809d5221b60cf49a575dd235e9bcfac76f4850acbb7fb8c3392c0791a8.jpg",
+      "sha256": "sha256:7ef8b37d6282b1db09e1ee754bada79c6f0d4e7572a78238a88ec4a1759c2976",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/66e21d5c27b325ba7b5f9861f6dcfc43a136c3585cb7f3a75402b2c82207b9b5.jpg",
+      "sha256": "sha256:669ce635f931ddd0891683d1496c014c93d3e6f28c6b5d4aeaaea66780e28423",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/6772a7ee09e9fc84db3e2512d36fd5618d0dc9b0279e2358508dd59f60fd5f28.jpg",
+      "sha256": "sha256:a0a844bd5e199b88a1ac73af80e7c37506ae9c508fbcdfd41e0d40cda88731b9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/7508b56c6cec55b39ea0d13b59ee8b1ed317aea2f5b4d52a4a91871e2dc011a6.jpg",
+      "sha256": "sha256:35589166c30a8034391ed8928fb1890f97cbf1d57c580fd330787ae08020c482",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/79e715ec9243d1b360c4c42f42e84ae62f09a1c51907a92f8029f5ec6065a5d3.jpg",
+      "sha256": "sha256:8180162769561296dac09dc0ee8f1a454690e4484db5fd03ad23beec399e160c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/87ba7c41cab1175030abbaa0da660d505dea693c47b0b18141d2c758fe5ce27c.jpg",
+      "sha256": "sha256:7c25d26a84c50b6052ef85defc37c7722d21de927cf18a5ed1ea7cff4e655fd1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/88294fb26bfef19f5abfab8547691a71c0dfc60849d40cba6230763856088f2c.jpg",
+      "sha256": "sha256:c6f7bcff24b1126d983d3fae3b9af56bb7cdd32f649b909586c22acc4ecca5d5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/8ca867963804529a889f367f7687817037b9b85b1ff1a87b40234546b716710a.jpg",
+      "sha256": "sha256:8e8d359099f5b4b6c0f2c1c4a301b5705f841a3ded4a8e0c87a34fd01a52fdfd",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/95f6b45737e7741eb14c55b2a2bda1193f2451e1868df8f154d8c85f96f52a9f.jpg",
+      "sha256": "sha256:b16eb86ad27882bc756eccfbfde0ab331abfbbd6bb438778a6434e7d9de2a27c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/975491eeda8e21332a4e50668b9ff526bb91d823a4846f0bbde3d89d7f7dac25.jpg",
+      "sha256": "sha256:7645107817d47794dec6f1494487a14f6547379d0751d077af6d3cdb90b1024a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/ab836204eb89684a59f2044a04ad4648eb66ce5ed989947d2208321211e9adc7.jpg",
+      "sha256": "sha256:e91609d894e3dcb8e621374750506fbd57748937aa67c30215e6eff428a49e46",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/aedbe13cf16bdd9895efca4b17a77e4c79686b65d5c7ca40cd40dee2f515c1fc.jpg",
+      "sha256": "sha256:d5fddc28a1b7a4e728ec43bfe3f35a986cf72fab1a627742359c597a2834180f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/b7e6105a86bb887977eaa94e0bc45198500c530e0412e553bc3378efe5ed1769.jpg",
+      "sha256": "sha256:98295beb2f50d6fcf640f22e7977bd8401e8badf2a3d12aeaaa0c342ec3cc5d4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/be17fe030f92c4106e2018f97dd3c4ae2e0e8eed4ec5de844f046bd92583c3f4.jpg",
+      "sha256": "sha256:5df7c71c13d49a6709f0d5635d6a1d84987a77c857f77a04edb3d3bf2d3be4dc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/be9aef7e970ec19f77dd356ac016c2394a7dc0cc55311232bab3122b6f2d6024.jpg",
+      "sha256": "sha256:3c61efd67b80154be8a820bdd8915f6aa434df27ea1f9d77d388ecb48b025910",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/beb825358865e52559350ea35b8f08b38854f65c6c9648773233de10224a5097.jpg",
+      "sha256": "sha256:814df44ff1cd0233c0c150be538fdb65a0fb3c047c8ac18f73d7480230ca2ab5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/c5a284460e3b8fc85432cc04326f6e849ce4990fbfcdb9880a23c0f89a1b9968.jpg",
+      "sha256": "sha256:dbeedd1e75eeaa566d002c175221ca590614b7cd7087454538525254b7d61844",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/c79ddb0e1469f95020d0734109b2273b053537f7bdd7e0e7088b0155a0d27c3f.jpg",
+      "sha256": "sha256:94b75a4d0d04f86c2885f7fb682b1d7e7c05c9ff1b15240256a0758ea2c1d0e0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/d651850197358c1a64d752aec79b652f59e0c24a909b1188a016c7c88f5ab1b6.jpg",
+      "sha256": "sha256:6fcf4c76fb9726599f674d99e8bb98077fedfc3bc30c1e42e6cc83fba71531b5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/e132cb62a64b05ce43a701ba33c403f4926c55e65d0aab2664468f43f2807cc7.jpg",
+      "sha256": "sha256:a36c1325456c950aee420b92765a10de77c33c66b2bd32ccf8fbbf18b069dd30",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/e7354d2cfff3d026d58a7faecc2326aa1c2e497c9b6a94f5281c7b4fd4d62845.jpg",
+      "sha256": "sha256:2b2f8dfe4461dd2060f95ecc483cd0e0a80da55d477eecbfc6d8cbc414e5b855",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/e90d244744397d58e167eccbf2124c370debb1c742f3a387bbc3bd784afaf678.jpg",
+      "sha256": "sha256:117d2687d0dec694ab1f812bd6e7143415849776ef2c731f6edc895fe18f659c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/eeaa6b7b49be9d72651ac38205e1a19d2fce33135cb9ce2dbe8c12d00298946c.jpg",
+      "sha256": "sha256:4b64fa5ebe59c992a6fe8b441c6e64e5e58752cbc43ed685f5e0c61894f3c45c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/f5170b3eadcfa414dde464a38bea5817808ae5950d4d13e4009198e2ea15495a.jpg",
+      "sha256": "sha256:a9ba6f5d5c441327711f49a8460c0c3239b631da1115cc5042571cf3ca080a98",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/f9f7c27d657ade76aad2e35f7079f67b25e41b6d60a3dfacf40b8010d31a64e0.jpg",
+      "sha256": "sha256:1888eed9baaa5232e6b2b8eccdc611cd6aa8e1a40df4f5aa1538e4163693c129",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/images/fbb4ce77e090fb3ab462f15221faa5529358eeac7a69bc29bc7467238109e4cb.jpg",
+      "sha256": "sha256:3a47724eb35cee0eebe02e75285e4e9269f29757f1f1097ca056edd1cda7f6eb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/layout.json",
+      "sha256": "sha256:15da27f165465a7fee7eabe319b8ef10153bda7b34a8f6ca145f5fb366ace44e",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-renaissance-ottoman/model.json",
+      "sha256": "sha256:9572969fe71d5af8cb820ba74df64dcc5055d5435f5fe56580a9fd0346113718",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:bc00952da3ca65341174636655e11a974051967f410434d0da0fb6022233b1ba",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-renaissance-ottoman/ch06-renaissance-ottoman.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 188,
+    "source_blocks_reviewed": 188,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 727,
+    "scope_lines_reviewed": 727
+  },
+  "candidate_counts": {
+    "total": 41,
+    "applied": 25,
+    "deferred": 15,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:bc00952da3ca65341174636655e11a974051967f410434d0da0fb6022233b1ba",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-renaissance-ottoman/ch06-renaissance-ottoman.md L1–L727、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:30d737a467737054bd870ca6340c8337b0f0ab9cbec3cd43fa5232221a6854a7",
+    "semantic-units.jsonl": "sha256:d21d4981700401d8f96e83f2576515a268314ac7afbcab3878f0b5a965ce9d15",
+    "candidate-ledger.jsonl": "sha256:82d5951426c06baf97cefedf656449f1d5646deebf50be93fcf449599239d819",
+    "summary.md": "sha256:7bbf5224e0d0180a133fc7bb077e5c9e1120b88b67fded5d7f7c7691bea2dc0d"
+  }
+}

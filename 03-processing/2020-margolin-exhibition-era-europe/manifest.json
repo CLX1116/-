@@ -1,0 +1,173 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-exhibition-era-europe",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/ch11-exhibition-era-europe.md",
+      "sha256": "sha256:fb82b19015b64c01e5c2f34e0ddd6457353a514bfd2bd4eefd1dc172f352e5c1",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/content_list.json",
+      "sha256": "sha256:bb91a008b2ab12273e3932636f8aac8126d514752feae44b184cb80d8c7269a2",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/content_list_v2.json",
+      "sha256": "sha256:85d4a13701922058a3cae48abe3052aed752396c401020c073602bba3b26ab36",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/088fd2951857eb5fcfecbcda24d88c3c3730d8ae86954d0d3150c1bc049cec86.jpg",
+      "sha256": "sha256:e26280b9ac3ff60f832100edc72d0acb39b917a97121adf0716706b4d9513087",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/1b3dbefc52089af41161cbc53c0ea54aa474b0deaae9d71b063571191ed3bfa6.jpg",
+      "sha256": "sha256:61645cdc89ada011aaf449915909851e0d0408d50ca508a2ea0cffdc51222e4a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/61ad62ee397d029812b418ac4661cd7b394a8c42444992a20c197906477be385.jpg",
+      "sha256": "sha256:f5cabf5d7185f7625b7f5ff2f16a121dbe926bd41997270c700e1729b798fd1a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/6e06b9d7327782a96c93ee5a6d8ac2e65100ea94eb30179dab5f90f74bb63605.jpg",
+      "sha256": "sha256:7929863fef4e8be0b26fb51d2efdeb4e19546243a9bce4993a7bd4f04bc9e39c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/7c06104c67992742fb7613405a1373439c689071e6e7d1ddf74e2e0edbb822ec.jpg",
+      "sha256": "sha256:36d30ca22606ff1ac3245cec42332003bc495f50af46e129463666719ba86cc1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/7dc7ec2d46fed226c6339df968989276c0161c3354b8233e9d92ea1f45a20c89.jpg",
+      "sha256": "sha256:c8cc8e1a993d4538e0339f836d474dcef18ef1a84f42f02107b780bad66ce886",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/8017a951831e307496069462de241c9527ef79f2b6c20e1dce9798b333f823e2.jpg",
+      "sha256": "sha256:2d210d8b4ad112f59489a5b70ddf843c95a851cb9d6321e371705bb340df4611",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/838502650318c5caf3b8818d04383a47911aa831db264b5070bd7dd936b68c89.jpg",
+      "sha256": "sha256:d50a177fd9656111627c2b4ab8d8dccd8e90dcc53409ade3e74901d68ba3cd25",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/8a1206d8f42cedd227f8695e865565ff31743616648b3d8a25b89f8dfdf35af4.jpg",
+      "sha256": "sha256:edc300a549955f22752269bba1a1b2a3ca9479c4fcab26be1c85faf4db7cea1b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/9c66b80b905fab77ce63ee8693dce575fde89d99ffc7adbd389ee2940ea22441.jpg",
+      "sha256": "sha256:cd8558c598c4bc61ce240c8596811f73d6437a0a5ad275383f95e19fdd7828c6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/baf8f8771210e0dc89cdde5d8e2c640260ec56ece63e0b94a14665a0844c395f.jpg",
+      "sha256": "sha256:fe0ebe56c99e8417ba3bbee4f32ddc0b580e09fb8e9b1300b80c235fc91335b1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/cbfb83cfd7f1c29cb91590e5892fa9c688251747fcf97caf0c9d794267efe534.jpg",
+      "sha256": "sha256:90b779d4e8882012f71c372e267550535506bbf89583863b7c851ddb2b472f06",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/cc70aa2f076da8708cad4c805214660f147536aa198ba9a6855a41790c3b952e.jpg",
+      "sha256": "sha256:ca07095cfca82775ab629e71f3461e54927563ce4a40c458fd61ddb2157e85b4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/d391f1a4f2cf62938c34943ab2ea1063fab9413b021889ee70686595882b0804.jpg",
+      "sha256": "sha256:80920af3e453daae859419da3ab89d077af03ef8c7ba39b619a0d8c708a7019e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/dca704d4be948b6763f2fdb42a088cb352a6be8633564b588a6e6ac2da63523a.jpg",
+      "sha256": "sha256:26d44a2571f70a442e00bc41cf184e6244021920e54ef979059fd5376cad15ff",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/images/e1743d03a1b33b72439422d432c4cf3893f09f5d4e739a7ca3a174bfef041943.jpg",
+      "sha256": "sha256:8b5cde8bab2d9bc3f2219ca2b9d13a475838f599ce33596fe4592ec53993407e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/layout.json",
+      "sha256": "sha256:9b382e49677eb2aeb61ed41403873af87c8f307a99447827db996b083d0a5763",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-exhibition-era-europe/model.json",
+      "sha256": "sha256:47963599290832a394dd9df600c36b039303e44a9fd5aa992f12d2fd82f607be",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:e85d0e8ee535794afafe27fce199619d462d19249d8f64bdfd92fa8deb4911ca",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-exhibition-era-europe/ch11-exhibition-era-europe.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 27,
+    "source_blocks_reviewed": 27,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 438,
+    "scope_lines_reviewed": 438
+  },
+  "candidate_counts": {
+    "total": 33,
+    "applied": 18,
+    "deferred": 11,
+    "no_delta": 4
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:e85d0e8ee535794afafe27fce199619d462d19249d8f64bdfd92fa8deb4911ca",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-exhibition-era-europe/ch11-exhibition-era-europe.md L1–L438、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:4e7d17dc5ee5834437948ab87ca926d208275552f09a53ac78d044fb9d77877e",
+    "semantic-units.jsonl": "sha256:689326e78b5e43cca7398c9759b27ce1230230ac8a706d9ed1bb6ca713798c50",
+    "candidate-ledger.jsonl": "sha256:394f027c43b99030ce812f315925fbbe6feeb4b4655ebbbc90df7dcab4b512ee",
+    "summary.md": "sha256:d33cca42e72961e9da99d3c884cb1257fb2f9c5209d77b7f92c05e06baa65625"
+  }
+}

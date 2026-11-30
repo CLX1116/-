@@ -1,0 +1,161 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-asia-africa-preindustrial",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md",
+      "sha256": "sha256:60d686cc16e9a377de123c37e18fda2d259f1cc98a1c20c820295bc755b039e5",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/content_list.json",
+      "sha256": "sha256:bb9d22ba4219ae8a4e5d864afecf1f01dea52cef12746a991a59ead144260345",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/content_list_v2.json",
+      "sha256": "sha256:a757639cc182a93d47745dc27de10248c9f458479e0312ab854e4f598173cd2d",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/06b7f02b3daf1c2680db1a553eeb431454c2400ae92c0936f8e1e5bbcf9b6a8a.jpg",
+      "sha256": "sha256:a60518d5bb8c404c466df192a686593564a6672ad5b1cd6edf7ecc2900e92b4d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/0e501a61721bee36d5a7acb7336e8c3f245c12f203e8ff70dc332c1f3d442d9a.jpg",
+      "sha256": "sha256:3b2f6e6249e62e2a80b38b30c2c79fcdc40c3989cc3f0a5fc8b53eb6affee73c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/12781cc922c1907a62d6cc4f6ace0d581e5074f4f6bbdb438d06199af370c260.jpg",
+      "sha256": "sha256:44f23270fbbcc87ec06dec2448bc61e6847abf94f44021d19ba44de1debca882",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/1df99aec75a5fb0555c2f3297945f9f8f973bc2af5e427c2e4b00236a7fdac7a.jpg",
+      "sha256": "sha256:1672a81cb2ae2da58616b369cb2815139475b4a2d517dbf015956261bd9c22f6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/50fa02b6a169c423b1bad26acee538b2047fe6bd16f3e957bd3879c4a4c733cd.jpg",
+      "sha256": "sha256:d89d23611cf5f908fbb82133648f13992727cfb56dde4094823b70cf01cc03ff",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/8a5f4942ba99135192b64b3468326d586fefe8efe2b4f631a114bf97f53f112a.jpg",
+      "sha256": "sha256:49b0376f676360abed4337d63b384884796394c6388f3badfe7fdf6b9d7b92cc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/8febf75beacb896b0610296e9b14576cd4921a360272dc3cd63aa5c5ca9c010c.jpg",
+      "sha256": "sha256:e7882861e1efb27a37e515f1ade38db04f1ed8b8f3652b8881368f49dd283dc2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/9e3a5c4f7d6dc8c91b74e0f89da537f37c4cc81b92a5a792e56a31f746ee209b.jpg",
+      "sha256": "sha256:2c79558fb6975e695fbcdb0149e6b9d1b2175b20e5b96f234c6d3d2c5f816abf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/9e4a175d51f48857d55865a43d6c7bc1bd9839fdf63be3324ac4e13c9a8ac231.jpg",
+      "sha256": "sha256:260eb113e02e871320650ca9af308b5ee248b858527db59a3a4a71a3dcfc681b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/c09b77e4818f9e3d4034b06cd72f7a7d2b59659f52b97b7f22b418a3334ab245.jpg",
+      "sha256": "sha256:8723dad50cf153a09bdf093e77270cfad2788a810c92ba4567831ad169d2dabb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/c3f6428c503ea680fc33eaba0965aef3e8202f3d37cab1bca0b3902fceb6ffb7.jpg",
+      "sha256": "sha256:0859fa9f093a3499a77a81b695bf140e58e68e34275c2cfd54e126415fbb6e3d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/cf5e040d856d45e14266b54b418ce42376992739d9d062401592643141b8027c.jpg",
+      "sha256": "sha256:903c7f1ffcc6144b1a7bc181c782b5e105a70b7876fbb65137a3fa016afa48cf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/e10debd854090c1fe9d42f395050d8e20c3ddf795d146eb2f0f177293dfe0565.jpg",
+      "sha256": "sha256:2e027cfd6d929fd9179d5a78707eafffe7c0481423b5226b8e80e441fd503eea",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/images/efe274b5ce2e027a21ddf37d67000f91597df6dbc1fce89cca7cfc465a63020a.jpg",
+      "sha256": "sha256:fba9fbb81170176f6ad0effd424cbcf98196fb6976b090e3409ff02d35c6e718",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/layout.json",
+      "sha256": "sha256:4d32f090b48ae3f3fa03639ebcd6eff67132db174fa99e3a59dccad9c0936412",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-asia-africa-preindustrial/model.json",
+      "sha256": "sha256:cd4ad8b5298579b4a16603de00a617d76c058d3eca63698616bd1f39222c3bd4",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:575ea67e3297fe398f89d118f1c0d24751e9d3d9dab88b0b71f3eb4c5cfa1411",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 16,
+    "source_blocks_reviewed": 16,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 322,
+    "scope_lines_reviewed": 322
+  },
+  "candidate_counts": {
+    "total": 24,
+    "applied": 16,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:575ea67e3297fe398f89d118f1c0d24751e9d3d9dab88b0b71f3eb4c5cfa1411",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md L1–L322、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:6297d32e9bc629efac9e592b1a89a292da1e1f15048041ee37ebab51e682a7e9",
+    "semantic-units.jsonl": "sha256:18432201503a35f31d43b06fc9dd20d779b4babdebbf4d17d63ed11174881d8a",
+    "candidate-ledger.jsonl": "sha256:270b0b48c6a8c26773e3da924f1a05a5f888fd8570b2f83381864c1ce6b5902b",
+    "summary.md": "sha256:1a7319c7c0e58a8b65e893543f258ba213172b55f1520c9ff5a8377aab9c19fe"
+  }
+}

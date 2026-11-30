@@ -1,0 +1,23 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002"], "semantic_type": "historical_argument", "summary": "全球史视角下的中世纪欧洲与伊斯兰世界：贸易联系、技术差异与权力集中。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b003", "b004", "b005", "b006"], "semantic_type": "historical_argument", "summary": "中世纪欧洲社会：罗马衰落后的重建、维京人、封建庄园、修道院与自给经济。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b007", "b008"], "semantic_type": "historical_fact", "summary": "时钟、城镇复兴与商人阶级；资本主义雏形。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b009", "b010", "b011"], "semantic_type": "historical_fact", "summary": "农业与军事技术：重轮犁、马匹颈圈、马蹄铁、马镫、锁子甲与板甲。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b012"], "semantic_type": "historical_fact", "summary": "《战争防御工事》与枪支生产的标准化。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b013", "b014", "b015", "b016", "b017"], "semantic_type": "historical_fact", "summary": "铁农具、城镇手工业行会及其等级、条例与社会功能。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b018", "b019", "b020"], "semantic_type": "historical_fact", "summary": "消费文化、纺织机械与质量标准。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b021", "b022", "b023", "b024"], "semantic_type": "historical_fact", "summary": "中世纪家具：达戈贝特折叠椅、床头柜、桌床与等级差异。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b025"], "semantic_type": "historical_fact", "summary": "中世纪工程师与攻城机械：抛石机、投石机与弩炮。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b026", "b027", "b028"], "semantic_type": "historical_fact", "summary": "水磨的工业应用、环境破坏与反污染法规。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b029", "b030"], "semantic_type": "historical_fact", "summary": "维拉尔、罗吉尔·培根、光学与眼镜。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b031", "b032", "b033"], "semantic_type": "historical_fact", "summary": "哥特式大教堂建造：设计团队等级、绘图与后世影响。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b034", "b035"], "semantic_type": "historical_fact", "summary": "维拉尔绘画集中的机械装置与素描观。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su014", "source_block_refs": ["b036", "b037", "b038"], "semantic_type": "historical_fact", "summary": "泥金手抄本：缮写室分工、《凯尔经》与《祈祷书》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su015", "source_block_refs": ["b039", "b040", "b041"], "semantic_type": "historical_fact", "summary": "《贝里公爵的豪华时祷书》与卡洛林小草书体。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su016", "source_block_refs": ["b042"], "semantic_type": "historical_fact", "summary": "公共标志、纹章与徽章在中世纪城镇的使用。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su017", "source_block_refs": ["b043", "b044", "b045"], "semantic_type": "historical_fact", "summary": "伊斯兰书写艺术：阿拉伯语、书法家地位、纸与羊皮纸。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su018", "source_block_refs": ["b046", "b047", "b048", "b049"], "semantic_type": "historical_fact", "summary": "阿拉伯书法：库法体、伊本·穆格莱、伊本·巴瓦卜、雅古特与器物铭文。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su019", "source_block_refs": ["b050", "b051", "b052"], "semantic_type": "historical_fact", "summary": "伊斯兰手工艺品：金属器、玻璃、光瓷与阿尔巴雷洛罐。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su020", "source_block_refs": ["b053", "b054", "b055"], "semantic_type": "historical_fact", "summary": "巴努·穆萨兄弟与《精巧装置之书》的自动控制装置。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su021", "source_block_refs": ["b056", "b057"], "semantic_type": "historical_fact", "summary": "艾尔·加扎利与《精巧机械装置知识》的水钟和自动装置。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su022", "source_block_refs": ["b058"], "semantic_type": "historiography", "summary": "文献综述：中世纪技术、家具、城市与伊斯兰工程参考。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su023", "source_block_refs": ["b059"], "semantic_type": "bibliography", "summary": "参考文献表。", "continuity": null, "loss_notes": [], "uncertainty": []}

@@ -1,0 +1,239 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-margolin-modern-design",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-modern-design/ch17-modern-design.md",
+      "sha256": "sha256:f1d60eda15ed0c2d5bb1627a1552a3a568180f2827aebdbdcde2a8007244f4f8",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/content_list.json",
+      "sha256": "sha256:c59e7d921199a5bc19c095a6eed0df3a7381efa0f03514ea8aeace2daa7f26f5",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/content_list_v2.json",
+      "sha256": "sha256:e2488b263f1e8df82f408edd5f9900449c9f2786f87ead859742887e58132d6a",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/09269ab3d4a68d09a052dbba08b339a485bc611d168445d5ce2fc318cf88c642.jpg",
+      "sha256": "sha256:b59f28e58ea4519f9769a80d4afb2950233551b1d4e126d4b264eb6afdd15c09",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/0b551abbeba3b272af90ccc9abdfe472ace6cf60a96b2e3ea19fbced5e5011d6.jpg",
+      "sha256": "sha256:795abaa3bf346b1d9ab6a5c2c344dc5334b942bac3e6ab564361ed893c9488d2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/1f5f89b6addde85cf093dbdbba6a575818b15c299c91322ee763d0192b58dffa.jpg",
+      "sha256": "sha256:6a2e0012b41f3812e991cc0f86f3a9ce2247418cf7dca7ff8e189970dbb14499",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/302975e8056e5f5e62d627a1b43df18540c7076087f45dd9425bd712a0596352.jpg",
+      "sha256": "sha256:2bdbff5512e623be88076488725ac3839c5a36cfd1033aff18fff3f1dd76d7e6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/363c0edce0dfca98ed24d8ab79ab87b7a01904292c6b7bdaf7cbb44cf8d0e11e.jpg",
+      "sha256": "sha256:ae9a614c566357a04cec0870467fa8e51fb4a0e35b2d81b8f5f4af0d041d67cb",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/3eb42217a021e628e48c751a91665d824d517f0ace524a76a9783b7264039148.jpg",
+      "sha256": "sha256:0873efffb542b17dbe64ad3a945979bf83b4f85dcf4e953bef7d6a7539ad4091",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/506c29bf698b8d5e1857494bb44be67cd0f18c58bb0592caa7ffedc4776ffa23.jpg",
+      "sha256": "sha256:1c00fa11d63bdde410d74143f3d2dce3fb919b81d6abb6c72d299e0db586a134",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/5e1e94c452b15b84f8248e51760642873a848c51640082ca12bdff505fd46a4f.jpg",
+      "sha256": "sha256:be6f9eb5a09232e6203e2885109f0b9020f198e1a0723287e7c1eba19a8b2c04",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/633e10136054363354206721f9f38ebd2a4b31e1c0f544db074da6cae0f4b9da.jpg",
+      "sha256": "sha256:a3eb1dda9b5739096da83cc4471a45f430585f3af95eaba2bb1f1c8668317fc9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/72c52cd87da73d0a865b4ccf06cfee8bf619cbc196d0b7963c431b701b3bb241.jpg",
+      "sha256": "sha256:760fde0be73f84dea4cf8657f9a25da1315b1442e045edcf436752a3f13db43e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/7b7149143b65d040f89497943ee957d55d1934f3e810f880708c9d5fa468158f.jpg",
+      "sha256": "sha256:c2f3433f5089416e0fbf41d2a96fe3ebff12c0c9fc0c49e3fd6e419ef0a9abe8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/7d0fd37d474c3ec1ce1e484ce95bf4356c598980bcd3abf9aad9b1f186980527.jpg",
+      "sha256": "sha256:d07c388d343b9a0143eb1b1b568624e2e9cf43b3262d791b25bf83ac2019f5b9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/804c15eb3b936c16001af19e32c20f143497d69dbeaac7dcc84ae7262fae18a0.jpg",
+      "sha256": "sha256:dce6529820e4e37ef8902ae708cfe46ed50ecd449da084dc29b5fe398527ec80",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/88bf933aee2c7a1c812b76572b78290803b7b6d68f6c81c77f244c737aabe091.jpg",
+      "sha256": "sha256:801dbe1ac1b072cc65274fa0c8f5f3d285964cbbdf5273ed8c8422b8ca173daa",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/8a7ed5829a0b2607bc035655f5385a04b06d42932a917a1b8e2bc1af89a3a1d4.jpg",
+      "sha256": "sha256:b052fbbe5fbfad28542320bb71adac2c1f3f5744da4704bb41427a9dde9f921c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/8c75babd784d8cb76aceaa7c5fec4d5b68e957ec2bb12990bd710fdce6180a38.jpg",
+      "sha256": "sha256:f41bac171d745ddca468bd3ea36c5226e1838b92aa62bffd7aa3614f1f0e3fae",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/9794dca8eaee92a7795292a4459801d5d01b13b42631d8bf0ba56f8cc817cb8d.jpg",
+      "sha256": "sha256:8cec0b9d0c17bc4515968851e694e7ce1d7bcb8497b0cbe3ee291bb8fd1792b7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/99a06c6e7655dca5a5f08db7d67c159d1843627b6ba313605c1b06d0eabb0004.jpg",
+      "sha256": "sha256:3442ead7a88cc2c682b14d71310c2118b780aeb44bae546b0ce1a44f366f3d99",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/b45cff639c34ee809414e8bc4288eece9f055aef49ff878893647b07bcad23eb.jpg",
+      "sha256": "sha256:757fdab3d5b19552beab5a207b8dea2ff66a0691cbe139433a5a7e86b1272122",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/c354516b96c7f68503715e529eb0024de773645f7d6e4af95284c0ffaaf8a3a9.jpg",
+      "sha256": "sha256:ea624d86a84df30f0b584730d7403f058bce7e114da70a8cdf7c941d5569f722",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/c5b79e102be5e7b7906d86ee1b484c4938d9dd6386b164edc2c9e41b1a1ac3f7.jpg",
+      "sha256": "sha256:72ffcaf4680d1003e859eb5d2f5cf562e3e6a0a27d9ddec9dc464de179ef13b3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/c7d852f185ac3797dda543e8f588e05d7c4837b979dbc71452ebcc6e0482ec4a.jpg",
+      "sha256": "sha256:0c5b08bc74ee575f051bc7c1aee67e7475d7e314efc8edea8a44baffe3420ec7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/c9914ca18cf78bdbac04cec37f32deb14f2e2ca54451380bc78d9e068d27e1c6.jpg",
+      "sha256": "sha256:4597d433a36b592f8c97b65c47e0a4a5db888d88139bf5d264bd174e6e3be88e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/d05c7e07c24f7ab6202d4fb67adfaff76f7a1eeba25ee7f720db7220b704916a.jpg",
+      "sha256": "sha256:a08a88b1cde3552486cdcd389d3c222739a952f74b9d4489cdad3e6f5582eb26",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/db64e70cac57d59a3789d9e3393bc512e1c36a33269ba9d3b65e9f6771b9abb2.jpg",
+      "sha256": "sha256:03366eded0fd44e2941bf1f827c3c28d264cb47626155e10cbfba00112a58005",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/e2d40091f8152a6298b81033e328c51eee8ff186a2cf93a47dbb363367560c54.jpg",
+      "sha256": "sha256:5148cf551b67bed3e0f2e0f7ce65c73548caf100f0c3ce2e1d80ec256f82f604",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/images/f825cd3f33c173acc67826a8ae88da232a989051b96eb2d180abfcb79e6cb6a9.jpg",
+      "sha256": "sha256:78693f231cfdfc89669264a3d878b28816da2760a2b984fbc11acff42f45a136",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/layout.json",
+      "sha256": "sha256:896f9076f077bee2e5e42039690cc9499142eff80b0f6c824759e66385373082",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-margolin-modern-design/model.json",
+      "sha256": "sha256:a2b68ebcc463b1d2dcf59b65e5093a4833e385f9df3279cce7dcbd5ea2d66c3d",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:65e28e9e8262fbc5db78e8b7b624d0b1bcae539187f7bd92824c5ce940f06d6a",
+  "version_control_note": "PDF 按用户要求排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已提交资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-modern-design/ch17-modern-design.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 828,
+    "scope_lines_reviewed": 828
+  },
+  "candidate_counts": {
+    "total": 29,
+    "applied": 21,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T12:00:00+08:00",
+    "source_version": "sha256:65e28e9e8262fbc5db78e8b7b624d0b1bcae539187f7bd92824c5ce940f06d6a",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-margolin-modern-design/ch17-modern-design.md L1–L828、图注与本章图片；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:d0c75b1353f3ef8d8cddc1f53f2716017ec7bdb61b67388aee090e57f0e427f2",
+    "semantic-units.jsonl": "sha256:a3c3802434b943cbb0f18dcdca2874fbc2b14259b7db2bc26a841277b9b7b3c5",
+    "candidate-ledger.jsonl": "sha256:3e258212da3f359bdb8908e1ee3707518be228a3ec34bbe8e914dd51457b263d",
+    "summary.md": "sha256:0e5d3982971f90ae5db775ed3a28ba6a8cb32fda03722af685dfc823783d1a7c"
+  }
+}

@@ -1,0 +1,13 @@
+{"semantic_unit_id": "su001", "source_block_refs": ["b001", "b002", "b003"], "semantic_type": "historical_argument", "summary": "1851年万国工业博览会、水晶宫与英国工业霸主地位。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su002", "source_block_refs": ["b004", "b005", "b006", "b007"], "semantic_type": "historical_fact", "summary": "1835年特选委员会、政府设计学校、亨利·科尔与萨默利艺术产品公司。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su003", "source_block_refs": ["b008", "b009", "b010"], "semantic_type": "historical_fact", "summary": "普金、哥特复兴、《对照》与议会大厦。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su004", "source_block_refs": ["b011", "b012", "b013"], "semantic_type": "historical_fact", "summary": "《设计与制造学报》、水晶宫建造与1851年展品。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su005", "source_block_refs": ["b014", "b015", "b016"], "semantic_type": "historical_fact", "summary": "南肯辛顿博物馆、森佩尔理论与设计教育。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su006", "source_block_refs": ["b017"], "semantic_type": "historical_fact", "summary": "欧文·琼斯与《装饰法则》。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su007", "source_block_refs": ["b018", "b019", "b020"], "semantic_type": "historical_fact", "summary": "克里斯托弗·德雷瑟的植物学背景、电镀茶具与设计思想。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su008", "source_block_refs": ["b021"], "semantic_type": "historical_fact", "summary": "自行车革命与“安全漫游者”。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su009", "source_block_refs": ["b022"], "semantic_type": "historical_fact", "summary": "英国造船与武器工业。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su010", "source_block_refs": ["b023", "b024", "b025"], "semantic_type": "historical_fact", "summary": "大众传媒、字体、《伦敦新闻画报》与艺术总监。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su011", "source_block_refs": ["b026", "b027", "b028"], "semantic_type": "historical_fact", "summary": "剧场海报、肥皂广告与贝格斯塔夫兄弟的简约海报。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su012", "source_block_refs": ["b029"], "semantic_type": "historiography", "summary": "文献综述：1851年博览会、维多利亚设计与海报研究。", "continuity": null, "loss_notes": [], "uncertainty": []}
+{"semantic_unit_id": "su013", "source_block_refs": ["b030"], "semantic_type": "bibliography", "summary": "参考文献表。", "continuity": null, "loss_notes": [], "uncertainty": []}
