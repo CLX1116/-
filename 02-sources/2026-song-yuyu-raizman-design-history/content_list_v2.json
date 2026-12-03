@@ -1,0 +1,2783 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                61,
+                139,
+                935,
+                220
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "宋玉玉*"
+                    }
+                ]
+            },
+            "bbox": [
+                436,
+                275,
+                557,
+                297
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "内容摘要：随着设计学学术研究和学科建制日渐精深，设计史理论研究的著述也越来越受到国内外学术界的重视。大卫·瑞兹曼在设计史研究领域颇有建树，且对后人研究设计史、艺术史、文化史乃至技术史均产生了重要影响。在其《现代设计史》这一经典著作中，瑞兹曼采用历时性与叙事性的写作手法，将人类现代设计史的发展历程与演变路径通过专题式框架逐层展开。设计发展史背后手工艺与机器化生产相互博弈中的设计变革，在瑞兹曼的笔下活灵活现且清晰勾勒出来。本文以该书为中心，一方面从共生逻辑、博弈伪命题、变革反思三个维度，正向阐释其写作意图以及对设计学科的学术贡献，深层揭露出人类设计变革背后的互构逻辑；另一方面站在全球设计史观场域，从文化批判视角出发与瑞兹曼进行学术对话，并基于本土问题意识进行逆向思忖，阐明该书尚存在的不足与疏漏。"
+                    }
+                ]
+            },
+            "bbox": [
+                21,
+                383,
+                978,
+                737
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "关键词：大卫·瑞兹曼；《现代设计史》；设计变革；博弈；互构逻辑"
+                    }
+                ]
+            },
+            "bbox": [
+                77,
+                746,
+                973,
+                767
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "20 世纪下半叶以来，设计史学会（Design History Society）的建立以及《设计史刊》（Journal of Design History）的创办，标志着人类对于设计历史的研究开始逐渐被认可为是一个独立的学科。①面对设计历史的研究日趋引起国际学术界的关注，我们不可忽视的一点是，对于设计史的学理研究与当代索解将有助于提升设计学科在人文社会学科中的位置，使得设计学与历史学、社会学、哲学、人类学、经济学等学科更好的进行学术维度的深层对话。就现代设计史研究而言，美国设计史学家大卫·瑞兹曼（David Raizman，1951—2021）数十年在设计史研究领域深耕与沉潜，其学术贡献对世界设计史的建构及发展功勋卓著。其《现代设计史》（History of Modern Design，2003）一书不仅从深度与广度上全面揭示出设计发展的多样性、时代性以及复杂性，而且从纵横交错的角度思忖人类设计的内在博弈力量与发展规律，可谓是设计史学研究领域的经典之作。全书明晰勾勒出设计史与社会史之间共生而又交互影响的耦合关系，并围绕“手工艺与机器化生产之间的博弈”这一主线，进而揭露出隐匿在设计革新背后的内在驱动力与互构逻辑，为当下设计史研究以及文艺理论研究提供了一种以现代设计观念史与社会史为基础的正向指示。"
+                    }
+                ]
+            },
+            "bbox": [
+                72,
+                811,
+                975,
+                834
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "* 宋玉玉，文学博士，山东大学艺术学院助理研究员，硕士生导师。本文系国家社科基金艺术学青年项目“中国设计史中工匠文化的演进路径研究”（项目号：22CG181）、山东省社会科学规划研究项目“数字创意产业发展路径与内在逻辑研究”（项目号：21DWYJ10）、山东大学“青年学者未来计划”人才项目的阶段性研究成果。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                866,
+                975,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                691,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "269"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                981,
+                538
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑：设计史与社会史之间的互构耦合"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                174,
+                573,
+                895,
+                602
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（一）透过“三重视角”审视微观设计发展变革"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                80,
+                639,
+                702,
+                663
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "作为人类设计史领域的资深学者，瑞兹曼并非“书斋式的、在历史文献中转圈圈”  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{②}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的开展研究，相反其彰显出人文学者的社会关怀。对于设计史的研究过程中，瑞兹曼既从纵向角度研究设计流派、设计风格的演变过程及其代表性设计作品，又从横向角度深入思忖设计与生产、科技、消费、商业之间错综复杂的关系，而这种纵横交错的论述方式，使得《现代设计史》能够更加深入地揭示出现代设计的内在互构逻辑与运行机制。瑞兹曼在书中曾提及：“我试图在一个大的框架中处理设计史，承认存在多种多样的视角，也许只有通过这种方式，我们才能理解领会设计史。另外，这个框架还呈现出在特定的社会和历史时刻，各种声音和力量之间的交互影响。”① 在这里，瑞兹曼所提及的“大的框架”特指多重研究视角基础上所构建出的多维设计史研究框架，此处笔者将瑞兹曼的多重研究视角提炼概括为涵盖社会变化、技术发展以及设计师创新的“三重视角”（triple perspective）。以上所提及的“三重视角”（图1）在该书的六个章节中不断交织出现，共同构筑出瑞兹曼设计史观的理论框架与脉络结构。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                672,
+                981,
+                857
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① [荷] J. W. 德鲁克：《设计师在设计史上的荣耀回归：大卫·瑞兹曼的〈现代设计史（第2版）〉》，安宝江译，《装饰》2013年第4期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                886,
+                978,
+                923
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② 周宪、张佳峰：《一个人文学者的跨界旅程》，《中国图书评论》2025年第2期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                925,
+                806,
+                944
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "270"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                278,
+                970,
+                691,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                978,
+                313
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/2d6daa32caf706f941386eac1a739a3c9351bd085035e8c0f4b523974f0bf184.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图 1 大卫·瑞兹曼对设计史研究的 “三重视角”（笔者绘制）"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                26,
+                316,
+                943,
+                720
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "然而，在错综复杂的“三重视角”论述中，瑞兹曼更擅长于从社会史的视角审视人类现代设计的发展演变历程，他认为设计不仅仅是审美与实用的化身，更是人类造物智慧的结晶，它与人类社会文化、科技进步、经济发展等诸多方面密切相关，这种将设计置于社会大背景中进行考察的方法，使得《现代设计史》能够更准确地把握现代设计的本质以及人类造物活动的意义所在。无独有偶，瑞兹曼这一出发点正与英国学者约翰·A.沃克（John A. Walker，1938—2023）以及朱迪·阿特菲尔德（Judy Attfield，1937—2006）的观点不谋而合，沃克在《设计史与设计的历史》(Design History and the History of Design，1990)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{①}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 中，曾经运用批判理论与唯物辩证主义的研究方法，明确指出：“设计史是一门较新的人文学科，其目的是将设计作为一种社会历史现象进行分析阐述。”  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{②}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 无疑，对宏观社会历史现象的学理论述与深层剖释是瑞兹曼、沃克、阿特菲尔德等人对设计史研究的题中应有之义。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                788,
+                978,
+                876
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                895,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，序第2页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "271"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                981,
+                371
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "瑞兹曼对于设计发展史的探究路径与框架建构，在学术界赢得了广泛的认可与赞誉，其中不乏诸如伊丽莎白·古费（Elizabeth Guffey）、杰米·布拉赛特（Jamie Brassett）、加布里埃尔·P. 魏斯伯格（Gabriel P. Weisberg）、艾达·恩格霍姆（Ida Engholm）、玛丽亚·埃琳娜·布泽克（Maria Elena Buszek）、J.W. 德鲁克（J.W.Drukker）等国际设计研究领域知名学者的肯定。这些学者从学术史脉络的梳理、学科体系构建的合理性、叙事结构的创新性、文本史料的丰富性以及跨学科融合的深度等多个维度，对瑞兹曼及其研究给予了高度评价。③ 这不仅进一步验证了瑞兹曼在设计史研究领域的卓越贡献，同时也彰显了其著作对于设计学科建制发展的深远影响及其在当代学术语境下的重要价值。譬如，古费教授曾经从学术史演进与学科建制的双重视角出发，认为“大卫·瑞兹曼的《现代设计史》是设计史研究领域具有里程碑意义的作品”，并指出其“通过综合设计、技术、艺术史和社会史，为将设计作为一门基于生产的学科和智力驱动的专业来研究设计建立了一个有说服力的论据”。① 2010 年，德鲁克曾经在荷兰特温特大学以授课班级的学生为样本进行观察性研究，发现大多数学生都认为，“瑞兹曼的书是他们所见过教材中最好的”。② 德鲁克的调查研究无疑印证出该书是一本很好的教材。而且在笔者看来，更重要的还在于它是一本设计史研究领域难得的经典著作。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                379,
+                981,
+                780
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① John A. Walker, Design History and the History of Design, London: Pluto Press, 1990, p. 2."
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                847,
+                882,
+                866
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② [英] 约翰·A. 沃克、朱迪·阿特菲尔德：《设计史与设计的历史》，周丹丹、易菲译，江苏凤凰美术出版社 2017 年版，第 2 页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                866,
+                978,
+                905
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "③ [荷] J. W. 德鲁克：《设计师在设计史上的荣耀回归：大卫·瑞兹曼的〈现代设计史（第2版）〉》，安宝江译，《装饰》2013年第4期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "272"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                691,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                978,
+                222
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "人类设计史的发展变化与特定历史时期的社会思潮背景息息相关。在瑞兹曼的设计思想中我们可以看到，每一个历史时期的设计活动一定程度上都反映了人类特定时期对物质世界和生活环境的理解与追求。正如马克思在《关于费尔巴哈的提纲》中所言，“人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和”③，虽然设计师善于发现和引领时代造物活动与设计时尚的趋势，但是人类历史上的每一次设计革新往往是符合大众与社会发展趋势的产物，并非仅仅是单纯的某个设计师的突发奇想。综而论之，瑞兹曼运用历史分析、文化解读、社会调查、作品解析等多种研究方法，将设计发展史与技术史、艺术史、社会史、文化史综合起来进行研究的跨学科思路，其实正是“透过社会观看设计”发展史的一种路径。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                230,
+                981,
+                584
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（二）透过“设计场域”回视宏观人类社会发展"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                80,
+                626,
+                702,
+                650
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "从设计渗透场域出发，本质上而言，设计是“我们每个人都熟悉的现象，深植于我们的公众生活和私人生活中”④，甚至说数字时代设计对整个人类的影响已经从真实化的现实世界渗透到数字化的虚拟世界。从学术研究场域出发，在以往的著作中，研究者更多的是运用正向思维“透过社会观看设计”，很少会采用逆向思维从“透过设计回看社会”的全新视角来重新审视人类社会变迁。《现代设计史》的重要创新之处就在于，瑞兹曼力图通过对设计史的研究来反观社会的发展演变。对比国内外设计史相关经典著作，该书研究视角的独特性主要表现在两个方面。"
+                    }
+                ]
+            },
+            "bbox": [
+                21,
+                657,
+                978,
+                750
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                898,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① Amazon, History of Modern Design (Second Edition), 2013, https://www.amazon.com/History-Modern-Design-2nd-Fashion/dp/0205728502."
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                790,
+                978,
+                827
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② [荷] J. W. 德鲁克：《设计师在设计史上的荣耀回归：大卫·瑞兹曼的〈现代设计史（第2版）〉》，安宝江译，《装饰》2013年第4期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                827,
+                978,
+                866
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "③ [德] 马克思、恩格斯：《马克思恩格斯文集（第一卷）》，中共中央马克思恩格斯列宁斯大林著作编译局编译，人民出版社2009年版，第501页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                866,
+                978,
+                905
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "④ [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，前言第13页。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "273"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                13,
+                66,
+                978,
+                215
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "一是非英雄主义研究视角的整体呈现。如澳大利亚学者若斓达·昂所指出的，在西方“为数不多的关于设计史的学术著作中，多半以介绍个体设计师和其设计作品为主，常常带有一种英雄主义的口吻，似乎设计史本身只存在于凤毛麟角的设计师和设计作品之中”。① 而瑞兹曼所著《现代设计史》一书则超脱于自满的英雄主义口吻，摆脱了以往的认知偏见与“意见领袖式”（opinion leader）的先入为主。瑞兹曼有意识地避免了“观念先行式阐释”②，颇有创见性地将设计史放在更为广阔的人类社会发展史中进行商榷与定夺，并试图通过“设计”（design）这一相对微观的视角来“回视”（past looking）人类所处的社会及其时代的革新变迁。瑞兹曼本人曾经在书中提及，“长期以来设计一直被认为具有经济、社会和政治功能”③，“透过设计回视社会”则是通过设计史的视角，在回溯与反思社会变化的基础上，将设计所具有的社会功能和审美意趣清晰勾勒出来。除此之外，瑞兹曼在研究过程中已自觉意识到设计师抑或博物馆工作人员所提供的观点与言论，并不能够展现出一个客观、理性的设计发展史全貌。因此，瑞兹曼将历史学家、人类学家、批评家的相关论述及其一手资料引入设计史论证过程中，从而更加理性地展现了相对真实客观的世界设计发展历程。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                220,
+                983,
+                748
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "二是设计发展史分期脉络的清晰断代。正如部分研究者所指出的，“设计的历史”（the history of design）就是设计史学科的研究对象。①与国内学者王受之先生所写《世界现代设计史》（2002）、《世界平面设计史（第二版）》（2018），张夫也先生所著《外国现代设计史（第二版）》（2022）等设计史类书籍不同，瑞兹曼以18世纪专制主义时代为论述起点，从历时性视角的“社会变革与设计运动”为时间轴线，“尝试以他自身的实证感知去解释‘现代设计’的演进过程”。②他将现代设计史清晰地划分为六个阶段（图2），在探讨每一个历史时期时“努力抓住它们的本质联系而非孤立呈现”。③因此，我们可以看到瑞兹曼对设计史的断代脉络清晰且具有内在逻辑性。概言之，瑞兹曼所采用的是历史分期结构体例，是按照聚焦性的专题形式以历史变迁中关键的人与物之间的关系进行历史时期划分，而非纯粹意义上的编年体设计叙事方法。某种程度上可以说，《现代设计史》是“教科书式”的设计史著述。世界上最古老的建筑学院之一丹麦皇家建筑艺术学院的艾达·恩格霍姆（Ida Engholm）教授曾以此高度评价瑞兹曼的设计史著作。目前，清华大学、四川大学、四川美院等国内高校均已将瑞兹曼的设计史著作作为研究生必读书籍，并列入学业考核书目当中。此外，值得一提的是，2014年瑞兹曼教授曾经被清华大学邀请开设有关现代设计主题的讲座，潜移默化中进一步提升了《现代艺术史》在国内学界的传播力与国际设计学界的影响力。"
+                    }
+                ]
+            },
+            "bbox": [
+                75,
+                754,
+                975,
+                777
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，译后记第525页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                827,
+                978,
+                866
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② 庞弘：《大众文化研究的中国面孔——评〈形象及其隐喻：当代大众文化的视觉建构〉》，《艺术理论与艺术史学刊》2023年第1期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                866,
+                978,
+                905
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "③ [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，前言第9页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "274"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                691,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                64,
+                981,
+                443
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/daef3fbb75e73a06eacd8773cafdd352aeb606408db037ffdf337d2398929eb7.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图 2 大卫·瑞兹曼对设计发展历史分期的划分（笔者绘制）"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                26,
+                452,
+                951,
+                780
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                16,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                898,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① John A. Walker, Design History and the History of Design, London: Pluto Press, 1990, p. 2."
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                847,
+                882,
+                866
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② 吕晓萌：《回归现代设计发展历程的书写本质——重读大卫·瑞兹曼的〈现代设计史〉》，《山东工艺美术学院学报》2023年第1期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                866,
+                978,
+                904
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "③ [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，序第3页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "275"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                978,
+                248
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "不难看出，在瑞兹曼设计史观中，其对于设计史六个阶段的时期划分是依据年代进行清晰排列，分期逻辑自洽且前后相辅相成，为当代受众清晰勾勒出了世界现代设计史发展演变的历程。美中不足之处在于，瑞兹曼教授更多是侧重于对现代设计史实（historical facts）的阐释，还未真正上升到设计史理论建构的高度与深度。这在一定程度上也正是该书现存遗憾与未来有待研究提升之处。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                256,
+                978,
+                438
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "二 博弈伪命题：手工业是否已经过时？"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                166,
+                474,
+                828,
+                501
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在人类文明的发展进程中，手工艺与机器生产作为两种截然不同的生产方式，始终在相互交织、相互博弈、相互影响中推动着整个社会生产力的进步。手工艺作为人类早期文明的智慧结晶，承载着丰富的文化内涵并具有独特的审美价值。与之不同的是，机器生产作为工业革命后的产物，以其高效、批量化的生产方式，深刻地改变了人类社会原有经济结构与生活面貌。换言之，手工艺注重人与物之间的情感联结和审美体验，强调设计的文化内涵与人文关怀；而机器生产则注重产品的功能性和实用性，强调设计的生产效率与技术理性。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                542,
+                981,
+                788
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（一）手工艺与机器生产之间的博弈"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                77,
+                826,
+                549,
+                847
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "仔细研读我们会发现，在《现代设计史》中，“手工艺与机器化生产之间的博弈”是贯穿整个现代设计史演进变革的主脉络。设计变革所彰显出的“设计品位的意义”（the meaning of design taste）与“政治导向的思想控制”（politically oriented thought control）二者之间的较量此起彼伏。具体地讲，在工业化之前，手工业在漫长的人类发展史中一直占据设计生产的主流方向，英国工艺美术运动者们甚至明确的标榜“中世纪的手工艺术是最为自然、实用的艺术”。① 然而，伴随着工业革命的到来，封建贵族与资产阶级之间对立关系的大幕逐渐拉开。在权力博弈与工业化生产的时代洪流下，工业化的产品开始慢慢发展成为主流设计发展的新趋向。在此社会背景下，“手工业是否已经过时”仿佛已成为西方现代设计史中所关注的重要议题。工艺美术运动（the Arts and Crafts Movement）、“新艺术”运动（Art Nouveau）、“装饰艺术”运动（Art Deco）等一系列设计革新运动先后应运而生，其设计变革的焦点聚焦于“手工业与工业化孰轻孰重”问题的争辩。这一议题在当下仍未得出一个定论，不过我们不可忽略的是，虽然工业化的思潮是影响整个人类社会发展的重要力量，但是手工业的内在生命力与外在审美张力并不会因为社会的发展演变而消减或消失。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                858,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "276"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                981,
+                477
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "就其本质而言，手工艺与机器生产之间的博弈是传统与现代、个性化与标准化、文化与经济之间的冲突、博弈与融合。在工业革命初期，机器生产以其高效、低成本的优势迅速占据了市场的主导地位，手工艺则面临着被边缘化的风险。然而，随着人类社会的进步与消费者需求的多样化，手工艺的独特魅力与社会价值逐渐得到重新认识与深层发掘。当下，在设计实践领域，手工艺与机器生产的融合则成为一种新的设计发展趋势。一方面，手工艺人开始借鉴机器生产的标准化与自动化技术，有效提高设计生产效率与产品质量。譬如，通过引入3D打印、数控机床等现代科学数字化技术，手工艺人能够更精确地制作复杂的产品结构，同时保持手工制作的独特质感与审美价值。另一方面，机器生产也开始注重产品的个性化、差异化与规模化设计，通过大规模的个性化设计和生产以满足消费者对产品独特性与文化认同的多元化需求。比如，通过定制化生产、程序化设计、模块化设计等多元化策略，机器生产不仅能够生产出具有个性化特征的产品，而且在保持高效生产效率的前提下降低设计与生产成本。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                483,
+                981,
+                894
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                895,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① 孙晓斌：《论英国工艺美术运动中艺术教育观的变迁》，《艺术理论与艺术史学刊》2021年第2期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                925,
+                975,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                691,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "277"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                13,
+                66,
+                892,
+                87
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（二）人文情怀与理性技术之间的博弈"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                77,
+                131,
+                579,
+                152
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "针对“手工业是否已经过时”这一议题，从表象层面分析，我们所看到的是手工艺和机器生产之间在力量与影响力上的较量；然而，从本质层面探究，事实上我们所看到的是人文情怀（humanistic feelings）和理性技术（rational technology）之间复杂且深远的互动与博弈。人文情怀作为设计的灵魂，是设计师对人类生活、文化、情感、价值等非物质层面的精神关注与视觉化表达。它不仅体现了设计师对人类生存状态的深刻理解以及对受众群体的人文关怀，而且也表现出对美好生活的向往与追求。然而，理性技术作为设计的基石，某种程度上是设计师在创造过程中所遵循的科学规律和技术手段，它体现了设计师对物质世界的深刻理解、把握以及对设计实践的精确控制。鉴于人文情怀强调对情感、文化等非物质层面的关注，追求设计的艺术性和审美价值；而理性技术则注重科学原理、技术手段与实践验证，追求设计的功能性以及实用价值。这种二者之间内在矛盾与冲突的存在，使得设计师在设计的过程中需要不断权衡和取舍。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                163,
+                981,
+                581
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "可以说，手工业某种程度上代表了设计上的人文精神，在冰冷的机器越来越侵占人类生活空间的时候，人们往往容易产生视觉的疲劳并外在表现出对工业化审美的冷漠与无视，甚至对理性主义精神控制下的机械美学产生心理距离感，继而对于充满人情味的手工艺产品产生精神上的需求与心理上的依赖。瑞兹曼站在当代人的观察视角，在对“永恒的技艺”手工艺进行重新审视时，进一步指出，“人们认识到……手工艺仍然作为审美探索、个人表现的一种渠道……越来越多地使手工艺品有机会参与到博物馆以及画廊的展出中”。① 手工艺在当代社会仍旧发挥着独特文化内涵与审美价值，彰显出手工艺的独一性、审美性与不可替代性。在设计变革中，人文情怀与理性技术之间的博弈始终存在，两者之间既相互博弈又相互依存，从互构逻辑层面二者共同推动了人类社会设计水平的发展与生产效率的进步。基于以上论证、思忖与分析，我们会更加清晰的分辨出一个事实，即回看“手工业是否已经过时”这一议题，它在某种程度上是一个伪命题。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                589,
+                981,
+                876
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，第500页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "278"
+                    }
+                ]
+            },
+            "bbox": [
+                56,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                691,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                978,
+                215
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "三 变革反思：造物设计活动中工匠文化的续承"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                101,
+                251,
+                895,
+                280
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在人类现代设计史的演进历程中，工艺美术运动、“新艺术”运动、“装饰艺术”运动等一系列设计革新运动的相继涌现，无疑促使人类深刻审视并反思工业时代对于设计领域所带来的深远影响。这些设计运动引发了诸多值得探讨的前瞻性问题：机器化大规模生产模式下，产品质量能否得到有效保障？在现代设计中，传统手工业时代工匠群体所秉持的工匠文化是否能够得到真正的传承与活化？如何准确理解工匠文化在设计领域中的价值与意义？这些问题均体现了设计学界对现实问题的深切关怀和对时代前瞻问题的自觉性学术反思。"
+                    }
+                ]
+            },
+            "bbox": [
+                21,
+                318,
+                981,
+                564
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（一）工匠精神内涵与工匠文化之间的逻辑关系"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                80,
+                603,
+                697,
+                626
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在造物设计领域中，工匠精神及其所蕴含的工匠文化无疑是推动社会进步与设计创新的重要力量。在探讨产品生产质量与设计师所秉持的精益求精态度时，我们实质上触及了设计领域中一种至关重要的精神特质与品质要求，即“工匠精神”。从某种程度上看，这一精神不仅是设计领域内在价值的体现，更是衡量人类社会文明进步程度的一个重要标尺。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                636,
+                978,
+                787
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "首先，从设计与工匠精神之间的关系入手，不难发现人类造物设计活动在不断繁荣与创新发展的过程中，已经孕育并提炼出值得称颂的工匠精神。在学术界，国内外学者普遍达成共识，认为工匠精神的核心内涵在于不断追求技艺的精进、对细节的极致关注以及对“天人合一”造物状态的不懈追求。其中，一部分学者在结合当今社会发展现状基础上，进一步指出，工匠精神包括追求突破、追求革新的创新内涵，这里彰显出工匠精神内涵意蕴中追求设计创新性的一面。再者，以往很多研究者对“工匠精神”存在偏面的“固化认知”（solidify cognition），认为工匠精神的特质在传统手工业中才能够得以彰显。手工匠人和设计师群体在为贵族阶层设计与生产手工艺产品，往往需要花费大量的时间和精力投入到设计手造活动中，其所设计的产品侧重于装饰性与审美性。其实，这是存在偏见的标签化（labeling）错误认知。在技术影响下的数字社会，工匠精神仍旧在人类造物设计活动中显著体现，且其空间维度与时间维度的存在范畴得到了更为深远的拓展与延伸。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                795,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                898,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "279"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                981,
+                342
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其次，从工匠精神与工匠文化的内在关系审视，狭义层面上来看，工匠文化是指工匠群体在实践中形成的理想追求、道德准则、思维方式和行为习惯，它涵盖了工匠精神、匠人群体以及工匠实践等多个方面，具有丰富而深刻的文化内涵。工匠精神是工匠文化的重要组成部分，甚至可以说是工匠文化的核心和精髓。工匠文化是设计产业创新发展的持续内动力，当今社会工匠文化的活化传承具有重要的现实意义与理论贡献。以中国为例，自2016年“工匠精神”被写入《政府工作报告》以来，2021年在国务院《政府工作报告》中再次提出“弘扬工匠精神，以精工细作提升中国制造品质”，由此可见工匠文化的强势回归，体现出国家层面对于工匠文化的重视以及人民群众对于创新的渴望。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                350,
+                981,
+                660
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（二）工匠文化的学术研究脉络与《现代设计史》的缺憾"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                77,
+                699,
+                820,
+                722
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "从学术史角度来考量，国内外学术界通过对工匠文化的持续关注与研究发现，工匠文化是社会学、人类学、艺术学等多学科所共同关注的研究议题与研究对象；然而，在设计学科却鲜有学者从学理层面对工匠文化进行系统细致的研究。首先，纵观国外学术界，对于工匠文化的既有研究中，研究者们往往仅关注于工匠文化的外延及各国工匠精神的典范，譬如“极致品质”的德国工匠精神、“一生专注”的日本工匠精神、“从小做起”的瑞士工匠精神、“创造财富”的美国工匠精神，而对于工匠文化的内核鲜有涉及。早在20世纪80年代，以法国社会学家皮埃尔·布尔迪厄（Pierre Bourdieu，1930—2002）、美国社会学家洛伊克·瓦克昆特（Loic Wacquant）为代表的学者，曾经创新性通过“场域”理论来阐释工匠文化与资本竞争之间的关系，这种将社会学与经济学进行交叉学科研究的方法，某种程度上把工匠研究推向了跨学科研究的学理高度。①其次，纵观国内学术界，近年来以姜松荣、邹其昌为代表的学者曾对艺术史中工匠文化的内涵进行探究与解读，并指出“工匠文化”囊括物质与精神两个层面，具体地讲物质层面包括工匠主体、生产生活方式、劳动成果的物质形态等；精神层面则涵括工匠管理体系与模式、技艺传承方式、工匠精神。②虽然以往研究者已经触及工匠文化与工匠思想研究，但进一步审视与探微不难发现，目前学术界学者对于设计史中的工匠文化研究可谓凤毛麟角。综而论之，现有设计学科中的研究者多侧重于对设计史本身的纵向研究，而对匠人和设计师群体身上所形成的工匠文化关注不够，尚未系统地从设计史角度对其进行溯源与深耕。就此而言，《现代设计史》对于设计材料、风格乃至新技术均有翔实的论述。而书中虽对设计材料、风格、技术受到工匠文化与匠人思想影响问题有所论述，但是瑞兹曼并未明确提出将工匠文化作为设计领域的重要文化形态，显然这也是书中的一点遗憾所在。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                732,
+                981,
+                946
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                249,
+                14,
+                302,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                268,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "280"
+                    }
+                ]
+            },
+            "bbox": [
+                56,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                985
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                983,
+                639
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "（三）工匠文化的“活化回归”"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                77,
+                676,
+                479,
+                699
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "回顾设计发展史，早在工艺美术运动时，以威廉·莫里斯（William Morris，1834—1896）、约翰·拉斯金（John Ruskin，1819—1900）为代表的西方设计师、评论家，重拾哥特主义的传统设计风格，反对社会上兴起的工业化思潮，“痛心于工业产品的丑陋、无个性和质量的低劣”  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{①}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，甚至倡导用精美手工艺品取代丑陋低劣的工业产品，并“力图缓解工业生产造成的美学质量低劣的局面”。  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{②}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  虽然莫里斯从小深受英国上流社会教育，但他对于手工艺创作情有独钟。莫里斯在践行拉斯金“师承自然”“忠实于传统材料”等设计理念与若干准则的基础上，曾大胆断言：“如果我们所有的人都是某方面的优秀手工艺家，如果对体力劳动的各种蔑视都已消除，那该有多好呵……在种种职业中，没有一个师傅不以从事最艰苦的劳动为荣”  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{③}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。\n\n随后，在19世纪末的“新艺术”运动中，以安东尼奥·高迪·伊·科尔内特（Antonio Gaudi i Cornet，1852—1926）为代表的欧美建筑设计师主张开辟一条设计新路，偏爱自然主义设计风格与曲线形态。虽然设计师们不得不承认工业化存在的社会必然性，但依然竭尽全力主张与呼吁手工业生产。随着时间的推移，到20世纪初的“装饰艺术”运动时，欧洲具有影响力的设计师埃米尔·雅可布·鲁赫曼（Jacques-Emile Ruhlmann，1879—1933）、索尼娅·德劳内（Sonia Delaunay，1885—1979）、毛里斯·迪佛雷纳（Maurice Dufrêne，1876—1955）等人则开始大方地接受所谓的工业化，开始欣赏“工业美”（industrial beauty）并学会以辩证的思维来看待传统设计方法论。在西方设计革新运动中，设计界存在的现实是：在技术的赋能与社会的发展进步中，人类对于工业化的接受程度在逐渐改变。设计师对工业化影响下的“机械美”（mechanical beauty）与“工业美”的认知也随之在发生转向。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                707,
+                978,
+                798
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                895,
+                14,
+                946,
+                38
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① See Pierre Bourdieu, Distinction: A Social Critique of the Judgment of Taste, Cambridge, MA: Harvard University Press, 1984, p. 466; L. J. D. Wacquant, “Towards a Reflexive Sociology: A Workshop with Pierre Bourdieu”, Sociological Theory, Vol. 7, No. 1, 1989, p. 39."
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                868,
+                978,
+                923
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② 姜松荣：《中国艺术史中“工匠文化”的伦理价值》，《伦理学研究》2019年第1期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                925,
+                852,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "281"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                983,
+                706
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "诚然，如今人类已经进入到工业化影响下的数字时代，虽然在瞬息万变的数字时代“现实发生的一切正以迅雷不及掩耳之势刷新着我们的认知”④，但是数字时代机器与科技依然是时代发展的主流趋势。在偏重于理性的机器与科技面前，社会上所存在的“重物质和理性”“轻人文”的现象依然是普遍存在的。在此背景下，人类的自然属性逐渐被数据代码（data code）编码后的新属性所替代。在冰冷机器工业与抽象数字代码的笼罩下，生活在城市中的人们面临社会压力、人际关系的冷漠、心理亚健康等诸多问题。部分学者将此种现象归结为人类过度理性与情感克制的表现。不难看出，在充满理性的机器以及充满变幻性的科技面前，具有人文主义情怀的工匠文化需要回归。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                712,
+                978,
+                769
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① Elizabeth Cumming and Wendy Kaplan, The Arts and Crafts Movement, New York: Thames & Hudson, 1991, pp. 9–12."
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                808,
+                975,
+                847
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② 彭锋：《艺术学通论》，北京大学出版社2016年版，第487页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                847,
+                648,
+                866
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "③ [英] 爱德华·露西-史密斯：《世界工艺史——手工艺人在社会中的作用》，朱淳译，中国美术学院出版社 2006 年版，第 178 页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                866,
+                978,
+                905
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "④ 杨毅：《文化批评的范式演变与阐释中国的方式——读周志强〈寓言论批评——当代中国文学与文化研究论纲〉》，《艺术理论与艺术史学刊》2020年第1期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                978,
+                944
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "282"
+                    }
+                ]
+            },
+            "bbox": [
+                56,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                691,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                978,
+                313
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "正如彭锋教授所指出的那样，现代设计在提高生产效率与实现社会平等诸多方面发挥了巨大作用，但是其致命缺点在于忽视了人类需求的多样性、生活方式的多元性以及审美诉求的个性化，因此我们甚至可以说现代设计所诉求的是一种基于工业化大生产的“平均美”（average beauty）。①在工业化影响后的新时代背景下，工匠文化需要得到深层活化与创新性传承，需要一个符合时代的新定义来重现它的价值。在造物设计领域，工匠文化它不仅仅指的是在制作与设计的过程中，设计师秉持精益求精的初心、具备坚持不懈的品质、追求作品完美的态度，同时它还要求设计师饱含人文主义情怀，从而设计出具有温度与内涵力量、独具匠心且兼具人文关怀的高质量作品。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                319,
+                981,
+                631
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "四 全球设计史观中中国设计研究的缺失"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                155,
+                668,
+                839,
+                696
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2012年，澳大利亚学者若斓达·昂在为《现代设计史》撰写的译后记中写道：“在西方英文版关于设计史的著作中，特别是过去的十年间，很少见到中国设计的影子。”②的确如此，在瑞兹曼的经典著作中，虽然对现代设计进行了历时性的论述，但美中不足之处在于，瑞兹曼将研究对象与目标仅仅是锁定在欧美大陆，显然对于欧美大陆之外其他国家的关注存在欠缺与疏漏。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                735,
+                978,
+                855
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                898,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① 彭锋：《艺术学通论》，北京大学出版社2016年版，第492页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                886,
+                646,
+                905
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② [美] 大卫·瑞兹曼：《现代设计史（第2版）》，若斓达·昂、李昶译，中国人民大学出版社2013年版，译后记第526页。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                905,
+                975,
+                944
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "283"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                64,
+                978,
+                120
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "一方面，瑞兹曼并未从真正的“全球设计史观”角度进行研究，仍旧属于西方中心主义框架下的“全球设计史”，研究视角存在一定的地域局限性，从而导致书中并未对中国现代设计发展历程进行梳理与论述。瑞兹曼仅在书中少数地方“蜻蜓点水般”提及“中国风”（chinoiserie）和“中式”（Chinese style）等词汇。就此而言，中国设计研究的缺失也成为该书的一大遗憾，或者说一大“硬伤”，甚至可以更明确地说，以西方设计史为主导的设计史观，“遮蔽了非西方设计的自主性和独立性”。① 由此，我们可以进一步推断出，一种可能性是瑞兹曼对于中国现代设计史的关注与研究不够，另外一种可能性是瑞兹曼本人中文资料的获取与阅读能力有限所致。倘若瑞兹曼著书的初衷仅为阐释欧美国家现代设计发展历程，那书名修改为《西方现代设计史》似更为恰当。北大学者祝帅曾提出“中国主体性的全球设计史”研究框架。② 南京大学周宪教授在接受访谈时也曾指出，“中国学术应该是在知识全球化时代中一个非常重要的分支”。③ 在新的时代发展语境之下，中国设计研究理应被纳入全球设计研究的学术视野当中。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                129,
+                981,
+                595
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "另一方面，以瑞兹曼对于现代设计史的分期界定为例，自1700年以来，中国经历了清朝设计风格的渐变、民国时期中国特色服装设计的兴起、新中国以来中国设计风格的新发展、改革开放以来设计风格的多元化等多个阶段。在长达三百多年的历史长河中，中国设计走过了极为丰富多元的历时性演变与创新探索式发展之路。近二十年间，中国学者也通过各种方式与西方设计界进行学术层面的对话与互动，因此在“全球设计史观”中独具东方特色的中国设计研究应该占有重要的一席之地。譬如，在菲利普·B. 梅格斯（Philip B. Meggs，1942—2002）与阿尔斯通·W. 珀维斯（Alston W. Purvis）合著的《梅格斯平面设计史（第6版）》（Meggs' History of Graphic Design，2022）、维克多·马格林（Victor Margolin，1941—2019）的《世界设计史》（World History of Design，2020），从全球化视角出发构建出宏大叙事结构与知识体系，并已拿出一定篇幅对中国现代设计进行相关阐述。同时，在全球设计史的学术话语场域中，中国设计学者应立足本土研究，积极与西方学术界进行交流与对话，让更多的西方学者了解东方设计的独特魅力，让中国设计真正走出国门、走向世界，创立并建构具有“中国气派”（Chinese style）的中国设计理论体系。这一过程既关乎我国设计本体的创新与发展，又深刻地影响着全球设计新生态的构建与重塑。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                603,
+                981,
+                818
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                747,
+                37
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "① 周宪：《作为文明标杆的设计——从“凤凰文库·设计理论研究系列”说起》，《中国图书评论》2023年第4期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                847,
+                975,
+                884
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "② 祝帅：《全球设计史观与中国设计主体性的建构——兼谈“世界设计史”研究的学科意义及学术启示》，《艺术设计研究》2021年第2期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                886,
+                975,
+                923
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "③ 周宪、张佳峰：《一个人文学者的跨界旅程》，《中国图书评论》2025年第2期。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                925,
+                806,
+                944
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "284"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                278,
+                970,
+                691,
+                987
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                13,
+                66,
+                981,
+                407
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "总体而言，人类现代设计史背后的发展逻辑是人文和理性的波状平衡。从中我们可以窥见手工艺与机器化生产博弈中的设计变革，体会到设计品位的意义与政治导向的思想控制之间的较量，领悟到具有人文主义情怀的手工艺与理性主义色彩的机器产品之间的“平均美”。事实上，手工艺与机器化生产之间的博弈，恰恰揭示出设计发展过程中人类对于人文情怀与理性技术之间的力量权衡。人文情怀与理性技术之间的博弈和融合，是设计发展史中一道独特的风景线，同时也是设计革新背后力量互构逻辑的呈现。二者在相互交织、相互影响中共同推动着设计的发展与进步。在瑞兹曼的设计史思想体系中，人文情怀与理性技术之间的博弈与融合这一点潜移默化地得以彰显。瑞兹曼对于设计史研究方法的多元化探索、理论构建的跨学科整合，以及对设计教育实践所展现的启发性思考，正在对设计学科的发展产生深远的影响。"
+                    }
+                ]
+            },
+            "bbox": [
+                18,
+                413,
+                981,
+                787
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "受到瑞兹曼对设计史非英雄主义研究视域的启发，后来的设计史研究者开始更加关注设计的多元性、复杂性以及时代性，注重从历史、文化、社会、思想、设计等多个层面对设计发展历史进行深入研究。设计史研究者们不仅关注设计的审美价值，而且更注重其实用性和社会功能；既关注设计作品本身，又注重其背后的设计理念、文化内涵以及审美意蕴。《现《代设计史》作为一部具有广泛影响力的学术著作，被翻译成多种语言并在全球范围内传播和普及设计史知识，促进了不同国家和地区之间在设计领域进行学术交流。但是，不容忽视的地方在于，书中也存在一定的不足之处。一是本书仍旧是基于西方中心主义框架下的“全球设计史”研究范式，瑞兹曼在试图勾勒手工艺与机器化生产博弈变化的同时，将目光仅仅锁定在欧美国家，从而导致书中所论述的设计史观中存在中国设计研究的缺失。二是尽管设计材料、风格乃至技术深受工匠文化影响，但是瑞兹曼并未将其作为设计文化的重要内容予以必要的探讨，这也是本书的一个缺憾。三是对于设计史研究，瑞兹曼教授更多偏于设计史实的阐释，某种程度上还并未真正上升到设计史理论建构的高度。当然，虽然《现代设计史》一书存在一定疏漏，但不能否认，在现代设计史理论研究的现代著述越来越受到国内外学术界重视的大环境下，该书仍旧具有里程碑式的意义。"
+                    }
+                ]
+            },
+            "bbox": [
+                16,
+                795,
+                981,
+                946
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                50,
+                14,
+                99,
+                37
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "共生逻辑与博弈伪命题：以大卫·瑞兹曼《现代设计史》为中心的考察"
+                    }
+                ]
+            },
+            "bbox": [
+                117,
+                17,
+                879,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                895,
+                14,
+                946,
+                37
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                987
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "285"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                967,
+                938,
+                983
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                16,
+                66,
+                981,
+                470
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "艺术理论与艺术史学刊·第15辑"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                14,
+                678,
+                35
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                694,
+                14,
+                745,
+                37
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "286"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                967,
+                104,
+                983
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "This version posted 2026-04-29."
+                    }
+                ]
+            },
+            "bbox": [
+                281,
+                970,
+                689,
+                985
+            ]
+        }
+    ]
+]

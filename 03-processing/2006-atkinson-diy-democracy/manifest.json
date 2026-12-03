@@ -1,0 +1,83 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2006-atkinson-diy-democracy",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2006-atkinson-diy-democracy/content_list.json",
+      "sha256": "sha256:2ee0dcc656ca06cfb7a64f72278ed7cf53023aa84a2e4949ff0dc6c60fe6a530",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2006-atkinson-diy-democracy/content_list_v2.json",
+      "sha256": "sha256:a3688b055f9a456dc1993c1715889780e3e81438b20fea68e66055363f0281a6",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2006-atkinson-diy-democracy/diy-democracy.md",
+      "sha256": "sha256:1f83e4a2d835fda35ae76c1f86bac6538015cc38f06521c5a1aaac9960ed4839",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2006-atkinson-diy-democracy/images/6e317265de807a48f856f7d7d600a125c00023bd2cb45f389713183593a1b999.jpg",
+      "sha256": "sha256:f6d2295a770a1e7235fda6c8de70cbb56c44a8e2720251892be333f5bd9769ec",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2006-atkinson-diy-democracy/layout.json",
+      "sha256": "sha256:9d20cb6b8796f2dd8e788e59e0fdf77caf9a629146b89bc4e777e0786751b973",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2006-atkinson-diy-democracy/model.json",
+      "sha256": "sha256:8a425699865d773d886f86001e689278b8204c8a7bd1ce512da243d30cd0e1bb",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:20e0d612e2da6960c56a1a1caaf5a0a10b8c4c6fea09c076ccf6d7fc4b8bdacb",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2006-atkinson-diy-democracy/diy-democracy.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 108,
+    "source_blocks_reviewed": 108,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 214,
+    "scope_lines_reviewed": 214
+  },
+  "candidate_counts": {
+    "total": 13,
+    "applied": 6,
+    "deferred": 7,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:20e0d612e2da6960c56a1a1caaf5a0a10b8c4c6fea09c076ccf6d7fc4b8bdacb",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 diy-democracy.md L1–L214：正文、图注与注释；注释按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:2db1962dab832ec4910681071d04ab944f46ab5b7efc827596f70e730307b069",
+    "semantic-units.jsonl": "sha256:a75277eed83e58ec44ead4fb2abced272063e557e1f105ef41f4ed7dbe71c257",
+    "candidate-ledger.jsonl": "sha256:8b8924e85e7df276f9b41292b014f2ae0a96b1903980a37e305199695facc349",
+    "summary.md": "sha256:5265e744638e4165172889d569a403e5817fb05c6e4000de39511f1cda709b4d"
+  }
+}

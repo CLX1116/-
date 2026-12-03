@@ -1,0 +1,752 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "A Manifesto for Decolonising Design"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                72,
+                145,
+                652,
+                179
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Danah Abdulla\nBrunel University\nUK"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                213,
+                708,
+                272
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Ahmed Ansari\nCarnegie Mellon University\nUSA"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                290,
+                793,
+                348
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Ece Canlı\nIndependent Scholar\nPortugal"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                364,
+                734,
+                424
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Mahmoud Keshavarz\nUppsala University\nSweden"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                440,
+                739,
+                500
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Matthew Kiem\nIndependent Scholar\nAustralia"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                518,
+                732,
+                576
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Pedro Oliveira\nHeinrich-Heine Universität Düsseldorf\nGermany"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                592,
+                886,
+                652
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Luiza Prado\nMeetFactory\nCzech Republic"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                670,
+                687,
+                729
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Tristan Schultz\nGriffith University\nAustralia"
+                    }
+                ]
+            },
+            "bbox": [
+                546,
+                744,
+                713,
+                805
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Much of the academic and professional discourse within the design disciplines over the last century has been bereft of a critical reflection on the politics of design practice, and on the politics of the artifacts, systems and practices that designerly activity produces. Our premise is that—notwithstanding important and valued exceptions—design theory, practice, and pedagogy as a whole are not geared towards delivering the kinds of knowledge and understanding that are adequate to addressing longstanding systemic issues of power."
+                    }
+                ]
+            },
+            "bbox": [
+                70,
+                827,
+                951,
+                898
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "DOI:10.6531/JFS.201903_23(3).0012\nE S S A Y"
+                    }
+                ]
+            },
+            "bbox": [
+                516,
+                56,
+                897,
+                90
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                923,
+                61,
+                944,
+                77
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": ".129"
+                    }
+                ]
+            },
+            "bbox": [
+                856,
+                86,
+                940,
+                120
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "Journal of Futures Studies, March 2019, 23(3): 129–132"
+                    }
+                ]
+            },
+            "bbox": [
+                256,
+                917,
+                739,
+                937
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                135,
+                132,
+                925,
+                166
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "These issues are products of modernity and its ideologies, regimes, and institutions reiterating, producing and exerting continued colonial power upon the lives of oppressed, marginalised, and subaltern peoples in both the ‘developed’ and ‘developing’ world. This planet, shared and co-inhabited by a plurality of peoples, each inhabiting different worlds, each orienting themselves within and towards their environments in different ways, and with different civilisational histories, is being undermined by a globalised system of power that threatens to flatten and eradicate ontological and epistemological difference, rewriting histories and advance visions of a future for a privileged few at the expense of their human and nonhuman others."
+                    }
+                ]
+            },
+            "bbox": [
+                135,
+                166,
+                925,
+                298
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "To date, mainstream design discourse has been dominated by a focus on Anglocentric/Eurocentric ways of seeing, knowing, and acting in the world, with little attention being paid to alternative and marginalised discourses from the non Anglo-European sphere, or the nature and consequences of design-as-politics today. This narrowness of horizons and deficiency in criticality is a reflection of the limitations of the institutions within which design is studied and practiced, as well as of the larger socio-political systems that design is institutionally integrated into."
+                    }
+                ]
+            },
+            "bbox": [
+                135,
+                297,
+                925,
+                396
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "We believe that a sharper lens needs to be brought to bear on non-western ways of thinking and being, and on the way that class, gender, race, etc. issues are designed today. We understand the highlighting of these issues through practices and acts of design, and the (re)design of institutions, design practices and design studies (efforts that always occur under conditions of contested political interests) to be a pivotal challenge in the process of decolonisation. We also want to move beyond academic discourse to critique and think around the ideas and practices that circulate through the work of professional designers embedded in the various sectors of production that stimulate and sustain the modern/colonial world economy."
+                    }
+                ]
+            },
+            "bbox": [
+                133,
+                396,
+                925,
+                527
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Our goal is ontological rather than additive change. It is not sufficient for design institutions to simply include a greater diversity of actors or perspectives. This only goes to serve a delaying and offsetting demands for radical systemic change. While we support and defend measures to include marginalized subjects and our/their concerns in spaces from which we/they have been excluded or remain precarious, we also believe there is little point to diversifying institutions, practices, and processes that ultimately sustain colonial imperatives. Our aim is not to direct our efforts to prop up existing power structures, or to sustaining them through ameliorative measures. Rather, our aim should be nothing less than to seek the radical transfiguration of these structures through the critical eye of the programmatic imagination that dares to identify the possibilities and conditions that will give us alternatives to the now."
+                    }
+                ]
+            },
+            "bbox": [
+                133,
+                527,
+                925,
+                691
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Our objective—as design scholars and practitioners—is to transform the very terms of present-day design studies and research. Designers can put to task their skills, techniques, and mentalities to designing futures aimed at advancing ecological, social, and technological conditions where multiple worlds and knowledges, involving both humans and nonhumans, can flourish in mutually enhancing ways. For us, decolonisation is not simply one more option or approach among others within design discourse. Rather, it is a fundamental imperative to which all design endeavors must be oriented."
+                    }
+                ]
+            },
+            "bbox": [
+                133,
+                691,
+                925,
+                807
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "It is with the aim of providing an outlet for voices from the fringes, the voices of the marginal and the suppressed in design discourse, that we have opened this platform. We welcome all of those who work silently and surely on the edges and outskirts of the discipline to join and contribute to conversations that question and critique the politics of design practice today, where we can discuss strategies and tactics through which to engage with more mainstream discourse, and where we can collectively experiment with alternatives and reformulations of contemporary practice."
+                    }
+                ]
+            },
+            "bbox": [
+                133,
+                805,
+                925,
+                906
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "We encourage and seek decentralised dialogues, in which different voices can coexist in their difference rather than in an assimilated narrative. In this platform we welcome:"
+                    }
+                ]
+            },
+            "bbox": [
+                135,
+                905,
+                923,
+                938
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Journal of Futures Studies"
+                    }
+                ]
+            },
+            "bbox": [
+                154,
+                67,
+                345,
+                84
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "130"
+                    }
+                ]
+            },
+            "bbox": [
+                57,
+                915,
+                118,
+                938
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- Contributions from designers working at the intersections of materiality and culture, postcoloniality, decoloniality, gender studies, race studies, and other areas of human thought and action which seek to analyse, question and challenge the relations of power in the world today;"
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                132,
+                860,
+                199
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- New curatorial practices of designerly knowledge, that seek to challenge and disrupt colonial understandings in the field and develop knowledge and understanding of how designs for decolonisation might be presented, discussed, published, disseminated, and so on;"
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                199,
+                860,
+                264
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- Reviews, interviews, debates, podcasts and other forms of discussion and debate beyond the confines of academic language. We also invite formats that are generally devalued within academic contexts such as visual essays, audio papers, performance works, etc."
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                264,
+                860,
+                314
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- Possibilities for the dissemination of critical thinking in design well beyond the canons of the discipline (e.g. design studies and/as epistemic disobedience);"
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                314,
+                860,
+                347
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- Critical pieces written originally in languages other than English; as well as potential translations into languages other than English;"
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                345,
+                860,
+                379
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "- Critical pieces written by researchers, practitioners, independent scholars, and students in the process of completing their degrees and/or who feel they are marginalised or poorly supported by academic institutions. In other words, we welcome incomplete ideas, work-in-progress, and other forms of dealing with the questions above outlined, thus amplifying discourses outside the remit of institutes, which may or may not be projects enfolded in academic work."
+                    }
+                ]
+            },
+            "bbox": [
+                109,
+                379,
+                860,
+                478
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Moreover, we seek to connect with already existing endeavors within and beyond the design field for a decolonisation of not only academia, but all professional practices and pedagogies, to connect and foster exchanges of knowledge that speak from, cross, and remain in the borderlands of design and coloniality. Through this platform, and in collaboration with like minded others, we hope that we can make a substantial commitment to contributing to the continued existence, vitality and diversity of human presence on this planet."
+                    }
+                ]
+            },
+            "bbox": [
+                70,
+                478,
+                862,
+                579
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Correspondence"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                72,
+                595,
+                245,
+                618
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Ahmed Ansari"
+                    }
+                ]
+            },
+            "bbox": [
+                74,
+                625,
+                195,
+                641
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Carnegie Mellon University"
+                    }
+                ]
+            },
+            "bbox": [
+                72,
+                641,
+                299,
+                660
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "USA"
+                    }
+                ]
+            },
+            "bbox": [
+                72,
+                659,
+                120,
+                674
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "E-mail: aansari@andrew.cmu.edu"
+                    }
+                ]
+            },
+            "bbox": [
+                72,
+                675,
+                343,
+                693
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Notes"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                72,
+                712,
+                139,
+                731
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Decolonising Design Collective is made up of Danah Abdulla, Ahmed Ansari, Ece Canlı, Mahmoud Keshavarz, Matthew Kiem, Pedro Oliveira, Luiza Prado, Tristan Schultz. This piece of writing initially appeared as an Editorial Statement at http://www.decolonisingdesign.com/statements/2016/editorial/ and has since been updated and edited."
+                    }
+                ]
+            },
+            "bbox": [
+                70,
+                740,
+                860,
+                808
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "References"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                72,
+                827,
+                191,
+                846
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Decolonising Design Collective. (Revised 2017, June 27). A Manifesto for Decolonising Design. Retrieved from https://www.decolonisingdesign.com/statements/2016/editorial/"
+                    }
+                ]
+            },
+            "bbox": [
+                72,
+                854,
+                860,
+                891
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "A Manifesto for Decolonising Design"
+                    }
+                ]
+            },
+            "bbox": [
+                462,
+                67,
+                858,
+                85
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "131"
+                    }
+                ]
+            },
+            "bbox": [
+                881,
+                914,
+                938,
+                938
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Journal of Futures Studies"
+                    }
+                ]
+            },
+            "bbox": [
+                154,
+                67,
+                345,
+                84
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "132"
+                    }
+                ]
+            },
+            "bbox": [
+                57,
+                914,
+                118,
+                938
+            ]
+        }
+    ]
+]

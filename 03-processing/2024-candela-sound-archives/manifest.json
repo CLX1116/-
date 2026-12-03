@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2024-candela-sound-archives",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2024-candela-sound-archives/content_list.json",
+      "sha256": "sha256:20c7f02e90541e49fd2b6c0fd31ef229ec8cb75e743626b90cb18694d2f7a291",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2024-candela-sound-archives/content_list_v2.json",
+      "sha256": "sha256:7851c804a334e588bdee1ec049389971daee09077dd8d25ab7f7fe52e18f686e",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2024-candela-sound-archives/layout.json",
+      "sha256": "sha256:8139aae1af34e9ca9ee484d227663e25f46b54bea1fc63af5e137766180366ba",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2024-candela-sound-archives/model.json",
+      "sha256": "sha256:00d7271b9f4e20d032ba536bbea993597d866d6b036bd1ebcaba3b6a6a13a7e4",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2024-candela-sound-archives/sound-archives.md",
+      "sha256": "sha256:8f415717c36a8e3b145873ed2aabeb673919e9d889cefd699b5101aa80cbd3b5",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:17323563f2169ecf4d36060e7d31e5a5be450c549930f02993e7bd7747e98292",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2024-candela-sound-archives/sound-archives.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 127,
+    "source_blocks_reviewed": 127,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 252,
+    "scope_lines_reviewed": 252
+  },
+  "candidate_counts": {
+    "total": 18,
+    "applied": 9,
+    "deferred": 9,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:17323563f2169ecf4d36060e7d31e5a5be450c549930f02993e7bd7747e98292",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 sound-archives.md L1–L252：摘要、正文、图注与参考文献；参考文献按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:2d72aa49d254c529629d40271f6ac3b41128ec4e24d318efd21d193b84b6b49a",
+    "semantic-units.jsonl": "sha256:a021480577cc1fc35d8356d6c22f3735754ec3bedd87a0993d3389cf2457e083",
+    "candidate-ledger.jsonl": "sha256:5097d70e2754b26fbaefb51ebc2be2c9bf66f5b15c5cae133e2e163034530ecc",
+    "summary.md": "sha256:38db90881a96618b247d7c0749df6f2d30f490b8bc0353b392d70fd2b98f867b"
+  }
+}

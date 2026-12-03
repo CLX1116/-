@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2025-folkmann-graesse-liquid-forms",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2025-folkmann-graesse-liquid-forms/content_list.json",
+      "sha256": "sha256:476ad4ea4a6b9c0a3290f3eea0c8078495012d7e12ab930beffc3c1e6ad9f312",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2025-folkmann-graesse-liquid-forms/content_list_v2.json",
+      "sha256": "sha256:4f6c83233fac72f79f950ddf2db5ea9f4556f3a881d68cce1b4b14247dc08516",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2025-folkmann-graesse-liquid-forms/layout.json",
+      "sha256": "sha256:b132ffc775bf77792428f6d03edf7d5abfc2ceea20a59c23929aee51b166d7fe",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2025-folkmann-graesse-liquid-forms/liquid-forms.md",
+      "sha256": "sha256:0e9fb9bdb3604ae8148ed4aaffcac0be11ff7b5f4235ec834b4129e8f81da5df",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2025-folkmann-graesse-liquid-forms/model.json",
+      "sha256": "sha256:2a13c8b23ddbb7d76842506f511f7eaee1843e0dc5476f42bcedeae6e783c1d4",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:86ae31a53979dca996ef098905a5b80b260fb698d87bb9f2c46d41d7106c7a16",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2025-folkmann-graesse-liquid-forms/liquid-forms.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 127,
+    "source_blocks_reviewed": 127,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 252,
+    "scope_lines_reviewed": 252
+  },
+  "candidate_counts": {
+    "total": 18,
+    "applied": 10,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:86ae31a53979dca996ef098905a5b80b260fb698d87bb9f2c46d41d7106c7a16",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 liquid-forms.md L1–L252：摘要、正文、图注与尾注；尾注按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:632c352bc1297d1043067a555b8c0b2fdacaea4a0592da8b75b763291613c76d",
+    "semantic-units.jsonl": "sha256:d75889dab611763abcac2a73f5cb51b10b57551b70d35c4aeab60f6c8a3c14d5",
+    "candidate-ledger.jsonl": "sha256:343ca8e0dfa1aa05cc6be6ae7864222e9315e19c5ddb4f7e144066369e32001a",
+    "summary.md": "sha256:a9a1bc9f42673e74b8e05ba0b956f53ea21a9357bead40ba3449e184375eecc6"
+  }
+}

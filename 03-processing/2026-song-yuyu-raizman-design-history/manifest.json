@@ -1,0 +1,89 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-song-yuyu-raizman-design-history",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/content_list.json",
+      "sha256": "sha256:86bb37119d600a1a24cb44264427ad6bdef91594bea95d4d5649bd5e54372c90",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/content_list_v2.json",
+      "sha256": "sha256:3d560c87c2416fac0bbce59b58f07ced6dc1a9cf0ef1a0529b85ef425079942b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/images/2d6daa32caf706f941386eac1a739a3c9351bd085035e8c0f4b523974f0bf184.jpg",
+      "sha256": "sha256:ab7cf0b5952942e7d101c8b46b380d40f62b386d19ba109a624a447a99720b32",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/images/daef3fbb75e73a06eacd8773cafdd352aeb606408db037ffdf337d2398929eb7.jpg",
+      "sha256": "sha256:199677bcaa95369b6e44782f89dd5ceb0c83f2ab8fa19cd147ca4a9e3f6c1188",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/layout.json",
+      "sha256": "sha256:1e16f98e3682a4b8d44a85d4f8c3563f0a1387e04d347598aa0e29af288d4266",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/model.json",
+      "sha256": "sha256:7f8810270f2ea6e08b5a66ecd1ddf220e9b24c16ead72e089ed695e8f8d3a4a0",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-song-yuyu-raizman-design-history/raizman-design-history.md",
+      "sha256": "sha256:cba1090f20859831e3daf12739d1d483849980cc99a91ff90841ebe097f34044",
+      "role": "primary_text",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:3e65b6c4caeec70f472961de4b918c30487bdd10b2bb245c01e29317db17b7bf",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-song-yuyu-raizman-design-history/raizman-design-history.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 45,
+    "source_blocks_reviewed": 45,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 91,
+    "scope_lines_reviewed": 91
+  },
+  "candidate_counts": {
+    "total": 40,
+    "applied": 24,
+    "deferred": 11,
+    "no_delta": 5
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T01:15:00+08:00",
+    "source_version": "sha256:3e65b6c4caeec70f472961de4b918c30487bdd10b2bb245c01e29317db17b7bf",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2026-song-yuyu-raizman-design-history/raizman-design-history.md L1–L91、图1与图2；识别脚注体例与图2六阶段未列名称的限制；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:a50aa049dae86700cc90b40dac72d9f2cf7ec77861aa66c1e27942f8b3544351",
+    "semantic-units.jsonl": "sha256:e6e0ad0a484af2b85bbc78f6d8dfcfaff4e5d8103e457dfbc048367d4f8f90b5",
+    "candidate-ledger.jsonl": "sha256:02c091eaac6bafdbec02e44cb9f195b862fe841313e99e3339cbd7286fb45499",
+    "summary.md": "sha256:a1e8e6d74cb6e88ff65b5547cec9093ed4f45fca8b055e422d70387be4f2665c"
+  }
+}

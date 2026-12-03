@@ -2,8 +2,24 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:5aa59967c85420c43748f1405001656d8733431ffe69a8ea81e3cc06bebdba5c",
+  "baseline_input_fingerprint": "sha256:8405c981be1c7701b79f1945a1e0ca775c5316544d22e5444a327a2dfeb9ddf7",
   "input_state": {
+    "03-processing/2006-atkinson-diy-democracy/candidate-ledger.jsonl": "sha256:8b8924e85e7df276f9b41292b014f2ae0a96b1903980a37e305199695facc349",
+    "03-processing/2009-gurel-modern-furniture-turkey/candidate-ledger.jsonl": "sha256:850375e258b148159d98fa4b9b98202296ec1d617176023823638aefe8dd079e",
+    "03-processing/2009-lees-maffei-pcm-paradigm/candidate-ledger.jsonl": "sha256:b41be47b21a355b7be669a6afeda88ef18a8be7a9481fd8c77a1fd981636ca60",
+    "03-processing/2012-lees-maffei-huppatz-why-design-history/candidate-ledger.jsonl": "sha256:96ea2fe1f487513936fe49b7818fab1fb28e707027d558e5e7b66df256cc8c7e",
+    "03-processing/2015-hazell-fallan-enthusiasts-eye/candidate-ledger.jsonl": "sha256:f8ff9f3126eaae033f488024681413cc4d994c904e63abe66a9e447077c566e3",
+    "03-processing/2016-fallan-designing-worlds/candidate-ledger.jsonl": "sha256:49fa929d06f39de505557ba3f084bb3305685657ae3f63d78c27cb93501c7777",
+    "03-processing/2016-garvey-drazin-design-dispersed/candidate-ledger.jsonl": "sha256:5d2305948dc2557e85c49e3ebf71fcd0462ad729fa3deb47f7c514f90584777b",
+    "03-processing/2016-lees-maffei-world-history-review/candidate-ledger.jsonl": "sha256:044ef38e9631dcc061d4d935aae718b7199ce7bc8ffd0917bbfd4f495980d4d7",
+    "03-processing/2017-munch-danish-self-exoticisation/candidate-ledger.jsonl": "sha256:39be000b4dc270e2b52ad7d7a02bb51543ec3087f9413d229504a217117f984d",
+    "03-processing/2017-wintle-ford-nid/candidate-ledger.jsonl": "sha256:d351c6b6256f4f9188e509501ae21aa2bfbc6961c24ae0ad389da591daced5eb",
+    "03-processing/2018-abdulla-ansari-decolonizing-design-roundtable/candidate-ledger.jsonl": "sha256:232ba47fb69225d01fdb63d1d53114602757bfdba2048772bddecca8ebe76689",
+    "03-processing/2018-walker-typewriters/candidate-ledger.jsonl": "sha256:76f265a4608d670cee7bd21760645af6286659be8514723bd1bd568dfb49a4e5",
+    "03-processing/2019-abdulla-ansari-manifesto-decolonising-design/candidate-ledger.jsonl": "sha256:fd730b1c11cba20a6ee3f7c75f8c4fb75fa75deb78e9f46ae3ba9aa1cc85069d",
+    "03-processing/2019-stein-patternmakers/candidate-ledger.jsonl": "sha256:6bb3ae2371994837b2aa321220d6f91d3b778977ead6803b6d31dcafd49bda9b",
+    "03-processing/2020-he-zhenji-art-deco/candidate-ledger.jsonl": "sha256:580c155e2e0a47de008ccab56db731e1b8ab35c826134898ab669de5853dabc2",
+    "03-processing/2020-li-lijia-chuxueji-utensil-design/candidate-ledger.jsonl": "sha256:fc8053b17127d076f1cd27c50079547c9e75abfc9c9b23d5cd7c84ca1dd0be20",
     "03-processing/2020-margolin-africa/candidate-ledger.jsonl": "sha256:48bd9b968dbedd34a1992d6a57213f040fcada4c961afd507e013473739885b5",
     "03-processing/2020-margolin-art-nouveau/candidate-ledger.jsonl": "sha256:1d8720426a0f033b0f962c514d275b5d3d6bcd499a05541b58d98606f530551c",
     "03-processing/2020-margolin-arts-and-crafts/candidate-ledger.jsonl": "sha256:f2e50629a73b047eeaa20f316ee058f45e64bf5308342a20369bea8ac9ee6a81",
@@ -39,11 +55,36 @@
     "03-processing/2020-margolin-united-states/candidate-ledger.jsonl": "sha256:f19bb6daa16010da024139a96469936901832602fe08ada2cac297cf35117978",
     "03-processing/2020-margolin-weimar-germany/candidate-ledger.jsonl": "sha256:eba0881d829a37bf97d8639eb0d4b717447437db9576a073ce278d88f212b201",
     "03-processing/2020-margolin-wwi/candidate-ledger.jsonl": "sha256:d43d6cee03bc3fca054844a55874b9c2523bfd7a62a6303f8de1daf0eee78636",
+    "03-processing/2020-yu-li-art-nouveau-graphic-design/candidate-ledger.jsonl": "sha256:25bea621cdd423221763a77070a7e936760e93ad563f2efd5689911218fc85df",
+    "03-processing/2021-willcocks-live-archive/candidate-ledger.jsonl": "sha256:e8f795dba0b49725f6d7c594ac47ba1e08e58de039c2995773f0c12477c4c1b9",
+    "03-processing/2022-omahony-inclusive-textile-histories/candidate-ledger.jsonl": "sha256:9efc52a1a78b5de41e11862aaaf1eb2ca10a4dbd99c5b4dd3b34544d462a0ab5",
+    "03-processing/2023-cheang-in-between-breaths/candidate-ledger.jsonl": "sha256:b51018b61b9cce330c5b06fcfdab638e8334bdfb7631d6633ed7b8621b72b3d9",
+    "03-processing/2024-candela-sound-archives/candidate-ledger.jsonl": "sha256:5097d70e2754b26fbaefb51ebc2be2c9bf66f5b15c5cae133e2e163034530ecc",
+    "03-processing/2024-fei-wenming-world-design-history-review/candidate-ledger.jsonl": "sha256:96a1a2c270604cd50235ac6287e38bd2d5e6ab06ff4e375755392ea253ef6139",
+    "03-processing/2025-folkmann-graesse-liquid-forms/candidate-ledger.jsonl": "sha256:343ca8e0dfa1aa05cc6be6ae7864222e9315e19c5ddb4f7e144066369e32001a",
+    "03-processing/2026-song-yuyu-raizman-design-history/candidate-ledger.jsonl": "sha256:02c091eaac6bafdbec02e44cb9f195b862fe841313e99e3339cbd7286fb45499",
+    "03-processing/undated-purcell-design-event/candidate-ledger.jsonl": "sha256:afcf57feadd698ced1d957494e51eb55fafdd8a6dd86c9340647a5be3b48ccb6",
     "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88",
     "06-runtime/automation/2026-11-30-ingest-ch20-supplement/candidate-ledger.jsonl": "sha256:fce794f4194413de82ba118322db064eb1c19522160a4b46cf476155a69523f2",
     "06-runtime/automation/2026-11-30-ingest-ch20-supplement/candidate-decision-ledger.jsonl": "sha256:e6d126f6597e1ac4a055a377f8425786a42f94f375d0cdcb4344b09eab99a092"
   },
   "source_counts": {
+    "03-processing/2006-atkinson-diy-democracy/candidate-ledger.jsonl": 13,
+    "03-processing/2009-gurel-modern-furniture-turkey/candidate-ledger.jsonl": 24,
+    "03-processing/2009-lees-maffei-pcm-paradigm/candidate-ledger.jsonl": 85,
+    "03-processing/2012-lees-maffei-huppatz-why-design-history/candidate-ledger.jsonl": 23,
+    "03-processing/2015-hazell-fallan-enthusiasts-eye/candidate-ledger.jsonl": 18,
+    "03-processing/2016-fallan-designing-worlds/candidate-ledger.jsonl": 80,
+    "03-processing/2016-garvey-drazin-design-dispersed/candidate-ledger.jsonl": 28,
+    "03-processing/2016-lees-maffei-world-history-review/candidate-ledger.jsonl": 22,
+    "03-processing/2017-munch-danish-self-exoticisation/candidate-ledger.jsonl": 22,
+    "03-processing/2017-wintle-ford-nid/candidate-ledger.jsonl": 18,
+    "03-processing/2018-abdulla-ansari-decolonizing-design-roundtable/candidate-ledger.jsonl": 23,
+    "03-processing/2018-walker-typewriters/candidate-ledger.jsonl": 14,
+    "03-processing/2019-abdulla-ansari-manifesto-decolonising-design/candidate-ledger.jsonl": 14,
+    "03-processing/2019-stein-patternmakers/candidate-ledger.jsonl": 15,
+    "03-processing/2020-he-zhenji-art-deco/candidate-ledger.jsonl": 38,
+    "03-processing/2020-li-lijia-chuxueji-utensil-design/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-africa/candidate-ledger.jsonl": 32,
     "03-processing/2020-margolin-art-nouveau/candidate-ledger.jsonl": 50,
     "03-processing/2020-margolin-arts-and-crafts/candidate-ledger.jsonl": 34,
@@ -79,6 +120,15 @@
     "03-processing/2020-margolin-united-states/candidate-ledger.jsonl": 33,
     "03-processing/2020-margolin-weimar-germany/candidate-ledger.jsonl": 34,
     "03-processing/2020-margolin-wwi/candidate-ledger.jsonl": 12,
+    "03-processing/2020-yu-li-art-nouveau-graphic-design/candidate-ledger.jsonl": 45,
+    "03-processing/2021-willcocks-live-archive/candidate-ledger.jsonl": 19,
+    "03-processing/2022-omahony-inclusive-textile-histories/candidate-ledger.jsonl": 15,
+    "03-processing/2023-cheang-in-between-breaths/candidate-ledger.jsonl": 80,
+    "03-processing/2024-candela-sound-archives/candidate-ledger.jsonl": 18,
+    "03-processing/2024-fei-wenming-world-design-history-review/candidate-ledger.jsonl": 19,
+    "03-processing/2025-folkmann-graesse-liquid-forms/candidate-ledger.jsonl": 18,
+    "03-processing/2026-song-yuyu-raizman-design-history/candidate-ledger.jsonl": 40,
+    "03-processing/undated-purcell-design-event/candidate-ledger.jsonl": 19,
     "04-knowledge/quality/relation-candidates.yml": 0,
     "06-runtime/automation/2026-11-30-ingest-ch20-supplement/candidate-ledger.jsonl": 10
   },
@@ -89,41 +139,45 @@
     "deferred->applied": 8
   },
   "candidate_counts": {
-    "total": 1241,
+    "total": 1985,
     "by_origin_type": {
-      "source": 1241
+      "source": 1985
     },
     "by_candidate_type": {
-      "unit": 1241
+      "claim": 56,
+      "relation": 51,
+      "unit": 1878
     },
     "by_state": {
-      "applied": 705,
-      "deferred": 408,
-      "no_delta": 125,
+      "applied": 1136,
+      "deferred": 680,
+      "no_delta": 166,
       "rejected": 3
     },
     "by_lifecycle_class": {
-      "active": 408,
-      "terminal": 833
+      "active": 680,
+      "terminal": 1305
     }
   },
   "actionable_candidate_counts": {
-    "total": 408,
+    "total": 680,
     "by_origin_type": {
-      "source": 408
+      "source": 680
     },
     "by_candidate_type": {
-      "unit": 408
+      "claim": 56,
+      "relation": 51,
+      "unit": 573
     },
     "by_state": {
-      "deferred": 408
+      "deferred": 680
     }
   },
   "legacy_projection_normalizations": {
-    "decision_applied_to_approved": 676
+    "decision_applied_to_approved": 1082
   },
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:fde6eae174d188635f4bf77cf71597aa05c586a46c029490947b4c1db5039f3b"
+    "06-runtime/state/candidate-index.jsonl": "sha256:38612628e6b16c4bd4a6b3a42f88f09397b8217cbf1b02eff09134c60f925ab6"
   }
 }

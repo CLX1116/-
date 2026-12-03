@@ -1,0 +1,119 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2023-cheang-in-between-breaths",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/content_list.json",
+      "sha256": "sha256:6e83813db02adca6d0a0cc53ea3c76a05472845fe2ce84d8ccc6908c0898f672",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/content_list_v2.json",
+      "sha256": "sha256:1862096632ccfe3c923aca66c6bcd2eabc1a607aab61b1b9457e0da739fce97e",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/190f02ab125584cd2c5eaba6ae20b947415c6c8ff4e7f29caf997f03377456fc.jpg",
+      "sha256": "sha256:9a324c13239d4c3c952e5d948ee9d0f075c9c7f1043302d3fc20afb67aa68b0f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/1a8b35d1e71db6bb83d7677095099b54c93d242bf086c59220a31995f9523807.jpg",
+      "sha256": "sha256:937a64cc2f7a4b1143119567267a5e1ad3fadb3bc9c1fd87186d0d210d61db30",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/27aa519b6e3d30978eb32a20050b08ff1b53a35032c3a4978851daede5e38ddd.jpg",
+      "sha256": "sha256:2ad1afe26e9e7ec8b005f251c7382c3fd0e88613fc48b6ce208af1c42bd815d7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/7c270088a17cbe93b007bb263c07552b3a9632bda8bdff4fac194d085f8aee4b.jpg",
+      "sha256": "sha256:ae416567d3bae2fa5ada1f3f6fe4c5215e7a8dbe85c9d14577801e2c45fcb9d2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/7c61d3332133336ae9b0688975647fdc78b14f329b63511ec9c8f61e26b25732.jpg",
+      "sha256": "sha256:1e785142bd0049ee2f3174a9ead065022870acdd50fcc7b92d7a9f1d32fe0cf1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/943f0a755878254b776d6394e07debbc4b1cd9eb52ef02b0341115a717137b0f.jpg",
+      "sha256": "sha256:dc9bd620e59bc849387b19427c31fdf99dd0c61480268208fb98d1ee9bba9324",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/images/d270a35b8e5f08007f1a625811da2e84a0e91f0b51f639f3a8269de1e4b0b1f3.jpg",
+      "sha256": "sha256:5d921e514b0389a9dd2c4c3e1d7d4069516a1e25b1d41e5043b6b76a79ef1d60",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/in-between-breaths.md",
+      "sha256": "sha256:c4c76baab575530eb10570b309288308e9f1b4a13b5a8ebd9d83eeb6faf862aa",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/layout.json",
+      "sha256": "sha256:d4c9502cbfd696ac6f9ff14f29e8f0e1e2a56d1e99d83d03876e2d351c7c144b",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2023-cheang-in-between-breaths/model.json",
+      "sha256": "sha256:27bb99b4d0edca6d520dc399ff64f87050d1bbe88a2f4cf03e94b41f855768a5",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:98c41a4b1e4b494410d91a249f397fe81f14b2c0f2bec86ddac27d2083be293d",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2023-cheang-in-between-breaths/in-between-breaths.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 240,
+    "source_blocks_reviewed": 240,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 470,
+    "scope_lines_reviewed": 470
+  },
+  "candidate_counts": {
+    "total": 80,
+    "applied": 50,
+    "deferred": 29,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T12:30:00+08:00",
+    "source_version": "sha256:98c41a4b1e4b494410d91a249f397fe81f14b2c0f2bec86ddac27d2083be293d",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2023-cheang-in-between-breaths/in-between-breaths.md L1–L470，包括题名、摘要、关键词、开篇转录、各节正文、7 幅图版与图注、作者简介及注释1–26；识别对话片段无说话者标识、卷期页码未载的限制；作者/机构信息据文末简介；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:d9edc64cb8d8fbf675c85a25200f02cbbb4965ffa83a1d161b62a3c3c43a95ad",
+    "semantic-units.jsonl": "sha256:f42867f4b248fb50e358446973bb1b607b1308c9d12d95be396d3bc2e0374a29",
+    "candidate-ledger.jsonl": "sha256:b51018b61b9cce330c5b06fcfdab638e8334bdfb7631d6633ed7b8621b72b3d9",
+    "summary.md": "sha256:5091ad9c821ee34a578365302836d70cafe8d9cbf844c9eb6831ee04521c23b5"
+  }
+}

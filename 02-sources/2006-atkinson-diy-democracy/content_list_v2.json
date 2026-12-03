@@ -1,0 +1,3272 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "University of HUDDERSFIELD"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                302,
+                149,
+                695,
+                223
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "University of Huddersfield Repository"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                90,
+                250,
+                480,
+                271
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Atkinson, Paul"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                286,
+                216,
+                303
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Do it yourself: democracy and design"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                318,
+                400,
+                337
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Original Citation"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                90,
+                351,
+                245,
+                369
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Atkinson, Paul (2006) Do it yourself: democracy and design. Journal of design history, 19 (1). pp. 1-10. ISSN 1741-7279"
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                384,
+                885,
+                418
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "This version is available at https://eprints.hud.ac.uk/id/eprint/132/"
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                432,
+                628,
+                451
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The University Repository is a digital collection of the research output of the University, available on Open Access. Copyright and Moral Rights for the items on this site are retained by the individual author and/or other copyright owners. Users may access full items free of charge; copies of full text items generally can be reproduced, displayed or performed and given to third parties in any format or medium for personal research or study, educational or not-for-profit purposes without prior permission or charge, provided:"
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                466,
+                742,
+                585
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• The authors, title and full bibliographic details is credited in any copy;"
+                    }
+                ]
+            },
+            "bbox": [
+                119,
+                596,
+                727,
+                615
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• A hyperlink and/or URL is included for the original metadata page; and"
+                    }
+                ]
+            },
+            "bbox": [
+                119,
+                615,
+                734,
+                631
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "• The content is not changed in any way."
+                    }
+                ]
+            },
+            "bbox": [
+                119,
+                631,
+                472,
+                648
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "For more information, including our policy and submission procedure, please contact the Repository Team at: E.mailbox@hud.ac.uk."
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                663,
+                722,
+                697
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "H"
+                    }
+                ]
+            },
+            "bbox": [
+                460,
+                64,
+                527,
+                141
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "http://eprints.hud.ac.uk/"
+                    }
+                ]
+            },
+            "bbox": [
+                685,
+                712,
+                885,
+                731
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Do It Yourself: Democracy and Design"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                87,
+                74,
+                660,
+                147
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                167,
+                233,
+                187
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Introduction"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                89,
+                268,
+                227,
+                288
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The theme of this special issue arose from a perceived need to generate a discourse around the interface between ‘design’ taken as a function of the activity of ‘professional’ designers and being part of an established cycle of the design, production and consumption of goods; and ‘Do It Yourself’ taken as its antithesis—a more democratic design process of self-driven, self-directed amateur design and production activity carried out more closely to the end user of the goods created. Historically, productive and creative activities of this kind have allowed consumers to engage actively with design and the design process at a number of levels, and to express a more individual aesthetic unbounded by the strictures of mass-production and passive consumption. The agencies that have mediated this interface between design and DIY (the advice leaflets, manuals and guide books, exposition and retail catalogues, newspaper reports and magazines and later, radio and television programmes) are of particular interest here. They are often the only evidence of what, for many, has been a significant element of the fabric of their everyday life—the results of the activity itself, owing to their individual and personal nature, often disappearing without trace with the passing of time."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                296,
+                490,
+                728
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "It is not the aim of this Introduction, or even of this special issue, to give a comprehensive account of the history and development of Do It Yourself activity per se. To achieve such an aim would take far more space than is available here. There remains, however, a need to expand the existing canon of works, as relatively little has been written on the subject of DIY from a design historical perspective. With the exception of a few key texts and collections of conference papers, DIY as a design activity has not been the focus of a great deal of attention. This dearth of material means that in an attempt to create any kind of meta-discourse on the subject, it is likely that the same key texts will be referenced. Although covering many disparate aspects of DIY, the articles in this issue frequently cite key works by authors such as Attfield, Gelber, Goldstein and Sparke.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{1}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  These authors have taken different stances on DIY (as a craft activity, as a pastime, as a financial necessity, as a lifestyle choice) and analysed it as a social and cultural phenomenon and from economic, ideological and feminist perspectives."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                728,
+                490,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                501,
+                268,
+                906,
+                456
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "No accounts have really developed the key issue of how DIY acts as the antithesis of the prescribed design of the mass marketplace—a democratizing agency allowing people, paradoxically, to react against the principles and edicts of design connoisseurship whilst simultaneously enabling the emulation of those above them in social hierarchies. Yet, DIY has arguably acted as a leveller of class, overcoming the social stigma of manual labour out of sheer necessity, and permitting the working classes to engage in leisure activities from which they were previously excluded. It has acted as a social force in reinforcing competitive displays of conspicuous consumption (as the middle classes held dinner parties to show off the results of their DIY labours),  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  and as a political force by facilitating the wider dissemination of subcultural views through self-publishing. This special issue attempts to broaden the existing work in the area by taking this aspect of design democracy as its unifying theme, and thereby expanding the notion of DIY from the narrow perspective from which it is often viewed."
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                456,
+                906,
+                820
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "DIY—a problem of definition"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                503,
+                836,
+                824,
+                859
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "It is possible that the reason DIY has not been examined in published studies as much as it might have been is a function of the uncertainty as to where exactly it fits in the discourses of art, design or craft. The boundaries between these terms in a design historical context have been explored recently, with a special issue of this journal focused on these matters, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{3}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " or in texts such as Paul Greenhalgh's contribution to The Culture of Craft 'The crafts have not been well served by historians for much of the twentieth century … the fundamental problem with the word is that it is being used to collectively describe genres and ideas that formerly were not grouped together and that grew from quite separate circumstances'. "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{4}"
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                866,
+                904,
+                918
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "1"
+                    }
+                ]
+            },
+            "bbox": [
+                889,
+                936,
+                901,
+                949
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Journal of Design History Vol. 19 No. 1"
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                44,
+                337,
+                58
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "doi:10.1093/jdh/epk001"
+                    }
+                ]
+            },
+            "bbox": [
+                750,
+                44,
+                899,
+                58
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "© The Author [2006]. Published by Oxford University Press on behalf of The Design History Society. All rights reserved."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                936,
+                820,
+                952
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                91,
+                74,
+                492,
+                263
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Greenhalgh goes on to comment on the profusion of interpretations of ‘design’, ‘art’ and ‘craft’, and in particular of the term ‘craftsman’, described by Johnson in 1773 as ‘an artificer, manufacturer, a mechanick’.⁵ The distinctions between various aspects of DIY are similarly unclear. Where are the boundaries to be drawn between different levels of activity ranging from handicrafts to home maintenance, interior decorating, interior design, garden design, vehicle maintenance and customization, home improvement and self-build homes? As a result of this blurring of boundaries, it is not clear exactly what constitutes DIY, and consequently it is hard to say when DIY began."
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                263,
+                494,
+                505
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "One widely received view of DIY (and one that this issue is keen to expand) is that it is a phenomenon produced by a specific set of historical circumstances, i.e. DIY first occurred during the 1950s as a reaction to a post-war shortage of labour. That was the view taken, for example, by 'All Mod Cons', one of the only popular television programmes attempting to construct a history of DIY in Britain, which began by explaining that over the past 50 years there has been an epidemic of home improvement, and stating 'It all started in the 1950s'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{6}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  This view of DIY makes sense from only one particular standpoint, which sees DIY as a mass-marketed phenomenon of home maintenance and improvement popularized through a variety of media, and brought about by socio-economic developments which saw a significant move from rented accommodation to home ownership. Accepting only this definition of DIY negates a whole series of developments prior to the Second World War when similar conditions of labour shortages and lack of money brought about similar social behaviours in home maintenance. The situation becomes far more problematic if the definition of DIY is taken outside this narrow view of home maintenance to encompass other activities such as handcrafts or hobbies."
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                503,
+                494,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                505,
+                74,
+                906,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "For the purposes of this special issue, then, DIY is taken as covering a wide range of activities which are carried out for a variety of reasons, and consist of different levels of creative design input. Looking more closely at this range of activities, it is actually quite difficult to see them as completely disparate endeavours. They appear instead to be a series of overlapping activities having varying proportions of creative input and a variety of motivations for undertaking them."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                109,
+                910,
+                279
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "For example, the various activities referred to in this Introduction and the accompanying articles could be split into two distinct areas which might be labelled ‘the making of objects’ and ‘maintenance of the home’. The former would include handcrafts, knitting, the making or altering of clothes, soft furnishings, the building of furniture, boat building and self-publishing. The latter would include decorating, plumbing, electrical work, gardening and landscaping and building work—up to the building of extensions, shelters and self-build homes. Depending on the level of skill of the person carrying out any of these activities there might be different levels of creativity involved, and depending on their financial circumstances or the particular social and economic conditions of the time, they might be carried out either for personally fulfilling reasons or because there is no viable alternative. A good example here would be the making or altering of clothes, which might range from the following of a set of instructions carried out by mothers during wartime as a financial necessity, to the creative customization of clothes carried out by young people today as part of the creation and display of their self-identity. Likewise, the making of furniture might range from the origination of a design, the purchase of raw materials and their skilled manipulation into a finished piece, to the purchase of a flat-pack piece of furniture requiring only the following of simple assembly instructions."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                281,
+                910,
+                781
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "It is clear that any attempt to categorize DIY activity will face these sometimes contradictory elements of need versus desire and creativity versus assemblage. As the issue of democracy and freedom of will to act is a key concern here, however, it would seem to make more sense in this case to consider the motivation to carry out such activities as being the organizing or defining principle with which to analyse different aspects of Do It Yourself. I would propose that the list of activities described above could usefully be categorized into at least four distinct areas (although these too might have considerable areas of overlap within them)."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                780,
+                910,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                449,
+                43,
+                550,
+                57
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "2"
+                    }
+                ]
+            },
+            "bbox": [
+                492,
+                936,
+                507,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                87,
+                74,
+                488,
+                160
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Pro-active DIY—consisting of those activities which contain significant elements of self-directed, creative design input, and which might involve the skilled manipulation of raw materials or original combination of existing components, where the motivation is personal pleasure or financial gain."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                160,
+                488,
+                263
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Reactive DIY—consisting of hobby and handcraft or building activities mediated through the agency of kits, templates or patterns and involving the assembly of predetermined components, where the motivation might range from the occupation of spare time to personal pleasure (but which might consequently include an element of financial gain)."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                263,
+                490,
+                384
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Essential DIY—consisting of home maintenance activities carried out as an economic necessity or because of the unavailability of professional labour, and which often involve the following of instructional advice from manuals (yet which does not rule out the possibility that such activities may also be creative and personally rewarding)."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                384,
+                488,
+                503
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Lifestyle DIY—consisting of home improvement or building activities undertaken as emulation or conspicuous consumption, and where the use of one's own labour is by choice rather than need (although professional input, usually in the form of design advice, is often included)."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                505,
+                488,
+                606
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The articles selected for this special issue deliberately take a catholic view of DIY—Clive Edwards' article on women's handicrafts and Fiona Hackney's analysis of home crafts in women's magazines in Britain contrast sharply with Sarah Lichtman's history of home fallout shelters in America. Andrew Jackson's article addresses the role of DIY boat building in the opening up of elitist leisure pursuits, and has parallels with Teal Triggs' article on the role of self-publishing in the subversion of mainstream publishing. The difficulties of categorizing DIY activity are evident in all these articles, if related to the framework set out above. Edwards' and Hackney's discussions cover handicrafts, home crafts and consumer crafts with differing amounts of creative input and resulting in differing amounts of self-expression, and therefore fluctuate between proactive and reactive DIY, although even if the items created were reactive, they almost certainly contributed to the proactive creation of a home or lifestyle. Lichtman's article describes shelters built following a set of instructions as well as those assembled from a kit of parts, and could therefore largely be described as reactive, yet the particular social circumstances driving their building might be considered as making them, at least partially, essential DIY. The building of the Mirror dinghy described by Jackson could be considered reactive DIY in that it usually involved the purchase of a kit and the following of a set of instructions (yet requiring a considerable amount of skill), although the drive to do so was clearly tied up with issues of emulation and conspicuous consumption, which would categorize it as lifestyle DIY. Conversely, the creation of fanzines described by Triggs is quite clearly proactive DIY."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                608,
+                490,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                501,
+                74,
+                906,
+                367
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Although, as stated, there is not the intention to create a comprehensive account of DIY, it might be considered useful at this point to present some of the key aspects of the history of DIY that have a bearing on the issue of democracy and design."
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                367,
+                906,
+                454
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "DIY—a brief overview"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                501,
+                472,
+                753,
+                493
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The origins of DIY as a hobby have been stated in many sources to have arisen from a perceived need to give idle hands something to do, and provide a productive and morally uplifting way of utilizing spare time. As Edwards highlights, this aspect has clearly been in evidence since the eighteenth century; the American author Steven M. Gelber points, however, to ‘the industrially induced bifurcation of work and leisure’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{7}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " at the end of the nineteenth century as one of the main reasons that hobbies and handicrafts took hold, stating that ‘the ideology of the workplace infiltrated the home in the form of productive leisure’.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{8}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " Gelber describes a change in the perception of hobbies at this time from their being an ‘obsessive preoccupation’ to being ‘wholesome activities, most of which involved solitary productive activity that took place at home’.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{9}"
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                500,
+                906,
+                797
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Essential DIY"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                503,
+                810,
+                611,
+                827
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Although, for some, the popularity of handicrafts and consequently DIY might have arisen from a desire to fill spare time productively, for the Victorian and Edwardian working classes, DIY was clearly a necessity rather than a leisure pursuit. It has been argued that the necessary skills and resourceful approaches to DIY activity have been more developed in certain generations than others. For example, the relatively large proportion of children in the UK population during Victorian and Edwardian periods  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{10}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " meant one focus of DIY was the making of toys. As James Walvin discussed, even though certain manufacturers produced ‘Bristol’ toys for the children of the poor retailing at one penny, thousands of children had to rely upon their own inventiveness in producing toys and equipment for street games.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{11}"
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                830,
+                906,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Do It Yourself: Democracy and Design"
+                    }
+                ]
+            },
+            "bbox": [
+                361,
+                41,
+                630,
+                58
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3"
+                    }
+                ]
+            },
+            "bbox": [
+                488,
+                936,
+                503,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                91,
+                74,
+                494,
+                263
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Following the First World War, DIY became a necessity not only for the British working classes, but also for those of the middle classes who suddenly found themselves in impoverished circumstances. Evidently, to avoid social stigma, the perception of DIY had to change. An article in The Times newspaper in 1920 bore the title ‘The New Poor—Making the Best of It’, and brought the plight of this new social group to light:"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                263,
+                494,
+                420
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "… the fear of social ostracism need not prevent the impoverished well-bred from following that excellent advice which was placarded at the Ideal Homes Exhibition:- Do it yourself and save money … Last of all sacrifices, that leisure which we are now taught to think part of every human being’s birthright may be lost to those who can no longer afford to pay others for their services in home or office, farm or garden … Can the new poor effectively show to the world that man’s life is not measured by possession? Their economy, like charity, must begin at home.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{12}"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                424,
+                494,
+                585
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The Ideal Homes Exhibition had been in existence since 1908, and was just one of the promoters of DIY between the wars. The first ‘name’ to be attached to DIY as a popular pursuit was W. P. Matthew, who brought the subject to the attention of the masses through writing books and presenting BBC radio broadcasts during the 1930s, before DIY became a serious national concern. The British self-help movement during the Second World War is perhaps one of the best documented areas of DIY activity, which involved a whole nation in a government-approved patriotic drive to preserve precious resources. ‘Mrs Sew and Sew’ and ‘Dig for Victory’ were just two examples of memorable images urging people to ‘Make Do and Mend’, making clothes last longer by repairing them, making new clothes out of old, and eking out meagre rations of food by replacing manicured lawns with vegetable patches. Even fashion-led magazines during the war promoted such thriftiness by reminding readers that by making do with existing clothes, labour was freed up for the war effort.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{13}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  As well as being a financial necessity, doing it oneself was presented as an expected and respected social attitude (although some testimonies report that cheap labour before the Second World War had made DIY unacceptable once more to the middle classes).  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{14}"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                591,
+                494,
+                921
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                505,
+                74,
+                908,
+                195
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "It seems clear, then, that the skills necessary to perform DIY became highly valued during such periods where much work needed to be done and little money was available to pay for professional help. The lack of skilled labour available during the period of reconstruction following the Second World War also gave an altruistic reason for much Do It Yourself work, as described in a 1946 DIY guide book: 'Why not help others? … The less that skilled labour has to be called in to do jobs which can be done by people themselves the more of that labour will be available to build and finish the millions of homes that are needed throughout the country'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{15}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  The resourceful people produced by such difficult times provided a ready market for the growth of DIY. Carolyn Goldstein commented on this phenomenon in the USA, where DIY became perhaps less of a necessity and more about social aspiration: 'World War II and its social and economic legacy accelerated the growth of the emerging home-improvement infrastructure and launched a widespread do-it-yourself craze in the United States. The war provided men and women with technical skills, confidence, and a predisposition toward using their resourcefulness to realize their dreams of domestic living'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{16}"
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                195,
+                910,
+                625
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Goldstein goes on to discuss how, as in Britain, propaganda campaigns throughout the war had urged Americans to conserve resources, and ‘Make it do’ by maintaining their houses properly, while at the same time promoting DIY activity as a means of partaking in an improved life to come, following the war."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                625,
+                910,
+                730
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Lifestyle DIY"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                507,
+                740,
+                611,
+                758
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The post-war ‘epidemic of home improvement’ alluded to earlier was fuelled by mainstream promotion in a variety of media. In Britain, radio programmes such as ‘Woman’s Hour’, started in 1946, gave advice on ‘homemaking, make do and mend, recycling of products and tips for women to save money’.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{17}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " The large-scale take up of television after 1952 provided the vehicle to bring DIY to an even wider audience. As Jackson relates, it was W. P. Matthews, the radio presenter, who first appeared in a commercial television programme on DIY, before the appearance of the widely popular Barry Bucknell. Further promotion of DIY at this point came through the launch of new popular magazines from the mid 1950s onwards, including Practical Householder and Do It Yourself. As 'All Mod Cons' had it, the movement was so popular by this time that it was almost a cult 'and Barry Bucknell was its guru'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{18}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Goldstein's view of the post-war promotion of DIY in the USA points to the notion of 'the suburban ideal' and the building boom backed by the GI Bill of Rights to provide a greater level of home ownership for returning soldiers as providing the context for DIY as a mass cultural phenomenon. As in the UK, this was widely publicized through magazines such as Popular Mechanics and Family Handyman."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                761,
+                910,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                449,
+                43,
+                550,
+                57
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                492,
+                936,
+                507,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                87,
+                74,
+                490,
+                368
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Part of the sustained growth of DIY as a leisure activity from the 1960s onwards may be attributable, at least in part, to a gradual de-skilling of the processes involved, reducing much of Do It Yourself to a case of self assembly and finishing. Consider, for example, the different processes expected to be tackled and skills expected to be possessed by a competent DIY practitioner as described in the 1935 book The Practical Man's Book of Things to Make and Do. These included activities ranging from wood turning, veneering and finishing to 'Practical Notes on Building a House'; electrical work from 'Making and Fitting a Burglar Alarm' to constructing a radio; and small jobs ranging from boot and shoe repairs to clock cleaning. In a separate section on 'Handicrafts for the Handyman', advice is given on pottery, cardboard work, and 'Papier Mâché and Cement Work'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{19}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  In short, it is a list of activities that lack of time alone is likely to prevent many people from undertaking today. Manufacturers and retail chains alike have worked to develop and promote easier methods of producing the results which once required so much dedicated input through new materials and kits of parts, which to some extent can be regarded as removing a previously desired element of individuality. As Hackney's article references, in the book 'Women and Craft', Pen Dalton wrote 'the encouraging of dependence on projects from women's magazines, patterns and pre-designed kits, however well designed and demanding of the patience and skill of the housewife, has had a standardising and largely detrimental effect on craft practice'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{20}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  The reasons for such a development are complex and the result of a number of interrelated factors, economic and social. The simplification and commodification of skills can indeed be seen in any number of facets of life today, and is an attitude, it has been argued, arising from the 1950s rise in consumerism:"
+                    }
+                ]
+            },
+            "bbox": [
+                85,
+                367,
+                490,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                501,
+                74,
+                904,
+                160
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "this is the generation of Moms who embraced myriad useless household appliances, canned and frozen foods, ready-to-wear clothes, and mass-produced decor; consequently, this is the generation of Moms whose daughters and sons were as often as not not taught how to cook, sew, garden, decorate, or clean. Their daughters' and sons' generation – roughly that of the baby boomers – capture our imagination because it is the first generation who in a fundamental sense does not know how to take care of themselves and who apparently seriously adopted the belief that a good-paying job would do. "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{21}"
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                169,
+                904,
+                345
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Where full meals used to be made by scratch from numerous ingredients, there are now ready-made meals and ‘cook-in’ sauces available. Where clothes were darned, patched and altered and appliances repaired, it is often easier, cheaper or more efficient to replace them with new, updated or more fashionable versions. The economics of global-scale mass production have put first world consumers in the position where necessities such as cooked food, clothes and furniture can often be purchased for less than it would cost to purchase the raw materials to produce them themselves—even if they did possess the relevant skills to do so. In these circumstances it is no surprise that DIY today is often not seen to be a necessity of any kind, and can only make sense if it is seen instead as a leisure pursuit or lifestyle choice. The appearance of a number of popular British television programmes over the last decade or so, presenting the constant makeover of interiors and gardens as an essential aspect of modern living and combining DIY labour with bought-in help and expert advice bears testament to this and reinforces the perception of DIY as no longer an end in itself, but of secondary importance to a necessarily ephemeral end result."
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                352,
+                906,
+                767
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "DIY as democracy"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                503,
+                784,
+                703,
+                807
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Taking all the above into account, the question arises as to how, and in which ways have these various facets of DIY activity acted as a democratizing agency. This has occurred in a number of ways: giving people independence and self-reliance, freedom from professional help, encouraging the wider dissemination and adoption of modernist design principles, providing an opportunity to create more personal meaning in their own environments or self-identity, and opening up previously gendered or class-bound activities to all."
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                814,
+                906,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Do It Yourself: Democracy and Design"
+                    }
+                ]
+            },
+            "bbox": [
+                361,
+                41,
+                630,
+                58
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5"
+                    }
+                ]
+            },
+            "bbox": [
+                488,
+                936,
+                503,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                91,
+                74,
+                492,
+                160
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In his analysis of DIY as a hobby, Gelber claimed that hobbies allowed people to perform ‘the perfect job’: ‘Hobbies do indeed seem to embody almost every positive element of work.... Workers enjoy jobs that allow them to create something, permit them to use a skill, give them the opportunity to work wholeheartedly, and let them exercise initiative and responsibility’.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{22}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  In this respect, any DIY activity can be seen as a democratization of the work process, allowing decision-making and freedom from supervision at levels unlikely to be available at work itself. Jackson addresses this aspect in his article, relating the enjoyment of making the dinghy to increased enjoyment when partaking in the sport of sailing."
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                160,
+                494,
+                401
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Over and above providing freedom from supervision, DIY has been able to provide financial independence to a greater or lesser extent. The Practical Man's Book of Things to Make and Do began by stating that"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                401,
+                492,
+                487
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The man who can use tools properly is to be envied, for the field in which he can exercise his ability and skill is practically unlimited. He need never be bored for lack of some thing to do.... And not only does such employment occupy spare time in a pleasant manner and satisfy the natural instinct to create something with one's own hands, but it is possible to make such recreations pay for themselves. "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{23}"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                500,
+                494,
+                628
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In the accompanying articles, Edwards and Hackney both comment on the ability of women to extend home-making budgets and earn independent income through proactive and reactive DIY activity."
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                642,
+                492,
+                711
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "As well as promoting self-sufficiency on a functional and economic level, DIY also allowed people from a range of backgrounds, living in housing stock of various ages to engage with modernist design principles without employing expensive architectural advisors. Corbusian ideas concerning a healthier, more hygienic environment arising from the elimination of dust traps and the efficient maintenance of high standards of cleanliness were achieved as early as the 1920s through the straightforward covering of door panels and the boxing in of stair balustrades with plywood and later hardboard imported from"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                711,
+                494,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Scandinavia. Instructions for achieving the uncluttered lines of the modern interior through such concealment appeared in a number of handyman's guide books of the time, "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{24}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " and were present in advice manuals for many years after. Writing on the same phenomenon in the mid 1950s, Raphael Samuel wrote ‘home improvement was largely a matter of making surfaces seamless’. "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{25}"
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                74,
+                910,
+                212
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Another way in which DIY acted as a democratizing agency was to release people from the grip of professional tradesmen and skilled artisans. David Johnson, founder of Do-It-Yourself magazine, attributed the boom in DIY in the 1950s to technological developments allowing new materials and tools suitable for non-professional use to be readily available. As early as the start of the nineteenth century, ready-mixed paint in cans available to the 'common person'  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{26}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " was seen as 'a menace threatening the business of oil and colour merchants'  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{27}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "—a threat to professionals which increased exponentially in the 1950s with the introduction of emulsion paint and the paint roller, and the move to sell wallpaper through retail outlets.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{28}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " Coupled with the development of the electric drill with a variety of attachments,  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{29}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " these advances allowed anyone to achieve suitably impressive results in interior design and decoration without the employment of professional help.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{30}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " Many companies which had previously only supplied industry moved to selling direct to the public, with some even holding clinics in DIY advice.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{31}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " The provision of such advice even went as far as the creation in the UK of the National Self Build Association (NSBA) providing guidance to people wishing to build a complete home from scratch.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{32}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " The dissemination of this democratization of skill through the press and DIY magazines did not go unchallenged by the professions under threat. Johnson recounts letters to Do-it-Yourself magazine from professional tradesmen accusing the publication of 'taking the bread and butter out of their mouths'  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{33}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " and that the Registered Plumbers Association attempted to get a bill through Parliament to prevent non-professionals doing as much as changing a tap washer. The Electrical Development Associations and even the Home Office complained about how dangerous it was to publish articles on home electrical repairs. Developments in technology have been a key element of the case studies presented in both Jackson's and Lichtman's articles—in particular the development of the electric drill, which enabled many processes to be undertaken by the householder for the first time. The level of work necessary to build a fallout shelter would have been far greater without the use of power tools, and the production of a dinghy at home would have been almost impossible without developments in materials such as plywood, resins and glues. Even in Triggs' article, the easier reproduction and dissemination of fanzines, with the associated lack of censorship from editors, publishers or retailers, was only achieved through the large scale take-up of photocopiers.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{34}"
+                    }
+                ]
+            },
+            "bbox": [
+                503,
+                213,
+                910,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                449,
+                41,
+                550,
+                57
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6"
+                    }
+                ]
+            },
+            "bbox": [
+                492,
+                936,
+                507,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                87,
+                74,
+                490,
+                265
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Self-identity"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                89,
+                276,
+                180,
+                294
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The role of DIY activity in the creation and maintenance of self-identity is clearly an important one, and is not unconnected to the issue of design democracy. After all, if there were no element of democracy available, no choice to engage in the creative process, then the freedom to develop self-identity might be severely limited. The creative elements of all DIY, whether truly original design work in proactive DIY, or the creative production of mediated design practices in reactive DIY, enhance people's notion of themselves as an agent of design rather than merely a passive consumer."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                298,
+                490,
+                505
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The involvement in the creation of goods in order to derive personal meaning has become increasingly important to many in an age of mass-consumption. In ‘The Aesthetics of Social Aspiration’, Alison Clarke commented that many academics had seen the British boom in home improvement of the 1980s as associated ‘with the broader conservatism and materialism of Thatcherite politics’.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{35}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " The home improvements she discusses cover all aspects of advice magazines and television programmes that grew in popularity throughout the 1990s, and are seen as an ‘ethnographic example [which] shows how the ideal home, as used to influence the construction of the actual home, becomes an internalized vision of what other people might think of one’.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{36}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " It is, therefore, more imperative than ever for many to engage in consumption of this order. Don Slater’s book Consumer Culture and Modernity  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{37}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " describes in detail the extent to which self-identity is now a function of such consumption. In this respect, DIY (even if it is merely an assemblage of components) provides a means of partaking in consumer culture and its associated status while perhaps allowing the consumer to achieve a more individual sense of self. Edwards’ and Hackney’s articles address this very issue, how women's activities in home-making involved self-expression and the creation of personal meaning. Taking this further, Lichtman's article refers to the building of a fallout shelter as making the home a ‘psychological fortress’. An extreme example, taking the construction of possessions and self-identity to perhaps the greatest extent, Roni Brown's study of self-build homes led her to find that ‘these homes are primarily places of narrativity where the meaning of home is established through a complex set of material and human relationships’.^{38} Her conclusion, that ‘the act of self-building (as a complex, creative and risky process) amplifies the meaning of home as dwelling place because it forms a significant causal link in the life-stories of those involved’^{39} highlights the potential of involvement in the creative process to reinforce notions of the self."
+                    }
+                ]
+            },
+            "bbox": [
+                85,
+                503,
+                490,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                501,
+                74,
+                906,
+                368
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Finally, a number of the key texts mentioned above, and some of the articles in this issue, have considered DIY as a means of asserting a masculine identity in a changing or uncertain world; yet it has also been presented as a bonding activity for couples and families, and one which acted to open up stereotypically gendered roles to others. The frontispiece to The Practical Man's Book of Things to Make and Do [1] shows a family together, each busy with their own DIY task, while in a section titled 'All the family can help' the 1946 book Man About the House stated 'Although this book is called 'Man About the House' many of the jobs described in it can be done by the woman about the house and some of them by children'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{40}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  During the post-war boom in DIY in the USA, one anthropologist wrote 'The do it yourself movement is not just a hobby. It is often a pleasant and meaningful contribution to family life'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{41}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  And Time magazine in 1954 stated 'For many Americans, do it yourself makes possible luxuries that once existed only in their dreams. ...Like many others [a certain retired couple] have found a new source of happy companionship in doing tasks together'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{42}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  The commentary of the aforementioned TV series 'All Mod Cons' stated that 'DIY had become an essential part of the modern marriage ... a cosy combination of love and labour'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{43}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  In Putting on the Style, Sally MacDonald and Julia Porter state that advertisers made assumptions about domestic roles, assuming that men did decorating and DIY and worked with hard materials while women worked with textiles, whereas in fact couples often worked together.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{44}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Penny Sparke also stated that ‘togetherness’ was the dominant represented theme of post-war domesticity:"
+                    }
+                ]
+            },
+            "bbox": [
+                501,
+                367,
+                906,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Do It Yourself: Democracy and Design"
+                    }
+                ]
+            },
+            "bbox": [
+                361,
+                41,
+                630,
+                58
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7"
+                    }
+                ]
+            },
+            "bbox": [
+                488,
+                936,
+                503,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/6e317265de807a48f856f7d7d600a125c00023bd2cb45f389713183593a1b999.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "Fig 1. Frontispiece to The Practical Man's Book of Things to Make and Do, Odhams Press, 1935"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                95,
+                74,
+                486,
+                548
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                91,
+                615,
+                492,
+                651
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The “do-it-yourself” movement was to be engaged in by both partners.... While it was up to the husband to fix the plumbing and electrics, the wife would make the curtains, and while the husband went up the ladder to paint the ceiling, her role was to support it at its base, a perfect metaphor for the relationship between the sexes.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{45}"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                658,
+                492,
+                754
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "In fact, the popular representation of home maintenance as a largely masculine undertaking was undermined following the Second World War. Wallpapering in particular was presented as a feminine role, with teenage girls being used to demonstrate how easy it was to paper a room in 1950s DIY exhibitions.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{46}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Women were not just decorating either—the obituary of TV DIY expert Barry Bucknell claimed he was a ‘DIY hero to postwar women’ and ‘helped women prove that they could cope with household repairs as well as men could'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{47}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Angela Partington's view was that 'there was a strong emphasis on do-it-yourself [in the 1950s], which was in some ways a continuation of the \"make do and mend\" war years, and this tended to demystify professional design as a kind of glorified homemaking'.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{48}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Goldstein commented that in the USA, the representation of the role of women in DIY changed from a supporting one carrying out light duties to one where women dealt with construction projects throughout the 1950s and 1960s, but the serious input of women in DIY was not really made explicit until the 1970s.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{49}"
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                763,
+                494,
+                919
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                505,
+                74,
+                908,
+                296
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "These types of normative or stereotyped gender roles are also examined in Edwards' article, as he discusses the received notions of the period—a distinction between the binary opposites of male/female, professional/amateur, the workplace and the home. For both Edwards and Hackney, proactive and reactive DIY activity was a means of playing out power relationships within the domestic sphere, and Hackney, like Goldstein, points to a disparity between the reality and the representation of women as having an active rather than a passive role. Jackson, Lichtman and Hackney all discuss the role of essential and lifestyle DIY in assuaging a ‘post-war crisis of masculinity’ in both Britain and the USA when the seemingly paradoxical notions of manliness and domesticity were brought together. In some ways, there was perhaps a need to promote earlier stereotyped roles of the male as protector and provider and the female as homemaker and housekeeper, although, as Jackson and Lichtman both reveal, it was the relationship between father and son, damaged heavily by the separation of war, which benefited most from the popularity of Do It Yourself."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                298,
+                910,
+                695
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Conclusions"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                507,
+                717,
+                641,
+                736
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The articles in this special issue together cover a period of some three centuries, and appear in roughly chronological order, although inevitably an amount of overlap occurs. The focus of Edwards' article covers a period from the early eighteenth century to the late nineteenth century, Hackney's the 1920s and 1930s, Lichtman's the 1950s and 1960s, Jackson's the 1960s and Triggs' the 1970s. This is not a purposeful attempt to chart or construct a linear, developmental history of Do It Yourself, but it does provide, at least, some indication of how the concept of DIY has been variously received over time."
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                746,
+                910,
+                919
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                451,
+                43,
+                550,
+                57
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "8"
+                    }
+                ]
+            },
+            "bbox": [
+                492,
+                936,
+                507,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                87,
+                74,
+                486,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "It is interesting, too, that so many of the same issues are addressed by each author. Throughout, issues of emulation, class and taste are discussed, as are similar economic and social factors. What is of more interest here though, is how each article demonstrates different ways in which all forms of DIY have enabled the consumer to rail against the prescribed design edicts, and indeed, prescribed social mores of the time. Moreover, as these articles expose, DIY can be seen as the ultimate expression of individual taste, and therefore as an accurate yardstick by which the popular aesthetics of design can be measured. Whether seen to be conspicuous consumption, emulation, self preservation or self-expression, DIY remains very clearly an intrinsic part of the material culture of everyday life."
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                109,
+                490,
+                368
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                381,
+                180,
+                395
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "University of Huddersfield"
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                395,
+                255,
+                410
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Notes"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                89,
+                433,
+                158,
+                451
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "I would like to take this opportunity to thank all the contributors to this special issue for their input and cooperation. My thanks also go to my research assistant on this project, Colin Montgomery, for his considerable efforts in sourcing relevant material for this introductory piece."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                89,
+                472,
+                488,
+                538
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1 See Judy Attfield's work on DIY in Wild Things: The Material Culture of Everyday Life; Stephen M Gelber's work on leisure in Hobbies: Leisure and the Culture of Work in America; Carolyn Goldstein's Do It Yourself: Home Improvement in 20th-century America and Penny Sparke's As Long As It's Pink: The Sexual Politics of Taste."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                540,
+                488,
+                619
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2 Oral testimony on people entertaining in order to show off, fuelling a ‘keep up with the Jones’ approach in J. Dent, (Dir) ‘The DIY Pioneers’, part one of ‘All Mod Cons.’ First broadcast 21 July 1997, BBC2."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                622,
+                486,
+                675
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "3 G. Lees-Maffei & L. Sandino, (ed) (2004) 'Dangerous Liaisons: Relationships Between Design, Craft and Art', Journal of Design History, vol. 17 no. 3."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                678,
+                486,
+                718
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "4 P. Greenhalgh, ‘The History of Craft’, in P. Dormer (1997) The Culture of Craft, Manchester University Press, p. 21."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                721,
+                486,
+                748
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "5 S. Johnson (1773) A Dictionary of the English Language, cited in Greenhalgh, op. cit., p. 22."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                751,
+                486,
+                779
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "6 J. Dent, op. cit."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                783,
+                210,
+                797
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "7 S. M. Gelber (1999) Hobbies: Leisure and the Culture of Work in America, Columbia University Press, p. 4."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                799,
+                486,
+                826
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "8 Ibid, p. 2."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                98,
+                830,
+                179,
+                843
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "9 Ibid, p. 28."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                97,
+                847,
+                184,
+                860
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "10 J. Walvin, ‘Children’s Pleasures’ in J. K. Walton & J. Walvin (eds.) (1983) Leisure in Britain 1780–1939, Manchester University Press, pp. 228–241. Between 1801 and 1914, census returns show that children under 14 formed one third of the"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                863,
+                488,
+                916
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "population of Great Britain, and between 1841 to 1901, the number of children almost doubled to 10 million. (Walton & Walvin p. 228.)"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                526,
+                74,
+                902,
+                114
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "11 Ibid."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                117,
+                559,
+                131
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "12 Anon, ‘The New Poor – Making the Best of It’ in The Times, May 11, 1920 p. 19."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                134,
+                901,
+                160
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "13 Sir Thomas Barlow, Director of Civilian Clothing writing in Harper's Bazaar, cited in McDowell, C (1997) Forties Fashion and the New Look, Bloomsbury, p. 93."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                164,
+                902,
+                203
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "14 J. Dent, op. cit."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                209,
+                626,
+                223
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "15 P. Hunot (1946) Man About the House, Pilot Press, p. 13."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                225,
+                867,
+                239
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "16 C. M. Goldstein (1998) Do It Yourself: Home Improvement in 20th-century America, Princeton Architectural Press, p. 31."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                243,
+                902,
+                269
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "17 Commentary in ‘Demob Happy’, one of The Lost Decade series of television programmes. First broadcast 30 Oct 2005, BBC4."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                272,
+                902,
+                311
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "18 J. Dent, op. cit."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                507,
+                315,
+                626,
+                329
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "19 J. E. Wheeler (1935) The Practical Man's Book of Things to Make and Do, Odhams Press Ltd., pp. 5–6."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                334,
+                902,
+                360
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "20 P. Dalton, ‘Housewives, Leisure Crafts and Ideology: De-skilling in Consumer Craft’ in G. Elinor et al. (eds.) (1987) Women and Craft, Virago Press, p. 32."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                362,
+                902,
+                403
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "21 J. McCracken (2001) Taste and the Household: The Domestic Aesthetic and Moral Reasoning, State University of New York Press, p. 261."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                407,
+                902,
+                446
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "22 S. M. Gelber, op. cit., p. 33."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                449,
+                701,
+                464
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "23 J. E. Wheeler op. cit., p. 3."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                467,
+                694,
+                482
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "24 For an in-depth account of this phenomenon see C. Brooks, 'The Amateur Mechanic and the Modern Movement' in Conference on Twentieth Century Design History (1977) Leisure in the Twentieth Century, Design Council Publications, pp. 24–31, and also J. Dent, op. cit."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                484,
+                902,
+                550
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "25 R. Samuel (1994) Theatres of Memory, Vol. 1: Past and Present in Contemporary Culture, Verso, p. 52."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                553,
+                902,
+                579
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "26 Boswell, cited in D. Johnson, ‘The History and Development of Do-It-Yourself’ in Conference on Twentieth Century Design History op. cit., p. 68."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                583,
+                902,
+                624
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "27 Ibid."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                626,
+                559,
+                639
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "28 A 1954 article in Time magazine discussed the range of new tools and materials fuelling the DIY boom, including ready glued wallpaper, rollers with paint reservoirs, spray paint and plastic tiles. (Anon, ‘The Shoulder Trade’ in Time magazine, Aug 2, 1954.)"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                644,
+                902,
+                708
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "29 Apparently, Black & Decker had an early success with a drill for home use after noticing staff borrowed industrial drills to do maintenance jobs around the home. (Goldstein, op. cit., p. 49)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                713,
+                902,
+                753
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "30 In 1954, it was reported that 70% of wallpapers were sold through retail outlets: ‘a statement of some sociological significance that ought to be of particular interest to the professional decorators’ (Anon, ‘‘Do It Yourself’ Display—Hints for Handymen in the Home’ in The Times, Sep 10, 1954 p. 10) while in 1957, the Housing Committee of St. Marylebone Council recommended paying tenants for DIY decorating work to save costs—causing a protest from the National Society of Painters (Anon, ‘Do It Yourself Payments’ in The Times, Feb 18, 1957 p. 5)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                756,
+                902,
+                886
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "31 Anon, ‘Do-It-Yourself is Big Business’ in New York Times, Jun 10, 1956."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                505,
+                890,
+                902,
+                916
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Do It Yourself: Democracy and Design"
+                    }
+                ]
+            },
+            "bbox": [
+                361,
+                43,
+                630,
+                58
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "9"
+                    }
+                ]
+            },
+            "bbox": [
+                488,
+                936,
+                503,
+                949
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "32 For example, see B. Phillips, ‘Help for Do-It-Yourself Builders’ in The Times, May 25, 1983 p. 27. However, the notion of self building of properties was by no means a new one—‘in England the first Building Societies were set up as mutual self help societies in the 18th Century to provide finance for self builders. Once homes were completed the societies were closed down and were, therefore, known as “terminating building societies”.’ (M. Daligan, Walter Segal Self Build Trust (http://www.mondodesigno.com/segal.html accessed 5 Oct 2005)."
+                    }
+                ]
+            },
+            "bbox": [
+                93,
+                74,
+                492,
+                203
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "33 D. Johnson, op. cit., p. 70."
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                209,
+                281,
+                223
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "34 As Triggs mentions, prior to the availability of photocopiers, science fiction and comic fanzines were produced on Gestetner duplicators. Even though the photocopier was invented as early as 1938 by Chester Carlson, the first available machine did not appear until 1959. It became widely adopted by business in the early 1970s when cost reductions in technology allowed a number of competitors to enter the field. See www.xerox.com and www.InventHelp.com/Chester-Carlson-and-the-Invention-of-the-Photocopier.asp (both accessed 13 Oct 2005)."
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                226,
+                492,
+                345
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "35 A. J. Clarke, ‘The Aesthetics of Social Aspiration’ in Miller, D. (ed.) (2001) Home Possessions: Material Culture Behind Closed Doors, Berg, p. 23."
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                350,
+                492,
+                388
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "36 Ibid, p. 42."
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                393,
+                188,
+                407
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "37 D. Slater (1997) Consumer Culture and Modernity, Polity Press."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                413,
+                485,
+                427
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "38 R. Brown (2005) ‘Narrativity in Home Design and Home-Making: The Personally Derived Space’, unpublished conference"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                431,
+                492,
+                457
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "paper presented at Locating Design, Design History Society Conference, London Metropolitan University, September 2005."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                74,
+                906,
+                101
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "39 Ibid."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                104,
+                563,
+                117
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "40 P. Hunot, op. cit., p. 15."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                121,
+                684,
+                134
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "41 Margaret Mead cited in S. M. Gelber, op. cit., p. 268."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                137,
+                856,
+                153
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "42 Anon, ‘The Shoulder Trade’ in Time magazine, Aug 2, 1954."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                154,
+                899,
+                170
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "43 J. Dent, op. cit."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                173,
+                630,
+                187
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "44 S. MacDonald, & J. Porter (1990) Putting on the Style: Setting Up Home in the 1950s, The Geffrye Museum. David Attenborough and Simon Vaughn also commented on expected gender roles, and discussed the fact that during the Second World War it was common for men, especially sailors, to knit in their spare time ('Demob Happy', one of The Lost Decade series of television programmes. First broadcast 30 Oct 2005, BBC4)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                190,
+                906,
+                294
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "45 P. Sparke (1995) As Long As It's Pink: The Sexual Politics of Taste, Harper Collins, p. 171."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                298,
+                908,
+                325
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "46 Anon, “Do It Yourself” Display – Hints for Handymen in the Home’ in The Times, Sep 10, 1954 p. 10. See also D. Johnson, op. cit., p. 69."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                328,
+                906,
+                368
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "47 D. Barker ‘Barry Bucknell: DIY Hero to Postwar Women’ in The Guardian, Feb. 27, 2003."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                371,
+                906,
+                398
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "48 A. Partington ‘The Designer Housewife in the 1950s’ in J. Attfield & P. Kirkham (eds.) (1989) A View from the Interior: Feminism, Women and Design, The Women’s Press, p. 211."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                401,
+                906,
+                440
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "49 Goldstein, op. cit., pp. 67–82."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                509,
+                444,
+                714,
+                457
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Paul Atkinson"
+                    }
+                ]
+            },
+            "bbox": [
+                449,
+                43,
+                550,
+                57
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "10"
+                    }
+                ]
+            },
+            "bbox": [
+                490,
+                936,
+                511,
+                949
+            ]
+        }
+    ]
+]

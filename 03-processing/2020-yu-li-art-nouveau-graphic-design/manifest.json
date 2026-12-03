@@ -1,0 +1,113 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-yu-li-art-nouveau-graphic-design",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/art-nouveau-graphic-design.md",
+      "sha256": "sha256:383945170fe81dc46d15a664a29d3e5ab92db3ddb92ea9b5e3bc56d8c46c04a8",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/content_list.json",
+      "sha256": "sha256:de9a8d803d4cf3bf26467990e7dbf00a734b6423eb4fde4c22e4851abf48f746",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/content_list_v2.json",
+      "sha256": "sha256:466a70210ece738ced93dde0c5e54cc5ef051518b38e2c732b5ea2b1d242426d",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/images/0cd649f73a49c0543c567375fe5cb04f0aaf413a77eeb2d4b98ff179e20d3a46.jpg",
+      "sha256": "sha256:a077d3826a603643039f8ac925d675bd283ba534b234fd70fc2e512ce5eadab7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/images/150ab54c5b2e854e31b7e9c1f263300a1a057942da72254cd2fc628f03a1c464.jpg",
+      "sha256": "sha256:1f8d34cf4e8774a03d1de76ee10d0f44132c5c18a33ebaf42101d1b89b58c17e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/images/1ccb0a434c16992b09b6afa6a40aa0f27ca5d58b7dfd967e6b64b4d30f5a111e.jpg",
+      "sha256": "sha256:97369f86bde4e485195c75ad57e90c350d60d7d83f0f653fcfe371017e9cc481",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/images/316f693a832a29ead37a3df3d4e1b94e508658445fff38ff2892b3dcdc996f23.jpg",
+      "sha256": "sha256:6217b841414dd32d739acaf859d55e0ea2c1c8b7adacc1a86cfe597a652b80c9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/images/40734e6129b52853c002bb13f4e4d471cec9f9c43529bdefe17481cc1c8a939f.jpg",
+      "sha256": "sha256:a7cee89ca9ce82322cc0af1ac1ff44c5ee8ab46f0d19c11c19a6b0567872f619",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/images/48033e20e5565b5ca1b8aa82c9712924e3addde49975914efb49a61f19e35f1b.jpg",
+      "sha256": "sha256:187af81589a1e21de54a67f1bb6eaa9f6d116c6fd43855b0f81bc05d2d96f565",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/layout.json",
+      "sha256": "sha256:941ba76a8dd811657a09e49b7698aecc7910a4b65f7350fa6cce010bd5c01978",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-yu-li-art-nouveau-graphic-design/model.json",
+      "sha256": "sha256:a93b2deb615daf9da65b4fe6520c2e94a950478caa311e50eed6b04d3f926084",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:2463d114a55726da8332f89fe72c8f391d8f82bcbef3151211200f31af733074",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-yu-li-art-nouveau-graphic-design/art-nouveau-graphic-design.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 48,
+    "source_blocks_reviewed": 48,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 115,
+    "scope_lines_reviewed": 115
+  },
+  "candidate_counts": {
+    "total": 45,
+    "applied": 25,
+    "deferred": 10,
+    "no_delta": 10
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T23:40:00+08:00",
+    "source_version": "sha256:2463d114a55726da8332f89fe72c8f391d8f82bcbef3151211200f31af733074",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-yu-li-art-nouveau-graphic-design/art-nouveau-graphic-design.md L1–L115、图注与六张图版；识别 L59–L61、L80–L85 跨页断词及参考文献[1]拆分为 su011、su016、su019；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:72057696d028d5bc4bff487fb60c757ee8e6a4a83487fdbe9e50f9523560ead9",
+    "semantic-units.jsonl": "sha256:839a6993ac6c54166b9f5e5b25f4fba8807b6ded4fb1a5818336ca21a79e4934",
+    "candidate-ledger.jsonl": "sha256:25bea621cdd423221763a77070a7e936760e93ad563f2efd5689911218fc85df",
+    "summary.md": "sha256:db3c886ca217ee6b30e7d63aa05fc4c96fb34bd69b48bbfab6c5e16df94739b7"
+  }
+}

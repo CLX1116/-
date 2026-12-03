@@ -1,0 +1,101 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2024-fei-wenming-world-design-history-review",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/content_list.json",
+      "sha256": "sha256:c7b7206ca29f63245812c22b33d8edf9b9ec1e69e6cc1542d59c1c6312bd9c37",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/content_list_v2.json",
+      "sha256": "sha256:7b613d036e121d65684477824dc9ed3c7e2b98fdd02e11003db0d6a39c046ed5",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/images/16edcec376e6b20cecc627bde02982902be4cb677cc34202465c5d6bbb7b2e33.jpg",
+      "sha256": "sha256:8294e3891ecc3f0bbeecb8f0a159d5f82142580f0ccfbb2f1ffb865bfb467134",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/images/715a3c254e3010a3434618e874b1b18497ab72f16b1b3612b73cfdd59677c8b9.jpg",
+      "sha256": "sha256:5b2cd30d2f1d6cf84401433c6126fb7dcd821e48f8d63f34056e3c1b29734f4c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/images/8aadcb5630ad4e992a57d139d21a8794e1d5e63c5f5171b586c1ebf794d9bc87.jpg",
+      "sha256": "sha256:e90fe8e523fc08b25c3a2863285adb08fa48f595904a1b10ebd970a2ff0357ce",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/images/a393d00a4c670ada7a4126bf56397dab12b5185257e2e2311e8ffe749fd3c54e.jpg",
+      "sha256": "sha256:d649354997306bea660c3643cb8f7541611df63d49c42ace9f80385c8784a035",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/layout.json",
+      "sha256": "sha256:17ee5126346a8be4547929a25e56bacb86a025d769932cb84710e011bcfa250d",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/model.json",
+      "sha256": "sha256:dc5ab6d42d25ee1756098734b60d59edb0f02f8e4d588441fbb5d2922719e3ab",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2024-fei-wenming-world-design-history-review/world-design-history-review-cn.md",
+      "sha256": "sha256:2ce2fea8186be1c36616cad741d267385e783ebc00b05975d9e1723230a4445e",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:29268fc6cdb9ad81ebcfdb5306fb460f5dd824abcb22e644e3bae77544a929f1",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2024-fei-wenming-world-design-history-review/world-design-history-review-cn.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 22,
+    "source_blocks_reviewed": 22,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 43,
+    "scope_lines_reviewed": 43
+  },
+  "candidate_counts": {
+    "total": 19,
+    "applied": 8,
+    "deferred": 9,
+    "no_delta": 2
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:29268fc6cdb9ad81ebcfdb5306fb460f5dd824abcb22e644e3bae77544a929f1",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 world-design-history-review-cn.md L1–L43，包括标题、正文、图版与作者信息；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:3d9902d86ccd4d2710b5e188492143506f1865bfb1dd2d80ae2b9e2cbef108fc",
+    "semantic-units.jsonl": "sha256:9ff0cd585aded081330d97c41a52ed916998f43f6484b242f9819134a9287116",
+    "candidate-ledger.jsonl": "sha256:96a1a2c270604cd50235ac6287e38bd2d5e6ab06ff4e375755392ea253ef6139",
+    "summary.md": "sha256:1c5a666569aa35080525b0ed628782e18377ce74d22c3872a18e53a024eb4fd9"
+  }
+}

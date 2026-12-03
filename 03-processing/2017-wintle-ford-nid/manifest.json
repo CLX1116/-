@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2017-wintle-ford-nid",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-wintle-ford-nid/content_list.json",
+      "sha256": "sha256:c8862a6746bc452c9845a7e360bb761c9082919b65258d6246db1b57bee2300b",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2017-wintle-ford-nid/content_list_v2.json",
+      "sha256": "sha256:73d0e66c48986e226bf59d7eff354a1a26d2ffa10aa3d7f7c6e5c3c685e6f8e1",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2017-wintle-ford-nid/ford-nid.md",
+      "sha256": "sha256:5c9d7a1fd392669e54b74d1005c79ae0b0c8b7661fbb0265d46ec888e9258f70",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2017-wintle-ford-nid/layout.json",
+      "sha256": "sha256:a229168501295fe66b0f18e06a710e9f7c5a7e87dc759946ea0fea5dfc7f80e9",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2017-wintle-ford-nid/model.json",
+      "sha256": "sha256:c39ff0e5f0b9f7ca85faacb11317da3f138246c5d4e0dbcb1623ba555c3a928e",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:c0146be4ab7412f0604903f3589059591f113250c99133acda519687c00c2cf2",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2017-wintle-ford-nid/ford-nid.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 167,
+    "source_blocks_reviewed": 167,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 324,
+    "scope_lines_reviewed": 324
+  },
+  "candidate_counts": {
+    "total": 18,
+    "applied": 10,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:c0146be4ab7412f0604903f3589059591f113250c99133acda519687c00c2cf2",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 ford-nid.md L1–L324：正文与注释/参考文献；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:6ad7e91f069cb415c329029656c66ddbe5eb62359b307305faca8e9bf60bcfdf",
+    "semantic-units.jsonl": "sha256:df19e22bf5f232bd9ffa66c14f39874a39a5e1013bceb1770c2777933cffabe7",
+    "candidate-ledger.jsonl": "sha256:d351c6b6256f4f9188e509501ae21aa2bfbc6961c24ae0ad389da591daced5eb",
+    "summary.md": "sha256:e92de8999848d56eacdb07575b30a6838ca6dbba3a35fd74068e6eda44b3cc09"
+  }
+}

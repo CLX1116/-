@@ -1,0 +1,72 @@
+---
+title: "《文艺报》"
+name_en: "Wen Wei Bao"
+type: publication
+sub_type: "newspaper"
+title_original: "文艺报"
+title_original_language: "zh"
+title_zh: "文艺报"
+author:
+  - 未载
+year: 未载
+publisher: "未载"
+language: zh
+sources:
+  - citation: "费文明，《领略世界设计长河的璀璨画卷——评维克多·马格林〈世界设计史〉》，《文艺报》2024年10月28日“凤凰书评”。"
+    location: "《世界设计史书评（中文）》，L3"
+    evidence_ref:
+      doc_id: "2024-fei-wenming-world-design-history-review"
+      source_file: "02-sources/2024-fei-wenming-world-design-history-review/world-design-history-review-cn.md"
+      chapter_id: "world-design-history-review-cn"
+      chunk_id: null
+created: 2026-12-01
+updated: 2026-12-01
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-01
+review_due: 2027-06-01
+version: 1
+evidence_status: source_backed
+doc_id: 2024-fei-wenming-world-design-history-review
+tags: ["中国", "文艺报", "书评", "报刊"]
+hierarchy_scope_note: "本章对象尚未挂入现有 A–E 维度；保留为领域适配与研究债务。"
+---
+## 描述
+
+《文艺报》是中国文艺类报纸；2024年10月28日“凤凰书评”栏目刊发费文明对《世界设计史》中译本的书评。[S1，L3]
+
+## 核心内容
+
+- **title_original**: 文艺报
+- **author**: 未载（报纸）
+- **publication_year**: 未载
+- **publisher**: 未载
+- **language**: zh
+- **core_arguments**: 刊发《世界设计史》中文书评（2024-10-28）。[S1，L3]
+- **related_ku**: [书评](fei-wenming-world-design-history-review.md)
+
+## 在层级体系中的位置
+
+- primary_domain: 未挂载（当前领域配置为信息可视化史；本章对象待领域适配与层级审查）
+- primary_dimension: 未挂载
+- primary_theme: 未挂载
+- topic_memberships: 无
+- role_in_theme: 未定
+- scope_note: 本章对象尚未进入现有 A–E 维度；保留为研究债务。
+
+## 相关知识元
+
+- [书评](fei-wenming-world-design-history-review.md)（发表文章）
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level: 未评
+- last_verified: 2026-12-01
+- no-data / external_lookup: 未做外部交叉验证
+- limits: 报纸主办单位、创刊年与版面信息未载。
+
+## 参考文献
+
+1. 费文明. 领略世界设计长河的璀璨画卷——评维克多·马格林《世界设计史》. 《文艺报》, 2024-10-28.

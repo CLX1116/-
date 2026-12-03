@@ -1,0 +1,197 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2009-gurel-modern-furniture-turkey",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/content_list.json",
+      "sha256": "sha256:dfc036f823302ceb5ecb8fdefdbe28248eae51dff4e95defc9408c69568c6cef",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/content_list_v2.json",
+      "sha256": "sha256:ca48be66780851fee7aabb95f294f81a06889927cb91996eb376ba8d7abd8cc1",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/061322307b2454ae497ac8fc06ac74154a4d10f85dd27f3bdca0db789ff4e00a.jpg",
+      "sha256": "sha256:70d93658b37a3db7fbcf2e6c4909a9121c57462384919e9530262a92c3c30a27",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/1003f8b108f53811e860592cdd22cef09d550978fe4985b17a7999cbd0c213dc.jpg",
+      "sha256": "sha256:7933aa16d2fdcac616c0c51488b9d53dfd8a0ee52a4b3409e622bebfaa3b938e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/143d4bd795ce1f9e4d4012fb03b0e0247bf316940194fb0692424dd183f99f38.jpg",
+      "sha256": "sha256:cc6eb47b8caaf8e2054d383b1a17cf331abda7bc7219bd5d6243debae626a14a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/2795cd15d96c6904b0f437d8a0830c3cd0f570e3093eaef6fbb8cbd00b8374b2.jpg",
+      "sha256": "sha256:b8c6b9c6ead213fcb172ff39d3d24c1fd720c4f82e18ce29270d0d194ad80930",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/38a147061758683af62a9c0584987b2a6fa30b4745366b4281fda7411dab3098.jpg",
+      "sha256": "sha256:2dea2b7659d4694b89baee89983997fe038edf09dcbe56492a1a8fbfc913dbef",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/4de104d01fc801eacb43593cc1b6ea5bce76842a7be7c9f011ae4d82f4470348.jpg",
+      "sha256": "sha256:f5067ba4149ca311d797e9681c1a6cda90c80d16529e742d81f5011baedf5443",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/6291e3e71f4cbd1fa1de06e6c12173d3b975f489678940b5ea06c711b356532e.jpg",
+      "sha256": "sha256:71caf4456c4758706d2319a55101d1b67094ad048638c898a65fce16d37d349c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/7d76df6c2da704b63485beabef8a256bc90398403744bf97052935578724b53c.jpg",
+      "sha256": "sha256:c8294dc824609d89484381806d9285ec2a2605ccc9b91ae7404d16e5c25a612e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/86224ace0526747d5211a55690b3fe3bc548214d9639cde3b4e46ea0b7f20678.jpg",
+      "sha256": "sha256:4d2bea652127de6d94cf26af073abcaa5149e3c9bb7a8968d3855c0322838696",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/8d46bcef28ce5d980245a0757e4401d152aace1f22565cf4ae9906d843b0edd5.jpg",
+      "sha256": "sha256:e5da4694e7c97fd48e55c1e6c181f4cf18297f67b14e1f0b982eea1bb602b4c0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/92af444f203d5c7a7d9c9bc06601a8add1c8699f5b6e05e26b2ea42c56b8080b.jpg",
+      "sha256": "sha256:8089ad2fd9ea33277b1736ab2cd3f90285d23a7c0ad2e36092bde40ea464adb4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/9a1a4ac635fa854c6c672c8cefded7a7beeba652f2123f168e3e487ba092090e.jpg",
+      "sha256": "sha256:347dcff71dbb2ccbe444afc0ded186049f5ae9b33b81fad5fc6d83412ef039f7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/a2893754eea9af49b10a743d94465bd172aeb493c25f9fb9b482a813c4a2f4c2.jpg",
+      "sha256": "sha256:48624fffa8732417b7dbd915a911eb695cca4473108a78de8fdae276e31b4101",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/a6f1e9355aa665951226a3f39ddc902ccb26ac757ca112597714fec97704c864.jpg",
+      "sha256": "sha256:8ea71a2e6bcd5cd1d2d130a0f0a0dd30d4821b9b70b8286a3cf305fe09230777",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/b140926496e1446955c41de5d34a3b234a4882635c134bb277b4699cf9c996e0.jpg",
+      "sha256": "sha256:7555366482a3082a1cced6757df1179b0285d95a41c58c09324b8ad9d4db4538",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/c0839400d8d454479fc25235f283cfe89a2157485a6df8dbc5d5e3dd6c9d07c9.jpg",
+      "sha256": "sha256:e57fd0a6c5181c49f9929c7d446e8f7cd136cd8369e43d6ff4c2ce07010e068d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/d8246de7a7ad7e1aaa0b984c6b60c54f74b4254f40487ecf0c022bc3b8545e62.jpg",
+      "sha256": "sha256:088d742c5f07b72372bbe55ba51634b1c06515b17c05e785db5f850aad9396b8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/df68e883a9749555cceb3fb2c9b5a387821ee782853f0352e898121835c37dd4.jpg",
+      "sha256": "sha256:59884c4d4d7c43513715290b74b55c0901cd043c1f250e476c7e559d92d101a4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/e4bf0b3f82f84f0281e1ba1a88c988448ecaec77b3825ea63a3c1c3f106b5c9c.jpg",
+      "sha256": "sha256:c0dff3c667f50791a04a16eec9d95cb2d3dc1512a72b94f6a65284893b6de759",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/images/e707323e9bc567e876e43a58765f6bc36c92826058b920778748b5c8ee62b8e2.jpg",
+      "sha256": "sha256:847184f13e0ecd188131116d7b9ae1bc9e05b8f5d1e3d8ee35dc61c86997a12a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/layout.json",
+      "sha256": "sha256:c52291de1a4284315cd8ce23e5405cfcbca5221f36446875beecd0d1c1f45291",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/model.json",
+      "sha256": "sha256:830b9bbf77ae9c6e41bde4f2f4b4d9d5e64a28216c0a266c76dd32cc2cae8879",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2009-gurel-modern-furniture-turkey/modern-furniture-turkey.md",
+      "sha256": "sha256:a0fe959d56f88db9dd786332699daaecba0d0a5a660e1b2b72debdb736569d63",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:b951d72a2f920112a6a662e9513b794b3fc1e9c2bea2101e34d3d93ce553757f",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2009-gurel-modern-furniture-turkey/modern-furniture-turkey.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 213,
+    "source_blocks_reviewed": 213,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 412,
+    "scope_lines_reviewed": 412
+  },
+  "candidate_counts": {
+    "total": 24,
+    "applied": 15,
+    "deferred": 8,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:b951d72a2f920112a6a662e9513b794b3fc1e9c2bea2101e34d3d93ce553757f",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 modern-furniture-turkey.md L1–L411：正文（L1–L216）与注释/参考文献（L218–L411）；图注已读；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:9704911d958972d6f6fa35ec809b19667c79711c2a9f3f977faf54e0a1ed0eb7",
+    "semantic-units.jsonl": "sha256:d20587a1d6fbf1569dd3e3cca8b4f76cb10ba7a9ed8cb815e35e93693823fe3c",
+    "candidate-ledger.jsonl": "sha256:850375e258b148159d98fa4b9b98202296ec1d617176023823638aefe8dd079e",
+    "summary.md": "sha256:fd1b55f594ecf76651aec6c6d7d30c3380f345b1a85900b7595221c79ba4b542"
+  }
+}

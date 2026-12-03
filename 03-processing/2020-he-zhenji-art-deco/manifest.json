@@ -1,0 +1,113 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-he-zhenji-art-deco",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/art-deco-name.md",
+      "sha256": "sha256:162c0cc05f456f070eeb8cb881d04c5fa5da08cfdcf6a224c52448e31c2cf561",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/content_list.json",
+      "sha256": "sha256:2df4e6c8d07f8edea4475b3bc31f3a58a88c3f997c4ef2f89c641d2a1bfd6b6d",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/content_list_v2.json",
+      "sha256": "sha256:5037935eed328f6cb77f8b11fdfaabf20cfedc4f15611575dd1a29a440f2b56f",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/images/10cba990ff40266f9cda3253fe9b0d5b5cefc78a25096675ad25e81b85c43d9c.jpg",
+      "sha256": "sha256:fc9eefa7d55836cd5da3573854e064ee6ab0126c18b2cceebaadf6d832c0cef4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/images/1f8b6f2c0379a5b841f7f84c7eeccb861b8ed14ef32f0e3dc00f56b9360d1f1d.jpg",
+      "sha256": "sha256:40a9f3cd07e2e1d3bcdaad8af1dae2f2832c2159c704a3db789c86aca03dd481",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/images/2f2b6f35dd1166867b55917278933f43cd25e6e117cf19e9f425d0ccb34f90d8.jpg",
+      "sha256": "sha256:92cdaa254036fb6570125f03e5f07aa2590f79b0db56d35b96b422569e1490d1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/images/3cbbf689726a8260c36d6f30d086a213c71db708872ad936953f03b7d1662aef.jpg",
+      "sha256": "sha256:b5faa300d582163dac26d8d2ec8150f6329e27d26881f9cceca360fcadd7b3f9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/images/6cc2c722492eb6e3dc60b48f22831cacbfb6f006f6130c83a202897492bbfefe.jpg",
+      "sha256": "sha256:0f9bc9aa575586117dbea8db85d4df7163ec31fde113e3b42eb66f7f174810de",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/images/cc82f21b75eed1530c5c24e343d82ed5f47b268ccd79fc5d21efcf9098d64f8b.jpg",
+      "sha256": "sha256:6ab4b57e545ddea98f39f90d674ca775c21f76be98f435437839d5d91db1e725",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/layout.json",
+      "sha256": "sha256:30667230ec7cd29dd234be99003c6bb0495d6c54c773ceaf0ba43208a62da672",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-he-zhenji-art-deco/model.json",
+      "sha256": "sha256:f9072aaff27531a89d593429ef9c08dcaa2a265faaead833c629b5c87b59ab0e",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:28d454de74964e168204e22fbb2e671907f5a9c88de4fe727e517cd080b7d748",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-he-zhenji-art-deco/art-deco-name.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 35,
+    "source_blocks_reviewed": 35,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 105,
+    "scope_lines_reviewed": 105
+  },
+  "candidate_counts": {
+    "total": 38,
+    "applied": 22,
+    "deferred": 9,
+    "no_delta": 7
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T22:45:00+08:00",
+    "source_version": "sha256:28d454de74964e168204e22fbb2e671907f5a9c88de4fe727e517cd080b7d748",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-he-zhenji-art-deco/art-deco-name.md L1–L105、图注与六张图版；识别 L49–L57 版面重排并以 su010 记录；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:48fd13bc5db3ad5c2e3ca44eb715dbe71ab44331d8b54f69a29ca317f2b1cb88",
+    "semantic-units.jsonl": "sha256:be079ad27eb24a444c3a1f2aa27e0aabcaccbde8f4495f1efbea0a504fb3c784",
+    "candidate-ledger.jsonl": "sha256:580c155e2e0a47de008ccab56db731e1b8ab35c826134898ab669de5853dabc2",
+    "summary.md": "sha256:ac7df1cce7d81300524c95fd921e65308ed4d6b47076626da66c7d64e730d7f2"
+  }
+}

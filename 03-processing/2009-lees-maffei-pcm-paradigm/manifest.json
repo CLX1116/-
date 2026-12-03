@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2009-lees-maffei-pcm-paradigm",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2009-lees-maffei-pcm-paradigm/content_list.json",
+      "sha256": "sha256:73d4b217516f51720846784972184078510ad351b8e735a18e3035d56ec4715c",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2009-lees-maffei-pcm-paradigm/content_list_v2.json",
+      "sha256": "sha256:9e9dbccb3f4a1e03a79b63e896a7f3793893554b509d0c6272662a0030816808",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2009-lees-maffei-pcm-paradigm/layout.json",
+      "sha256": "sha256:1f36612c773ca0d25e7ca02e0bfd1fdd70cadf5ec170a1e1a27da09b2a240e51",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2009-lees-maffei-pcm-paradigm/model.json",
+      "sha256": "sha256:d473569d11112cf3a7030a76f5e039288caa0ac52c35ae15650d0f5025ceebfe",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2009-lees-maffei-pcm-paradigm/pcm-paradigm.md",
+      "sha256": "sha256:4cd7e607700075cc2714ff5a50f94262dc2a3a5600e00d65a46240554425b8cb",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:e3e2ea45868ecf86d93b52dc2d8741d1997e9958e514770d74cf44d141e3e0e3",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2009-lees-maffei-pcm-paradigm/pcm-paradigm.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 234,
+    "source_blocks_reviewed": 234,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 466,
+    "scope_lines_reviewed": 466
+  },
+  "candidate_counts": {
+    "total": 85,
+    "applied": 49,
+    "deferred": 34,
+    "no_delta": 2
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T10:30:00+08:00",
+    "source_version": "sha256:e3e2ea45868ecf86d93b52dc2d8741d1997e9958e514770d74cf44d141e3e0e3",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2009-lees-maffei-pcm-paradigm/pcm-paradigm.md L1–L466，包括题名、摘要、关键词、三节正文、结论与全部可见脚注；识别提取稿脚注编号不连续（3–15、70、99、110 等缺失或乱序）与无期刊页眉的限制；作者、刊物与年份为内证推断，confidence 记 medium；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f9936a5861f813d6aa1204e4ea1291dfdda2e3ea33a34b8a633bbe62e1e014ba",
+    "semantic-units.jsonl": "sha256:c5379cd7b57c5b535cc15e6fc71b25afd7e3a442e7e51a621f577254b90c2364",
+    "candidate-ledger.jsonl": "sha256:b41be47b21a355b7be669a6afeda88ef18a8be7a9481fd8c77a1fd981636ca60",
+    "summary.md": "sha256:03aac4be26b36977e45a48ee695b32baad6bb0cf50148ea538d4438583884471"
+  }
+}

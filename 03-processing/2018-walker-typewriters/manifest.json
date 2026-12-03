@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2018-walker-typewriters",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2018-walker-typewriters/content_list.json",
+      "sha256": "sha256:40fa734471b51a8832fc1604d1a33e2197736c9f78ccb0eb25990892f2f1ac1d",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2018-walker-typewriters/content_list_v2.json",
+      "sha256": "sha256:3e4a812ca867062152f6ee69e233417d7e95862eae7ae5b8e88270f43b6e94b5",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2018-walker-typewriters/layout.json",
+      "sha256": "sha256:c9b6412dbb8b5283a147e41aa19a0a09c97af40412f21e50fe0565fad0a69cd8",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2018-walker-typewriters/model.json",
+      "sha256": "sha256:ae565b88da19e652472f1ddac5265281c721cd0ccc14c9a5ee6ab5913bee1657",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2018-walker-typewriters/typewriters.md",
+      "sha256": "sha256:86cc54feab86e156453e9c454e50b92074911fe334f97822ecafd23ecafd3def",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:da14c0a06c7e8e0789fb78c91616c01afdb1e2f0b56715b76d6eb8be7f38bf7d",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2018-walker-typewriters/typewriters.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 150,
+    "source_blocks_reviewed": 150,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 299,
+    "scope_lines_reviewed": 299
+  },
+  "candidate_counts": {
+    "total": 14,
+    "applied": 7,
+    "deferred": 7,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:da14c0a06c7e8e0789fb78c91616c01afdb1e2f0b56715b76d6eb8be7f38bf7d",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 typewriters.md L1–L299：正文、注释、参考文献与图注；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:755ca142c1cef73a9ae9aa2dc16aa50d0a764d63c6fdec3b0167357f90c180fa",
+    "semantic-units.jsonl": "sha256:da61c5a541c228fe2e96586d96acc479098dcc6be49d3e8f94ac5e4489e842cd",
+    "candidate-ledger.jsonl": "sha256:76f265a4608d670cee7bd21760645af6286659be8514723bd1bd568dfb49a4e5",
+    "summary.md": "sha256:961a69aec31254834ed18312953c89b7738968a7be34704b4f1c0e1da808c736"
+  }
+}

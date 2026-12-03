@@ -1,0 +1,95 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2018-abdulla-ansari-decolonizing-design-roundtable",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/content_list.json",
+      "sha256": "sha256:310c461eb427d04c98338e10fffbadacd61ed1c19ad9e1b158dfb9ca9e4e3c65",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/content_list_v2.json",
+      "sha256": "sha256:ea80f01b5780cb83a76823d670586d09c5a85aeb111a3c545918378fef0dfae7",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/decolonizing-design-roundtable.md",
+      "sha256": "sha256:3d1c69a0ce63b85f7eae3bd940ddc738ba442343c8e22457f30fe80d44247151",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/images/602c86e6b5061cdd39a7e0051e10961ea15b4f8cba10e2ed6c70b23e971f6bec.jpg",
+      "sha256": "sha256:28b240bb50ef41bb493eacb84f60999b3fc19194a7669c6be36a5d0e91807498",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/images/6fe135b2ce26424d5d9cb98037d9f73ccb83d7d1486e8a29c77ce7d325e1b991.jpg",
+      "sha256": "sha256:615e8e54e60dcfa662f281305974d2797d6bf31d0d1e1a0d35dfbd695064893b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/images/d6cecea2b7809b49122b1b5cf93faec68c3a30b945633261ea1088c56f26265b.jpg",
+      "sha256": "sha256:eba76b319d4edf850ac86391277aea552ae54621926d2ea4b466faf0450a9c16",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/layout.json",
+      "sha256": "sha256:9a1dea1a1f2a76474428c36dbec89aa89c11c0a7689a2ef474b1511b6724bc9b",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/model.json",
+      "sha256": "sha256:044eb85c32ba6449cf9ab8a1d4461b1c7bb3d049c4cbe28e62941f0572f6ef94",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:86bbb3b164b2b23039899cd6ffd6fe8560074224f6b6279ec81b7b99f2a4bd44",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2018-abdulla-ansari-decolonizing-design-roundtable/decolonizing-design-roundtable.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 133,
+    "source_blocks_reviewed": 133,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 267,
+    "scope_lines_reviewed": 267
+  },
+  "candidate_counts": {
+    "total": 23,
+    "applied": 14,
+    "deferred": 8,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:86bbb3b164b2b23039899cd6ffd6fe8560074224f6b6279ec81b7b99f2a4bd44",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 decolonizing-design-roundtable.md L1–L267：摘要、八位作者发言、参考文献与作者简介；参考文献按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:855a649ed99fa94ace31c06af7e7f0e243133b4165ed4b80d83d3f668472d5d2",
+    "semantic-units.jsonl": "sha256:dd993b59497f0a46857fb8096ee0d2710c12e62d848865b3eda8b2f2c95a232c",
+    "candidate-ledger.jsonl": "sha256:232ba47fb69225d01fdb63d1d53114602757bfdba2048772bddecca8ebe76689",
+    "summary.md": "sha256:9b0dddd206002a3f247251cdf1c30e2310b92bde1d54a253fc45f69a59de2271"
+  }
+}

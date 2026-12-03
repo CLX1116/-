@@ -1,0 +1,107 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2015-hazell-fallan-enthusiasts-eye",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/content_list.json",
+      "sha256": "sha256:8f743d4910300bc9567e6d3b96d27ec3a4368beacd9f3dbad25cc780ae05cac3",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/content_list_v2.json",
+      "sha256": "sha256:16da5bb6323cfd19a6df5e58b5414f3672fd20ce4a4da1ae19a53228861e64eb",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/images/043168e5e0ae67f17bb81de76fc920cbb7b2b9d599f0871be682062c35454328.jpg",
+      "sha256": "sha256:4f06786f2a452a2556c945be997e79f8b65e6a463e2b76cee49164f5cb024033",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/images/31c8a66a1a30ca1af71c194a6081655dc2f856811270dfd470c7b63f91af7140.jpg",
+      "sha256": "sha256:1ce98c0f3ee2b7bb9ca512d1f236f37a80f06a4275fffea632ac03cc909944da",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/images/7100ddc2112c098b62cc5e5d76a7f335a26a2ca030376a0c042523c8bde2084e.jpg",
+      "sha256": "sha256:cba09ac2089d8b0dc3362a8dd6a8fb54dddaef307fba00b91a7f59baff788df3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/images/9b76b3a9806dc92d7483578576869213307887353571a77977b531320e860e89.jpg",
+      "sha256": "sha256:81e3c0df22d1acf03913a90e5c5dcf94c3ef13a5fabc676233e1268d2d6ce188",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/images/a6e69a702f73d609e1a119515dcdd6ff94bfb9209dd597a444ab5e3932c46ae6.jpg",
+      "sha256": "sha256:1818a96f41680c606dabd95faaaed666e924012f89c252cd526800e0137178d2",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/layout.json",
+      "sha256": "sha256:53f09d8ef9847567c208c2a901c6e64ce48e75443fecbafd75d7be38f1721084",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/model.json",
+      "sha256": "sha256:5628e76751bb565d35fa225df28fcf887977ed599e12b34a4c01da6c6a70e1db",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2015-hazell-fallan-enthusiasts-eye/the-enthusiasts-eye.md",
+      "sha256": "sha256:df342e81399e01a7108887d37fd7c5169211cee992315104e2ec621e0a9a9027",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:b69847d8f2f5453cf99048eb16da18c03fcf1214402e3c8b965eedd36225dd99",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2015-hazell-fallan-enthusiasts-eye/the-enthusiasts-eye.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 121,
+    "source_blocks_reviewed": 121,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 237,
+    "scope_lines_reviewed": 237
+  },
+  "candidate_counts": {
+    "total": 18,
+    "applied": 9,
+    "deferred": 9,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:b69847d8f2f5453cf99048eb16da18c03fcf1214402e3c8b965eedd36225dd99",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 the-enthusiasts-eye.md L1–L237：正文（L1–L107）、图注与参考文献（L109–L237）；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:606ba63eee166d3f70c2e7f7df45bdf4c0945fe057ca42d1241a8634fde3f212",
+    "semantic-units.jsonl": "sha256:4c1b0deee51c84d8044b0f607f1d796b609d9191d465b5390b665157c86f8d66",
+    "candidate-ledger.jsonl": "sha256:f8ff9f3126eaae033f488024681413cc4d994c904e63abe66a9e447077c566e3",
+    "summary.md": "sha256:315aa49d166649dccbeefc6fc32c992ff03d7545ad04d4c4528cf76b8e9264e3"
+  }
+}

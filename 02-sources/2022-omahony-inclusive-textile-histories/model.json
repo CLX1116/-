@@ -1,0 +1,3656 @@
+[
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.087,
+                0.719,
+                0.101
+            ],
+            "angle": 0,
+            "content": "Review Essay: Inclusive Textile Histories: Gender, Geo-politics and Decoration",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.128,
+                0.859,
+                0.143
+            ],
+            "angle": 0,
+            "content": "Queering the Subversive Stitch: Men and the Culture of Needlework. Joseph McBrinn, Bloomsbury",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.159,
+                0.817,
+                0.174
+            ],
+            "angle": 0,
+            "content": "Visual Arts, 2021. 231 pp., 16 col. and 71 b&w illus., paper, £23.99. ISBN 978-1-4725-7804-4.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.201,
+                0.814,
+                0.215
+            ],
+            "angle": 0,
+            "content": "Decorative Arts of the Tunisian École: Fabrications of Modernism, Gender and Power. Jessica",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.233,
+                0.871,
+                0.248
+            ],
+            "angle": 0,
+            "content": "Gerschultz, Penn State University Press, 2019. 256 pp., 42 col. and 79 b&w illus., cloth, $99.95. ISBN",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.265,
+                0.271,
+                0.278
+            ],
+            "angle": 0,
+            "content": "978-0-271-08318-6.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.307,
+                0.837,
+                0.321
+            ],
+            "angle": 0,
+            "content": "Textiles as National Heritage: Identity, Politics and Material Culture. Gabriele Mentges and Lola",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.339,
+                0.834,
+                0.353
+            ],
+            "angle": 0,
+            "content": "Shamukhitdinova (eds.), Waxmann Verlag, 2017. 322 pp., cloth, €34.90. ISBN: 9783830936091.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.378,
+                0.874,
+                0.876
+            ],
+            "angle": 0,
+            "content": "Decoration has secured a foothold within cultural history scholarship, but the legacy of disempowering associations with the artisanal, the amateur, the domestic, the feminine, the parochial, most stridently articulated in the Greenbergian trope of ‘kitsch’, still cast long shadows.\\(^{1}\\) The three books explored here demonstrate the active role of decorative practices produced in under-represented contexts played in the articulation of contested identity politics. Their methodological frameworks offer productive synergies with the research agendas of students and scholars committed to decolonization and gender inclusivity. Each offers fresh primary evidence in the form of less-discussed material case studies located historically through diligent investigations of archives and respectful collaborations with local makers and scholars. Joseph McBrinn recalibrates histories of needlework to engage meaningfully with queer identities and practices. Jessica Gerschultz assesses how decoration was engaged in the reconstruction of colonial Tunisia and feminine agency into a new independence. Gabriele Mentges and Lola Shamukhitdinova investigate how textiles transmit contemporary identity and preserve contested heritages across Kazakhstan, Uzbekistan and beyond. The rigorous transnational and interdisciplinary approaches exemplified in all three volumes resonates with the important reassessment of national design histories and gender of the last decade.\\(^{2}\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.928,
+                0.88,
+                0.94
+            ],
+            "angle": 0,
+            "content": "1"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.088,
+                0.716,
+                0.1
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.128,
+                0.856,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.161,
+                0.816,
+                0.174
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.201,
+                0.812,
+                0.216
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.235,
+                0.868,
+                0.247
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.266,
+                0.27,
+                0.278
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.308,
+                0.834,
+                0.321
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.339,
+                0.833,
+                0.353
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.381,
+                0.773,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.413,
+                0.816,
+                0.428
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.445,
+                0.863,
+                0.46
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.476,
+                0.836,
+                0.493
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.509,
+                0.79,
+                0.524
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.541,
+                0.857,
+                0.556
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.572,
+                0.86,
+                0.589
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.604,
+                0.875,
+                0.619
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.637,
+                0.861,
+                0.651
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.667,
+                0.804,
+                0.684
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.7,
+                0.826,
+                0.715
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.732,
+                0.871,
+                0.747
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.764,
+                0.854,
+                0.781
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.796,
+                0.864,
+                0.812
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.828,
+                0.872,
+                0.843
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.858,
+                0.267,
+                0.873
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.087,
+                0.88,
+                0.56
+            ],
+            "angle": 0,
+            "content": "McBrinn’s book, Queering the Subversive Stitch, places masculinity centre stage opening up new case study focal points and theoretical vistas within the gender politics of needlework. \\( ^{3} \\)  Structured into six chapters, the volume juxtaposes three chapters that transcend temporal frames to articulate their explorations of methodological frameworks with three period-specific chapters. These central three chapters each highlight a distinctive chronological moment where masculinity and the creation of objects through sewing intersect: Victorian handicrafts and homosexuality; amateur masculine needlecrafts and modernism and masculine cloth and sewing amidst postmodernity. The geography of most of the chapters opens up global perspectives; chapters three and four focus in more particularly upon British and American case studies to unpack Victorian and Modernist contexts.\n\nThe introduction and second chapter lucidly establish the historiography of scholarship which inform the fresh contributions of McBrinn’s argument. Rozsika Parker’s paradigmatic study, The Subversive Stitch (1984), remains an essential touchstone for textile and gender histories; it operates as a theoretical contrapuntal core throughout McBrinn’s book. He redeploys the methodological strategies of Parker’s intervention to include boys and men who embroider in the ongoing critique of patriarchy, eloquently problematising the subtle negotiations in play:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.176,
+                0.584,
+                0.876,
+                0.679
+            ],
+            "angle": 0,
+            "content": "I realize that there could be no more phallocentric act than inserting men into the narratives of women's history (as embodied in needlework), but it remains problematic that even though feminist discourse has long exposed the relational hierarchical constructions of gender and cultural production, needlework is continually (mis)read in gendered terms, regulating and stabilizing the very binary identities that feminism purports to deconstruct and dismantle. (pp. 40-1).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.689,
+                0.825,
+                0.77
+            ],
+            "angle": 0,
+            "content": "These methodological renegotiations thread a thoughtfully fluid theorization of masculinity, homosexuality and subcultures, as well as class and race, into a nuanced analysis grounded in fascinating textual and visual primary sources.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.795,
+                0.869,
+                0.907
+            ],
+            "angle": 0,
+            "content": "McBrinn reveals how the historical complexities of the act of needlework can be witnessed through impressively interdisciplinary case studies. His analysis deploys an involving spectrum of textual evidence, embracing the literary writing (contemporary poetry of Stephen Beal, novel writing from Henry James and E F. Benson to Alan Hollinghurst), sociological discourse (sexology treatises of",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.928,
+                0.881,
+                0.94
+            ],
+            "angle": 0,
+            "content": "2"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.088,
+                0.847,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.12,
+                0.859,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.151,
+                0.877,
+                0.166
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.184,
+                0.867,
+                0.198
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.215,
+                0.877,
+                0.23
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.248,
+                0.851,
+                0.263
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.279,
+                0.871,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.311,
+                0.814,
+                0.327
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.342,
+                0.843,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.385,
+                0.877,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.417,
+                0.867,
+                0.432
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.448,
+                0.828,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.48,
+                0.811,
+                0.495
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.512,
+                0.881,
+                0.526
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.544,
+                0.64,
+                0.559
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.178,
+                0.585,
+                0.875,
+                0.598
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.601,
+                0.834,
+                0.614
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.617,
+                0.834,
+                0.629
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.634,
+                0.839,
+                0.646
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.649,
+                0.854,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.181,
+                0.666,
+                0.374,
+                0.677
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.69,
+                0.811,
+                0.704
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.723,
+                0.822,
+                0.735
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.754,
+                0.467,
+                0.767
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.796,
+                0.868,
+                0.81
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.829,
+                0.837,
+                0.842
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.859,
+                0.861,
+                0.873
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.892,
+                0.834,
+                0.906
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.087,
+                0.872,
+                0.582
+            ],
+            "angle": 0,
+            "content": "Havelock Ellis) alongside craft criticism and advice literature written by both heterosexual and homosexual men (articles for the magazine Cross Stitcher penned by trade unionist Norman Willis, the foundational manual Needlepoint for Men (1973) by Rosey Grier, the editorial agency of Louis Gartner promulgating ‘creative crafts’ in House and Garden, the exhibitions and articles produced by Russell Lynes in conjunction with the magazine Art in America) even rejoicing in the inclusion of coded Polari ‘plain sewing’ into the Oxford English Dictionary. Throughout the volume, the contested gendering of sewing is represented in drawn, painted, photographic and cinematic media as well as evoked through exhibition practices demonstrating the prolific historic record of men and boys stitching discernible across private, public and commercial visual cultures. McBrinn’s impressive book engages meaningfully with an extraordinary spectrum of needlework with nuance. Makers, objects and writers situated within the cultural settings of galleries and art publications receive the most sustained attention, but informal, ‘everyday’ practices are also well-represented. This fresh primary research facilitates a nuanced and persuasive theoretical reassessment of how masculine sewing has been mobilized not only to stigmatise identities beyond heteronormativity, but also to resist and to subvert this oppression by investing this creative practice with coded and declarative manifestations of queer identity.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.607,
+                0.881,
+                0.911
+            ],
+            "angle": 0,
+            "content": "The three central chapters focus in upon Victorian, modernist and postmodern contexts respectively. Chapter three opens with a lucid juxtaposition of the tuition in needlecrafts enacted upon the Duke of Windsor and his brothers by Queen Mary with that of working-class boys in Metropolitan District Schools under the auspices of the Elementary Education Act of 1870. The ensuing close analysis of literary representations of male embroiderers in the circle around Henry James and Roger Fry illuminates the complex balance of self-realization and ‘homosexual panic’ witnessed in these narratives. A history of exhibitions of Bloomsbury embroidery recognizes the public dissemination of the collaborative needlework engaged in by Duncan Grant and the women of the Bloomsbury group. These earlier case studies locate and extend the final section where McBrinn deepens his own previously published analyses of Ernest Thesiger and the Disabled Soldier’s",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.929,
+                0.88,
+                0.94
+            ],
+            "angle": 0,
+            "content": "3"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.088,
+                0.825,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.12,
+                0.859,
+                0.134
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.152,
+                0.852,
+                0.166
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.184,
+                0.872,
+                0.199
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.215,
+                0.838,
+                0.23
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.247,
+                0.872,
+                0.262
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.279,
+                0.867,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.312,
+                0.834,
+                0.326
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.343,
+                0.839,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.375,
+                0.846,
+                0.391
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.407,
+                0.863,
+                0.422
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.44,
+                0.846,
+                0.454
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.471,
+                0.854,
+                0.486
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.503,
+                0.856,
+                0.517
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.535,
+                0.856,
+                0.549
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.566,
+                0.366,
+                0.581
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.608,
+                0.781,
+                0.622
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.64,
+                0.852,
+                0.655
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.672,
+                0.822,
+                0.686
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.704,
+                0.831,
+                0.718
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.736,
+                0.852,
+                0.75
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.768,
+                0.836,
+                0.782
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.799,
+                0.84,
+                0.814
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.122,
+                0.832,
+                0.88,
+                0.846
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.863,
+                0.873,
+                0.878
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.895,
+                0.813,
+                0.909
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.087,
+                0.871,
+                0.518
+            ],
+            "angle": 0,
+            "content": "Embroidery Industry. Chapter four examines how the therapeutic engagement with needlework by veterans continued to operate after the Second World War, exploring private and public American networks across which the photographer George Platt Lynne practiced embroidery. Chapter five opens up global perspectives on the contemporary politics of cloth contextualizing canonical examples such as the AIDS quilt and the work of Yinka Shonibare within diverse vistas of gallery installations and objects which negotiate experiences of shame exploring both ‘queer domesticity’ and ‘gay pornography’. The fascinating case studies of this chapter embrace mixed media, the intersections of embroidery, photography and sculpture such as the work of Satoru Aoyama and Michael Brennand-Wood. The empowering role of exhibitions at institutions such as the Craft Council in the United Kingdom and New South Wales in Australia, the Serpentine Gallery, London, the Shelbourne Museum, Vermont and the Lesli-Lohman Museum of Gay and Lesbian Art, New York is rightly celebrated. The voice of this book speaks equally lucidly to students, scholars and engaged readers, achieving that challenging task of revealing fresh primary research and insights grounded in a nuanced synthesis of the established field.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.543,
+                0.879,
+                0.911
+            ],
+            "angle": 0,
+            "content": "The intersections of gendered hierarchies within the arts of decoration and post-colonial geo-politics are the core impetus of Gerschultz's important monograph. Decorative Arts of the Tunisian École: Fabrications of Modernism, Gender and Power represents a decade of multi-lingual, interdisciplinary research of the highest standard. Focussing principally upon tapestry weaving, alongside painted and ceramic mural forms, the study assesses how pedagogy, creative labour and artisanal practices played a vital role in the statecraft and post-independence cultural and touristic policy in the Arab African context of Tunisia. Habib Bourguiba's leadership in securing independence from French colonial rule in 1956, his appointment first as prime minister of the Kingdom of Tunisia then, when the republic was declared in 1957, his 30-year presidency informs the periodization of the project between 1948 and 1972. The nomenclature of core mediating institutions such as the gallery founded in 1960 known as both ‘Les Métiers’ and ‘al Hiraf’ interlinks French artisanal traditions and Arab ‘craft’ thereby manifesting fundamental transnational networks and disrupting received ‘art-",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.929,
+                0.881,
+                0.939
+            ],
+            "angle": 0,
+            "content": "4"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.088,
+                0.863,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.121,
+                0.859,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.152,
+                0.842,
+                0.166
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.184,
+                0.816,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.215,
+                0.834,
+                0.23
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.247,
+                0.857,
+                0.263
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.279,
+                0.825,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.312,
+                0.844,
+                0.326
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.344,
+                0.823,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.376,
+                0.854,
+                0.39
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.407,
+                0.873,
+                0.422
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.44,
+                0.869,
+                0.454
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.472,
+                0.872,
+                0.486
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.503,
+                0.452,
+                0.516
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.544,
+                0.877,
+                0.559
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.576,
+                0.851,
+                0.59
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.607,
+                0.874,
+                0.624
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.64,
+                0.878,
+                0.655
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.672,
+                0.833,
+                0.687
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.704,
+                0.856,
+                0.718
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.736,
+                0.835,
+                0.751
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.768,
+                0.86,
+                0.782
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.798,
+                0.854,
+                0.815
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.83,
+                0.819,
+                0.847
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.862,
+                0.866,
+                0.878
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.895,
+                0.856,
+                0.909
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.087,
+                0.858,
+                0.199
+            ],
+            "angle": 0,
+            "content": "artisanal binary' at the heart of Tunisian visual culture: 'While following no singular question or motivation, these artists shaped modernist thought and practice through the interrogation of art-artisanal binaries and intersectional identities by reimagining, refuting, and reproducing asymmetrical relationships.' (p. 10).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.224,
+                0.872,
+                0.464
+            ],
+            "angle": 0,
+            "content": "The history of institutions and pedagogy are at the core of Gerschultz's argument and fresh primary research. The connections between government cultural policy and funding are diligently charted from the legacies of colonial rule through the project of independence and the formulation of tunisianité (Gerschultz 2019, 19). Energised by Bourguiba's state feminism, the École de Tunis transfigured itself from a closed circle of gentlemen artists to include a community of Muslim women engaged in emancipating artisanal practices. Safia Farhat, first woman director of the École des Beaux-Arts of Tunis, emerges as a motivating force promulgating the persona of the woman weaver both in her teaching and the formation of the journal Faïza (Arabic for ‘victorious’).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.489,
+                0.874,
+                0.857
+            ],
+            "angle": 0,
+            "content": "Gerschultz assesses the impact of this programme with subtle nuance, honouring the aspirations to achieve the reconciliation of contrasting imperatives of cultural heritage and regenerative modernisation, whilst nonetheless recognizing disempowering dichotomies of status vestigially embedded within the mediation of artisanal craft. The power dynamics informing relationships between the cartoon artist, the weaver, patrons and mural decoration are at the heart of current scholarly debates about tapestry and modernism.\\(^{4}\\) A highlight of Gerschultz's argument is her recognition of the volatility of hierarchies operating across ever-shifting transnational and gender fluidity. Whilst capturing colonial legacies adopted from France, the book foregrounds multiple indigenous cultural traditions and volatile political forces within Tunisia often lost in ‘international’ modernist histories of tapestry. State policies and educational programmes, private ateliers and galleries, civic spaces and mediating publications are interconnected in a careful social history evidenced through close analysis of well-chosen visual case studies lavishly illustrated. The impact of",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.928,
+                0.881,
+                0.94
+            ],
+            "angle": 0,
+            "content": "5"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.087,
+                0.834,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.121,
+                0.854,
+                0.134
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.15,
+                0.779,
+                0.166
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.184,
+                0.389,
+                0.198
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.226,
+                0.868,
+                0.24
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.257,
+                0.852,
+                0.271
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.288,
+                0.825,
+                0.304
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.32,
+                0.822,
+                0.336
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.351,
+                0.82,
+                0.368
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.384,
+                0.864,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.416,
+                0.842,
+                0.432
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.448,
+                0.804,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.489,
+                0.867,
+                0.506
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.522,
+                0.796,
+                0.537
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.554,
+                0.834,
+                0.569
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.586,
+                0.833,
+                0.601
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.618,
+                0.851,
+                0.632
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.649,
+                0.822,
+                0.664
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.68,
+                0.852,
+                0.697
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.714,
+                0.833,
+                0.729
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.746,
+                0.86,
+                0.76
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.777,
+                0.84,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.808,
+                0.825,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.841,
+                0.875,
+                0.855
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.086,
+                0.855,
+                0.135
+            ],
+            "angle": 0,
+            "content": "legislation such as the One Percent Law providing funding for public arts in civic building explicitly demonstrates the relationships of government agency upon craft pedagogy and practice.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.106,
+                0.872,
+                0.891
+            ],
+            "angle": 0,
+            "content": "demonstrates the relationships of government agency upon craft pedagogy and practice.\n\nStructured into six chapters, the book uses its first two and fourth chapters to map how the transition from a colonial period towards an independent Tunisia reverberated in the material creativity and state-supported pedagogy of French male painters such as Pierre Boucherle, Jacques Marmey and Jean Lurçat. The heart of the book sings forth mostly mellifluously in the central chapters devoted to the women students enrolled in the tapestry programme at the New École around Farhat who materialised tunisianité on their looms and in their lives. Gerschultz clearly secured the trust of these women who shared fascinating recollections and candid photographs of teaching studios and prize-givings. This extraordinary fresh primary evidence is explored in dialogue with critical writing within Tunisian journals and press of the time such as Faïza and Femme, journal of the National Union of Tunisian Women, as well as government agency publications such as the bi-monthly Tourism in Tunisia, important contextual sources rarely included in histories of post-war art and decoration. The textual analysis of student essay writing produced at the satellite pedagogic ‘Artisanal City’ of Den Den capturing under-represented voices of these women makers demonstrates the superb calibre of archival research Gerschultz achieves in her book (pp. 136-7).\n\nThe final chapter explores the private tapestry studio financed and directed by Farhat in Radès, as she built upon the commercial success of her enterprise, Société Zin. The complex ambivalences of Gerschultz’s argument are perfectly sustained in this last case study, where the tensions between empowering and hierarchical energies of women’s weaving practices and their reception strain against each other. One cannot help but feel Farhat’s decision to follow the conventions of her Modernist brothers, signing these collectively created tapestries, although no doubt pragmatically motivated to secure the best financial opportunities, nonetheless did undercut the affirming empowering energy at the heart of this collaborative female creative environment. Gerschultz’s concluding attentive analysis of Farhat’s Ulysses and Penelope tapestries of 1970 persuasively brings",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.929,
+                0.881,
+                0.94
+            ],
+            "angle": 0,
+            "content": "6"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.088,
+                0.852,
+                0.101
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.12,
+                0.788,
+                0.133
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.121,
+                0.788,
+                0.138
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.162,
+                0.807,
+                0.177
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.192,
+                0.829,
+                0.212
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.224,
+                0.866,
+                0.243
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.115,
+                0.256,
+                0.82,
+                0.276
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.115,
+                0.287,
+                0.837,
+                0.31
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.321,
+                0.83,
+                0.34
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.353,
+                0.861,
+                0.37
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.117,
+                0.383,
+                0.871,
+                0.404
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.416,
+                0.869,
+                0.436
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.117,
+                0.447,
+                0.874,
+                0.466
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.48,
+                0.875,
+                0.5
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.115,
+                0.51,
+                0.849,
+                0.534
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.544,
+                0.778,
+                0.561
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.575,
+                0.851,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.617,
+                0.856,
+                0.634
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.649,
+                0.865,
+                0.668
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.117,
+                0.68,
+                0.856,
+                0.699
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.713,
+                0.836,
+                0.731
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.117,
+                0.744,
+                0.833,
+                0.763
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.115,
+                0.776,
+                0.859,
+                0.796
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.808,
+                0.816,
+                0.829
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.117,
+                0.84,
+                0.842,
+                0.86
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.873,
+                0.871,
+                0.888
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.086,
+                0.878,
+                0.296
+            ],
+            "angle": 0,
+            "content": "the argument full circle where textile and context resonate in the unresolved reimagining of the epic poem echoing Tunisia’s troubled futures. The careers and decorations for state offices for tourism and textile industries, hotels, schools and private commission of Féla Kéfi, Halouma Karoui, Jellal Ben Abdallah, Abdelaziz Gorgi, Zoubeïr Turki, Habiba Doula and many more illustrated and discussed carefully in this book may well be unfamiliar to even well-versed students and researchers in the field of 1950s modernism. Gerschultz’s book is a core intervention in the reimagining and decolonisation of modern period syllabi and scholarship.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.32,
+                0.869,
+                0.879
+            ],
+            "angle": 0,
+            "content": "Textiles as National Heritage: Identity, Politics and Material Culture translates impactful new research into the role of textiles in embodying the multiple ethnicities and contested geo-political heritages of the fluid nation states and empires of Central Asia for an anglophone audience. Both based at the University of Dortmund, Mentges and Shamukhitdinova who edited the volume, secured contributions from an impressively interdisciplinary constellation of scholars principally working within Kazakhstan as well as some colleagues based in Europe and America. Generative research collaborations into textile cultures within post-Soviet Uzbekistan undertaken between 2010-12 and 2013-15 brought together designers, craft-makers, retailers, galleries and collectors as well as University researchers. The book is formed of five thematic sections varying from two to four chapters in length. The clusters explore how national identity is embodied in textile heritage, the mobility of craft technologies, typologies of textiles as markers of identity, ‘consumption scapes’ and the role of collectors, museums and UNESCO in performing and preserving these heritages. Two of fifteen chapters are devoted to contexts outwith Central Asia (Algeria and Peru). Mentges’ introductory remarks articulate a succinct historiography of how decolonising energies within heritage debates might operate amidst the particularities of Central Asia across the trajectory of legacies of the Silk Road, fashion and textile production and trade at the moment of publishing in 2017. A clear articulation of the complex geopolitics of these regions inhabited, traversed and conquered for centuries by multiple ethnicities and ideological regimes will be a great boon to",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.928,
+                0.881,
+                0.939
+            ],
+            "angle": 0,
+            "content": "7"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.088,
+                0.877,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.12,
+                0.856,
+                0.134
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.151,
+                0.877,
+                0.165
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.184,
+                0.842,
+                0.199
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.216,
+                0.845,
+                0.23
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.247,
+                0.795,
+                0.262
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.28,
+                0.545,
+                0.294
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.322,
+                0.815,
+                0.336
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.352,
+                0.854,
+                0.367
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.385,
+                0.849,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.417,
+                0.82,
+                0.432
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.449,
+                0.839,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.481,
+                0.841,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.511,
+                0.837,
+                0.528
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.543,
+                0.868,
+                0.561
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.577,
+                0.868,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.608,
+                0.847,
+                0.623
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.639,
+                0.871,
+                0.656
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.671,
+                0.863,
+                0.688
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.703,
+                0.799,
+                0.72
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.736,
+                0.823,
+                0.751
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.768,
+                0.845,
+                0.783
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.799,
+                0.849,
+                0.815
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.832,
+                0.825,
+                0.847
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.862,
+                0.827,
+                0.878
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.087,
+                0.858,
+                0.101
+            ],
+            "angle": 0,
+            "content": "novitiates to this area of study, introducing these contested pasts and their impacts upon creative",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.119,
+                0.28,
+                0.133
+            ],
+            "angle": 0,
+            "content": "industries and trade:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.176,
+                0.16,
+                0.883,
+                0.271
+            ],
+            "angle": 0,
+            "content": "This Uzbek option for the classical form of state building allocates to textile culture a central place in order to encapsulate – materially – the difference between what is its own and what is not. It becomes potentially useful in numerous ways in the discovery of a national identity: as lived memory, i.e. as a performative memory technique looking back to Central-Asian past preceding both, phases of Czarist colonization and Soviet modernization; as visualized history, as specific commercial tool and finally as a medium for the display of national brands on the global market (p. 18).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.282,
+                0.868,
+                0.296
+            ],
+            "angle": 0,
+            "content": "As with Gerschultz's book, this collection of well-focussed case-study essays introduces objects and",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.313,
+                0.865,
+                0.328
+            ],
+            "angle": 0,
+            "content": "cultural histories still often outwith the committed attempts of educators, curators and scholars to",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.345,
+                0.874,
+                0.36
+            ],
+            "angle": 0,
+            "content": "promulgate more inclusive worldwide syllabi, displays and analyses. The methodological aims of the",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.378,
+                0.799,
+                0.392
+            ],
+            "angle": 0,
+            "content": "chapters encompass attentive technical studies, such as Melanie Krebs on vegetable dyes.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.409,
+                0.871,
+                0.423
+            ],
+            "angle": 0,
+            "content": "Shamukhitdinova is equally dextrous in material analyses of pattern making and the examination of",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.441,
+                0.82,
+                0.455
+            ],
+            "angle": 0,
+            "content": "touristic and fashion consumers of Uzbek skullcaps. The thought-provoking chapter by Ardak",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.474,
+                0.84,
+                0.487
+            ],
+            "angle": 0,
+            "content": "Yussupova argues persuasively that modern tapestry played an important role in Cold War geo-",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.505,
+                0.869,
+                0.519
+            ],
+            "angle": 0,
+            "content": "politics in Kazakhstan during the Soviet period and in contemporary textile pedagogy. The volume's",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.537,
+                0.844,
+                0.55
+            ],
+            "angle": 0,
+            "content": "editors collaborate productively in two chapters that assess consumption environments and the",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.568,
+                0.875,
+                0.582
+            ],
+            "angle": 0,
+            "content": "branding of textiles for exchange within Central Asia and in the global marketplace. The final section",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.601,
+                0.868,
+                0.614
+            ],
+            "angle": 0,
+            "content": "juxtaposes three contrasting perspectives on collecting: Annette Krämer explores German museum",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.633,
+                0.881,
+                0.647
+            ],
+            "angle": 0,
+            "content": "acquisitions whilst Binafsha Nodir provides unique insights into current makers and object typologies",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.664,
+                0.811,
+                0.678
+            ],
+            "angle": 0,
+            "content": "and the impact of government policies on production and trade. Leyla Belkaïd-Neri unpacks",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.696,
+                0.839,
+                0.71
+            ],
+            "angle": 0,
+            "content": "transnational entanglements in UNESCO policies and Algerian dress history. For this reviewer, a",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.729,
+                0.854,
+                0.742
+            ],
+            "angle": 0,
+            "content": "conclusion synthesizing the achievements of the volume would have been a welcome addition, in",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.76,
+                0.849,
+                0.774
+            ],
+            "angle": 0,
+            "content": "particular helping to clarify the rationale underpinning the inclusion of the Peruvian and Algerian",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.792,
+                0.829,
+                0.806
+            ],
+            "angle": 0,
+            "content": "chapters which, though well-argued in their own right, perhaps felt at a bit at a tangent to the",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.824,
+                0.87,
+                0.838
+            ],
+            "angle": 0,
+            "content": "central aims and other chapters. At time of writing, the tragic unrest being enacted in these regions",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.855,
+                0.853,
+                0.87
+            ],
+            "angle": 0,
+            "content": "and nations weighs heavily upon the conscience of historians and populations safely distant from",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.888,
+                0.859,
+                0.902
+            ],
+            "angle": 0,
+            "content": "conflict. Alongside a guilty sense of helplessness, one might take some comfort from the volume's",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.929,
+                0.881,
+                0.94
+            ],
+            "angle": 0,
+            "content": "8"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.087,
+                0.855,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.12,
+                0.276,
+                0.132
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.181,
+                0.161,
+                0.872,
+                0.173
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.177,
+                0.878,
+                0.189
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.193,
+                0.878,
+                0.205
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.209,
+                0.878,
+                0.221
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.224,
+                0.828,
+                0.237
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.241,
+                0.879,
+                0.253
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.257,
+                0.395,
+                0.269
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.282,
+                0.865,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.315,
+                0.86,
+                0.327
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.345,
+                0.871,
+                0.36
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.378,
+                0.796,
+                0.391
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.409,
+                0.869,
+                0.423
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.441,
+                0.817,
+                0.455
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.474,
+                0.837,
+                0.487
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.504,
+                0.867,
+                0.519
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.537,
+                0.841,
+                0.55
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.569,
+                0.874,
+                0.583
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.601,
+                0.866,
+                0.615
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.633,
+                0.878,
+                0.646
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.664,
+                0.807,
+                0.678
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.696,
+                0.837,
+                0.711
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.729,
+                0.852,
+                0.742
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.761,
+                0.846,
+                0.773
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.792,
+                0.826,
+                0.806
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.824,
+                0.868,
+                0.839
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.855,
+                0.849,
+                0.87
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.888,
+                0.856,
+                0.902
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.087,
+                0.853,
+                0.263
+            ],
+            "angle": 0,
+            "content": "advocacy of the role of heritage objects and their histories. A highlight of the book is the rich and fresh photographic record of makers, objects, fashion shows and retail displays capturing this sparsely populated and visited part of Central Asia at the start of the twenty-first century. Collaborating with local scholars, makers and custodians of heritage is a vital act of solidarity, preservation and interpretation which has a part to play, however modestly, in keeping the hope that tragic losses and lessons of history might not be repeated alive.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.115,
+                0.288,
+                0.878,
+                0.784
+            ],
+            "angle": 0,
+            "content": "The circumstances of the pandemic have afforded this reviewer the opportunity to reflect on a direct comparison of the three dominant modalities of design history publishing in 2021. Penn State University Press generously provided a copy of the cloth hardback; Bloomsbury dispatched a paperback; the Münster publishers provided an e-book. All three publications deploy scholarly apparatus effectively, not only mapping new contributions and the established field of scholarship diligently in the referencing and bibliography, but also providing helpful indexes. The production values of the cloth hardback, with well-balanced colour saturations and pleasingly large scale illustrations, remain uncontested. The e-book affords its own different benefits, better serving the facilitation of digital searching within and across chapter subsections and bibliographic detail which students and the current generation of scholars have come to expect as the norm. The paperback shares ease of portability with the e-book. Hope springs eternal that further reflection, innovation and investment in reimagining the reader’s visual experience in e-book and paperback publishing formats might someday secure comparable elegance of page layout and high-resolution colour illustration of traditional hardbacks. However, amidst the supply chain challenges and economic repercussions of the pandemic, the moment is perhaps ill-suited to costly experimentation; one is grateful for the minimal impact on publishing thus far.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.808,
+                0.868,
+                0.888
+            ],
+            "angle": 0,
+            "content": "These three books each make impressive and distinctive contributions to the commitment to strive for inclusive research strategies and histories firmly grounded in the material experience of objects and place. McBrinn both captures the vital contributions of feminist design history which have long",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.868,
+                0.928,
+                0.881,
+                0.94
+            ],
+            "angle": 0,
+            "content": "9"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.122,
+                0.088,
+                0.849,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.12,
+                0.82,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.151,
+                0.794,
+                0.167
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.183,
+                0.82,
+                0.199
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.122,
+                0.216,
+                0.848,
+                0.23
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.248,
+                0.632,
+                0.262
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.289,
+                0.879,
+                0.304
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.321,
+                0.823,
+                0.336
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.352,
+                0.816,
+                0.367
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.385,
+                0.828,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.417,
+                0.857,
+                0.432
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.122,
+                0.448,
+                0.844,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.481,
+                0.819,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.512,
+                0.859,
+                0.527
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.544,
+                0.865,
+                0.558
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.576,
+                0.854,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.607,
+                0.857,
+                0.623
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.64,
+                0.85,
+                0.655
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.671,
+                0.834,
+                0.687
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.704,
+                0.841,
+                0.719
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.736,
+                0.854,
+                0.75
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.768,
+                0.527,
+                0.782
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.808,
+                0.865,
+                0.823
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.841,
+                0.864,
+                0.855
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.871,
+                0.866,
+                0.888
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.114,
+                0.086,
+                0.884,
+                0.487
+            ],
+            "angle": 0,
+            "content": "located embroidery as a complex social and political practice, whilst reassessing how non-binary theorizations of gender enhance our understanding of the identity politics of needlework. Gerschultz moves beyond a Modernist model of internationalist European master-artists which still dominates much tapestry scholarship. This important new research recognises the more complex dynamics of transnationalism intrinsic to the medium and its histories, revealing not only the distinctive state pedagogy and commissions traversing between twentieth-century France and colonial and post independence North-Africa, but also the emancipatory articulation of gender afforded in commercial studios. Mentges, Shamukhitdinova and their co-authors demonstrate deep and thought-provoking interactions between heritage, material cultures and fashion in the Central Asian context, a rare inclusion in many University syllabi. A stimulating reading experience is guaranteed when engaging with the exemplary work of these scholars whose interventions affording both more fluid and inclusive perspectives on gender and geographies and the commitment to attentive material analysis will help to diversify curricula and perspectives within modern textile history.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.51,
+                0.273,
+                0.526
+            ],
+            "angle": 0,
+            "content": "Claire I R O'Mahony",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.116,
+                0.543,
+                0.482,
+                0.558
+            ],
+            "angle": 0,
+            "content": "Associate Professor of History of Art and Design",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.575,
+                0.407,
+                0.59
+            ],
+            "angle": 0,
+            "content": "Department for Continuing Education",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.607,
+                0.276,
+                0.621
+            ],
+            "angle": 0,
+            "content": "University of Oxford",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.639,
+                0.306,
+                0.654
+            ],
+            "angle": 0,
+            "content": "Oxford, United Kingdom",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.117,
+                0.67,
+                0.427,
+                0.685
+            ],
+            "angle": 0,
+            "content": "Email: claire.omahony@conted.ox.ac.uk",
+            "merge_prev": false
+        },
+        {
+            "type": "page_footnote",
+            "bbox": [
+                0.115,
+                0.791,
+                0.871,
+                0.894
+            ],
+            "angle": 0,
+            "content": "\\( ^{1} \\)  Impactful assessments of the contested status of decoration and ornament include Jenny Anger, Paul Klee and the Decorative in Modern (Cambridge: Cambridge University Press, 2004). Elissa Auther, ‘The Decorative, Abstraction, and the Hierarchy of Art and Craft in the Art Criticism of Clement Greenberg.’ Oxford Art Journal 27, no. 3 (2004), pp. 339–64. David Brett, Rethinking Decoration Pleasure and ideology in the Visual Arts (Cambridge : Cambridge University Press, 2005). Anne Dressen, Decorum: tapis et tapisseries d’artistes (Paris : Flammarion and Musée d’art moderne de la ville de Paris, 2013). Alina Alexandra Payne, From Ornament to Object : Genealogies of Architectural Modernism (New Haven, Conn. ; London: Yale University"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.858,
+                0.928,
+                0.882,
+                0.941
+            ],
+            "angle": 0,
+            "content": "10"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.088,
+                0.842,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.12,
+                0.878,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.152,
+                0.866,
+                0.166
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.183,
+                0.863,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.215,
+                0.846,
+                0.23
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.248,
+                0.84,
+                0.263
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.279,
+                0.878,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.312,
+                0.868,
+                0.326
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.343,
+                0.842,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.119,
+                0.375,
+                0.863,
+                0.391
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.407,
+                0.824,
+                0.422
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.44,
+                0.878,
+                0.454
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.471,
+                0.7,
+                0.485
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.511,
+                0.269,
+                0.525
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.543,
+                0.479,
+                0.557
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.576,
+                0.404,
+                0.589
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.608,
+                0.273,
+                0.621
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.64,
+                0.302,
+                0.652
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.12,
+                0.671,
+                0.423,
+                0.683
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.117,
+                0.103,
+                0.846,
+                0.131
+            ],
+            "angle": 0,
+            "content": "Press, 2012). Christopher Reed (ed), Not at Home : The Suppression of Domesticity in Modern Art and Architecture (London: Thames and Hudson, 1996); Jacques Soulilou, Le Décoratif (Paris: Klincksieck, 2016)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.118,
+                0.162,
+                0.879,
+                0.336
+            ],
+            "angle": 0,
+            "content": "Nationalism and Internationalism: Design in the 20th Century (London: Victoria & Albert Museum, 1993). Anna Calvera, ‘Local, Regional, National, Global and Feedback’, Journal of Design History, Vol. 18, no. 4 (2005), pp. 371-83. Laura L. Doan and Jane Garrity, Saphic Modernities : Sexuality, Women, and National Culture (New York: Palgrave Macmillan, 2006). Kjetil Fallan and Grace Lees-Maffei, Designing Worlds : National Design Histories in an Age of Globalization (New York, NY: Berghahn Books, 2016). Javier Gimeno-Martínez, Design and National Identity (London: Bloomsbury Academic, 2016). Pat Kirkham, The Gendered Object (Manchester: Manchester University Press, 1996). Pat Kirkham and Susan Weber (eds.), History of Design: Decorative Arts and Material Culture, 1400–2000 (New York: Bard Graduate Center, 2013). John Potvin, Bachelors of a Different Sort : Queer Aesthetics, Material Culture and the Modern Interior in Britain. (Manchester: Manchester University Press, 2014). Penny Sparke, As Long as It's Pink : The Sexual Politics of Taste (London: Pandora, 1995). Clare M. Wilkinson-Weber and Alicia Ory DeNicola (eds.), Critical Craft : Technology, Globalization and Capitalism (London: Bloomsbury, 2016)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.118,
+                0.335,
+                0.871,
+                0.421
+            ],
+            "angle": 0,
+            "content": "\\( ^{3} \\)  McBrinn’s contention that masculinity has been marginalised within the critical scholarship around sewing is persuasive. Recent studies which also engage meaningfully with cognate ambitions to create more inclusive histories of embroidery include Johanna Amos and Lisa Binkley (eds.), Stitching the Self: Identity and the Needle Arts (London: Bloomsbury, 2020). (to which McBrinn contributed a chapter), Julia Bryan-Wilson, Fray: Art + Textile Politics (London: University of Chicago Press, 2017). Rosika Desnoyers, Pictorial Embroidery in England A Critical History of Needlepainting and Berlin work (London: Bloomsbury, 2019)."
+        },
+        {
+            "type": "ref_text",
+            "bbox": [
+                0.117,
+                0.421,
+                0.88,
+                0.493
+            ],
+            "angle": 0,
+            "content": "\\( ^{4} \\)  Cindy Kang, Laura Pirkelbauer, Laura L. F. Sevelis, Virginia Gardner Troy, K. L. H. Wells and Bruno Ythier, Marie Cuttoli: The Modern Thread from Miró to Man Ray (Philadelphia, PA, 2020). K. L. H. Wells, Weaving Modernism: Postwar Tapestry between Paris and New York (New Haven, CT: Yale University Press, 2019). Romy Golan, Muralnomad: The Paradox of Wall Painting, Europe 1927-1957 (New Haven; London: Yale University Press, 2009)."
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.858,
+                0.928,
+                0.881,
+                0.94
+            ],
+            "angle": 0,
+            "content": "11"
+        }
+    ]
+]

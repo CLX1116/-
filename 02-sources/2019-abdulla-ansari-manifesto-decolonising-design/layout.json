@@ -1,0 +1,2738 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        39,
+                        107,
+                        351,
+                        132
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                107,
+                                351,
+                                132
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        107,
+                                        351,
+                                        132
+                                    ],
+                                    "type": "text",
+                                    "content": "A Manifesto for Decolonising Design"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        294,
+                        157,
+                        381,
+                        201
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                157,
+                                381,
+                                201
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        157,
+                                        381,
+                                        201
+                                    ],
+                                    "type": "text",
+                                    "content": "Danah Abdulla\nBrunel University\nUK"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        214,
+                        427,
+                        257
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                214,
+                                427,
+                                257
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        214,
+                                        427,
+                                        257
+                                    ],
+                                    "type": "text",
+                                    "content": "Ahmed Ansari\nCarnegie Mellon University\nUSA"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        269,
+                        395,
+                        313
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                269,
+                                395,
+                                313
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        269,
+                                        395,
+                                        313
+                                    ],
+                                    "type": "text",
+                                    "content": "Ece Canlı\nIndependent Scholar\nPortugal"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        325,
+                        398,
+                        369
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                325,
+                                398,
+                                369
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        325,
+                                        398,
+                                        369
+                                    ],
+                                    "type": "text",
+                                    "content": "Mahmoud Keshavarz\nUppsala University\nSweden"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        382,
+                        394,
+                        425
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                382,
+                                394,
+                                425
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        382,
+                                        394,
+                                        425
+                                    ],
+                                    "type": "text",
+                                    "content": "Matthew Kiem\nIndependent Scholar\nAustralia"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        437,
+                        477,
+                        481
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                437,
+                                477,
+                                481
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        437,
+                                        477,
+                                        481
+                                    ],
+                                    "type": "text",
+                                    "content": "Pedro Oliveira\nHeinrich-Heine Universität Düsseldorf\nGermany"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        494,
+                        370,
+                        538
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                494,
+                                370,
+                                538
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        494,
+                                        370,
+                                        538
+                                    ],
+                                    "type": "text",
+                                    "content": "Luiza Prado\nMeetFactory\nCzech Republic"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        549,
+                        384,
+                        594
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                549,
+                                384,
+                                594
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        549,
+                                        384,
+                                        594
+                                    ],
+                                    "type": "text",
+                                    "content": "Tristan Schultz\nGriffith University\nAustralia"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        38,
+                        610,
+                        512,
+                        662
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                610,
+                                512,
+                                662
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        610,
+                                        512,
+                                        662
+                                    ],
+                                    "type": "text",
+                                    "content": "Much of the academic and professional discourse within the design disciplines over the last century has been bereft of a critical reflection on the politics of design practice, and on the politics of the artifacts, systems and practices that designerly activity produces. Our premise is that—notwithstanding important and valued exceptions—design theory, practice, and pedagogy as a whole are not geared towards delivering the kinds"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        278,
+                        42,
+                        483,
+                        67
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                278,
+                                42,
+                                483,
+                                67
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        278,
+                                        42,
+                                        483,
+                                        67
+                                    ],
+                                    "type": "text",
+                                    "content": "DOI:10.6531/JFS.201903_23(3).0012\nE S S A Y"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        497,
+                        45,
+                        508,
+                        57
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                497,
+                                45,
+                                508,
+                                57
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        497,
+                                        45,
+                                        508,
+                                        57
+                                    ],
+                                    "type": "text",
+                                    "content": ""
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        461,
+                        64,
+                        506,
+                        89
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                461,
+                                64,
+                                506,
+                                89
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        461,
+                                        64,
+                                        506,
+                                        89
+                                    ],
+                                    "type": "text",
+                                    "content": ".129"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2
+                },
+                {
+                    "bbox": [
+                        138,
+                        676,
+                        398,
+                        691
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                138,
+                                676,
+                                398,
+                                691
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        138,
+                                        676,
+                                        398,
+                                        691
+                                    ],
+                                    "type": "text",
+                                    "content": "Journal of Futures Studies, March 2019, 23(3): 129–132"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13
+                }
+            ],
+            "page_size": [
+                538,
+                737
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        39,
+                        107,
+                        351,
+                        132
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                107,
+                                351,
+                                132
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        107,
+                                        351,
+                                        132
+                                    ],
+                                    "type": "text",
+                                    "content": "A Manifesto for Decolonising Design"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        294,
+                        157,
+                        381,
+                        201
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                157,
+                                381,
+                                201
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        157,
+                                        381,
+                                        201
+                                    ],
+                                    "type": "text",
+                                    "content": "Danah Abdulla\nBrunel University\nUK"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        214,
+                        427,
+                        257
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                214,
+                                427,
+                                257
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        214,
+                                        427,
+                                        257
+                                    ],
+                                    "type": "text",
+                                    "content": "Ahmed Ansari\nCarnegie Mellon University\nUSA"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        269,
+                        395,
+                        313
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                269,
+                                395,
+                                313
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        269,
+                                        395,
+                                        313
+                                    ],
+                                    "type": "text",
+                                    "content": "Ece Canlı\nIndependent Scholar\nPortugal"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        325,
+                        398,
+                        369
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                325,
+                                398,
+                                369
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        325,
+                                        398,
+                                        369
+                                    ],
+                                    "type": "text",
+                                    "content": "Mahmoud Keshavarz\nUppsala University\nSweden"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        382,
+                        394,
+                        425
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                382,
+                                394,
+                                425
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        382,
+                                        394,
+                                        425
+                                    ],
+                                    "type": "text",
+                                    "content": "Matthew Kiem\nIndependent Scholar\nAustralia"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        437,
+                        477,
+                        481
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                437,
+                                477,
+                                481
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        437,
+                                        477,
+                                        481
+                                    ],
+                                    "type": "text",
+                                    "content": "Pedro Oliveira\nHeinrich-Heine Universität Düsseldorf\nGermany"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        494,
+                        370,
+                        538
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                494,
+                                370,
+                                538
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        494,
+                                        370,
+                                        538
+                                    ],
+                                    "type": "text",
+                                    "content": "Luiza Prado\nMeetFactory\nCzech Republic"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        294,
+                        549,
+                        384,
+                        594
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                294,
+                                549,
+                                384,
+                                594
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        294,
+                                        549,
+                                        384,
+                                        594
+                                    ],
+                                    "type": "text",
+                                    "content": "Tristan Schultz\nGriffith University\nAustralia"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        38,
+                        610,
+                        512,
+                        662
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                610,
+                                512,
+                                662
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        610,
+                                        512,
+                                        662
+                                    ],
+                                    "type": "text",
+                                    "content": "Much of the academic and professional discourse within the design disciplines over the last century has been bereft of a critical reflection on the politics of design practice, and on the politics of the artifacts, systems and practices that designerly activity produces. Our premise is that—notwithstanding important and valued exceptions—design theory, practice, and pedagogy as a whole are not geared towards delivering the kinds"
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                73,
+                                98,
+                                498,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        98,
+                                        498,
+                                        123
+                                    ],
+                                    "type": "text",
+                                    "content": "of knowledge and understanding that are adequate to addressing longstanding systemic issues of power.",
+                                    "cross_page": true
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        73,
+                        98,
+                        498,
+                        123
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                98,
+                                498,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        98,
+                                        498,
+                                        123
+                                    ],
+                                    "type": "text",
+                                    "content": "of knowledge and understanding that are adequate to addressing longstanding systemic issues of power."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        73,
+                        123,
+                        498,
+                        220
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                123,
+                                498,
+                                220
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        123,
+                                        498,
+                                        220
+                                    ],
+                                    "type": "text",
+                                    "content": "These issues are products of modernity and its ideologies, regimes, and institutions reiterating, producing and exerting continued colonial power upon the lives of oppressed, marginalised, and subaltern peoples in both the ‘developed’ and ‘developing’ world. This planet, shared and co-inhabited by a plurality of peoples, each inhabiting different worlds, each orienting themselves within and towards their environments in different ways, and with different civilisational histories, is being undermined by a globalised system of power that threatens to flatten and eradicate ontological and epistemological difference, rewriting histories and advance visions of a future for a privileged few at the expense of their human and nonhuman others."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        73,
+                        219,
+                        498,
+                        292
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                219,
+                                498,
+                                292
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        219,
+                                        498,
+                                        292
+                                    ],
+                                    "type": "text",
+                                    "content": "To date, mainstream design discourse has been dominated by a focus on Anglocentric/Eurocentric ways of seeing, knowing, and acting in the world, with little attention being paid to alternative and marginalised discourses from the non Anglo-European sphere, or the nature and consequences of design-as-politics today. This narrowness of horizons and deficiency in criticality is a reflection of the limitations of the institutions within which design is studied and practiced, as well as of the larger socio-political systems that design is institutionally integrated into."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        292,
+                        498,
+                        389
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                292,
+                                498,
+                                389
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        292,
+                                        498,
+                                        389
+                                    ],
+                                    "type": "text",
+                                    "content": "We believe that a sharper lens needs to be brought to bear on non-western ways of thinking and being, and on the way that class, gender, race, etc. issues are designed today. We understand the highlighting of these issues through practices and acts of design, and the (re)design of institutions, design practices and design studies (efforts that always occur under conditions of contested political interests) to be a pivotal challenge in the process of decolonisation. We also want to move beyond academic discourse to critique and think around the ideas and practices that circulate through the work of professional designers embedded in the various sectors of production that stimulate and sustain the modern/colonial world economy."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        389,
+                        498,
+                        510
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                389,
+                                498,
+                                510
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        389,
+                                        498,
+                                        510
+                                    ],
+                                    "type": "text",
+                                    "content": "Our goal is ontological rather than additive change. It is not sufficient for design institutions to simply include a greater diversity of actors or perspectives. This only goes to serve a delaying and offsetting demands for radical systemic change. While we support and defend measures to include marginalized subjects and our/their concerns in spaces from which we/they have been excluded or remain precarious, we also believe there is little point to diversifying institutions, practices, and processes that ultimately sustain colonial imperatives. Our aim is not to direct our efforts to prop up existing power structures, or to sustaining them through ameliorative measures. Rather, our aim should be nothing less than to seek the radical transfiguration of these structures through the critical eye of the programmatic imagination that dares to identify the possibilities and conditions that will give us alternatives to the now."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        510,
+                        498,
+                        595
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                510,
+                                498,
+                                595
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        510,
+                                        498,
+                                        595
+                                    ],
+                                    "type": "text",
+                                    "content": "Our objective—as design scholars and practitioners—is to transform the very terms of present-day design studies and research. Designers can put to task their skills, techniques, and mentalities to designing futures aimed at advancing ecological, social, and technological conditions where multiple worlds and knowledges, involving both humans and nonhumans, can flourish in mutually enhancing ways. For us, decolonisation is not simply one more option or approach among others within design discourse. Rather, it is a fundamental imperative to which all design endeavors must be oriented."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        594,
+                        498,
+                        668
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                594,
+                                498,
+                                668
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        594,
+                                        498,
+                                        668
+                                    ],
+                                    "type": "text",
+                                    "content": "It is with the aim of providing an outlet for voices from the fringes, the voices of the marginal and the suppressed in design discourse, that we have opened this platform. We welcome all of those who work silently and surely on the edges and outskirts of the discipline to join and contribute to conversations that question and critique the politics of design practice today, where we can discuss strategies and tactics through which to engage with more mainstream discourse, and where we can collectively experiment with alternatives and reformulations of contemporary practice."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        73,
+                        667,
+                        497,
+                        692
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                667,
+                                497,
+                                692
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        667,
+                                        497,
+                                        692
+                                    ],
+                                    "type": "text",
+                                    "content": "We encourage and seek decentralised dialogues, in which different voices can coexist in their difference rather than in an assimilated narrative. In this platform we welcome:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        83,
+                        50,
+                        186,
+                        62
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                50,
+                                186,
+                                62
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        50,
+                                        186,
+                                        62
+                                    ],
+                                    "type": "text",
+                                    "content": "Journal of Futures Studies"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        31,
+                        675,
+                        64,
+                        692
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                675,
+                                64,
+                                692
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        675,
+                                        64,
+                                        692
+                                    ],
+                                    "type": "text",
+                                    "content": "130"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                }
+            ],
+            "page_size": [
+                538,
+                737
+            ],
+            "page_idx": 1,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        73,
+                        98,
+                        498,
+                        123
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [],
+                    "index": 1,
+                    "merge_prev": false,
+                    "lines_deleted": true
+                },
+                {
+                    "bbox": [
+                        73,
+                        123,
+                        498,
+                        220
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                123,
+                                498,
+                                220
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        123,
+                                        498,
+                                        220
+                                    ],
+                                    "type": "text",
+                                    "content": "These issues are products of modernity and its ideologies, regimes, and institutions reiterating, producing and exerting continued colonial power upon the lives of oppressed, marginalised, and subaltern peoples in both the ‘developed’ and ‘developing’ world. This planet, shared and co-inhabited by a plurality of peoples, each inhabiting different worlds, each orienting themselves within and towards their environments in different ways, and with different civilisational histories, is being undermined by a globalised system of power that threatens to flatten and eradicate ontological and epistemological difference, rewriting histories and advance visions of a future for a privileged few at the expense of their human and nonhuman others."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        73,
+                        219,
+                        498,
+                        292
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                219,
+                                498,
+                                292
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        219,
+                                        498,
+                                        292
+                                    ],
+                                    "type": "text",
+                                    "content": "To date, mainstream design discourse has been dominated by a focus on Anglocentric/Eurocentric ways of seeing, knowing, and acting in the world, with little attention being paid to alternative and marginalised discourses from the non Anglo-European sphere, or the nature and consequences of design-as-politics today. This narrowness of horizons and deficiency in criticality is a reflection of the limitations of the institutions within which design is studied and practiced, as well as of the larger socio-political systems that design is institutionally integrated into."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        292,
+                        498,
+                        389
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                292,
+                                498,
+                                389
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        292,
+                                        498,
+                                        389
+                                    ],
+                                    "type": "text",
+                                    "content": "We believe that a sharper lens needs to be brought to bear on non-western ways of thinking and being, and on the way that class, gender, race, etc. issues are designed today. We understand the highlighting of these issues through practices and acts of design, and the (re)design of institutions, design practices and design studies (efforts that always occur under conditions of contested political interests) to be a pivotal challenge in the process of decolonisation. We also want to move beyond academic discourse to critique and think around the ideas and practices that circulate through the work of professional designers embedded in the various sectors of production that stimulate and sustain the modern/colonial world economy."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        389,
+                        498,
+                        510
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                389,
+                                498,
+                                510
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        389,
+                                        498,
+                                        510
+                                    ],
+                                    "type": "text",
+                                    "content": "Our goal is ontological rather than additive change. It is not sufficient for design institutions to simply include a greater diversity of actors or perspectives. This only goes to serve a delaying and offsetting demands for radical systemic change. While we support and defend measures to include marginalized subjects and our/their concerns in spaces from which we/they have been excluded or remain precarious, we also believe there is little point to diversifying institutions, practices, and processes that ultimately sustain colonial imperatives. Our aim is not to direct our efforts to prop up existing power structures, or to sustaining them through ameliorative measures. Rather, our aim should be nothing less than to seek the radical transfiguration of these structures through the critical eye of the programmatic imagination that dares to identify the possibilities and conditions that will give us alternatives to the now."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        510,
+                        498,
+                        595
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                510,
+                                498,
+                                595
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        510,
+                                        498,
+                                        595
+                                    ],
+                                    "type": "text",
+                                    "content": "Our objective—as design scholars and practitioners—is to transform the very terms of present-day design studies and research. Designers can put to task their skills, techniques, and mentalities to designing futures aimed at advancing ecological, social, and technological conditions where multiple worlds and knowledges, involving both humans and nonhumans, can flourish in mutually enhancing ways. For us, decolonisation is not simply one more option or approach among others within design discourse. Rather, it is a fundamental imperative to which all design endeavors must be oriented."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        594,
+                        498,
+                        668
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                594,
+                                498,
+                                668
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        594,
+                                        498,
+                                        668
+                                    ],
+                                    "type": "text",
+                                    "content": "It is with the aim of providing an outlet for voices from the fringes, the voices of the marginal and the suppressed in design discourse, that we have opened this platform. We welcome all of those who work silently and surely on the edges and outskirts of the discipline to join and contribute to conversations that question and critique the politics of design practice today, where we can discuss strategies and tactics through which to engage with more mainstream discourse, and where we can collectively experiment with alternatives and reformulations of contemporary practice."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        73,
+                        667,
+                        497,
+                        692
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                667,
+                                497,
+                                692
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        667,
+                                        497,
+                                        692
+                                    ],
+                                    "type": "text",
+                                    "content": "We encourage and seek decentralised dialogues, in which different voices can coexist in their difference rather than in an assimilated narrative. In this platform we welcome:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        59,
+                        98,
+                        463,
+                        147
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                98,
+                                463,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        98,
+                                        463,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": "- Contributions from designers working at the intersections of materiality and culture, postcoloniality, decoloniality, gender studies, race studies, and other areas of human thought and action which seek to analyse, question and challenge the relations of power in the world today;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        147,
+                        463,
+                        195
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                147,
+                                463,
+                                195
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        147,
+                                        463,
+                                        195
+                                    ],
+                                    "type": "text",
+                                    "content": "- New curatorial practices of designerly knowledge, that seek to challenge and disrupt colonial understandings in the field and develop knowledge and understanding of how designs for decolonisation might be presented, discussed, published, disseminated, and so on;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        195,
+                        463,
+                        232
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                195,
+                                463,
+                                232
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        195,
+                                        463,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": "- Reviews, interviews, debates, podcasts and other forms of discussion and debate beyond the confines of academic language. We also invite formats that are generally devalued within academic contexts such as visual essays, audio papers, performance works, etc."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        232,
+                        463,
+                        256
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                232,
+                                463,
+                                256
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        232,
+                                        463,
+                                        256
+                                    ],
+                                    "type": "text",
+                                    "content": "- Possibilities for the dissemination of critical thinking in design well beyond the canons of the discipline (e.g. design studies and/as epistemic disobedience);"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        255,
+                        463,
+                        280
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                255,
+                                463,
+                                280
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        255,
+                                        463,
+                                        280
+                                    ],
+                                    "type": "text",
+                                    "content": "- Critical pieces written originally in languages other than English; as well as potential translations into languages other than English;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        280,
+                        463,
+                        353
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                280,
+                                463,
+                                353
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        280,
+                                        463,
+                                        353
+                                    ],
+                                    "type": "text",
+                                    "content": "- Critical pieces written by researchers, practitioners, independent scholars, and students in the process of completing their degrees and/or who feel they are marginalised or poorly supported by academic institutions. In other words, we welcome incomplete ideas, work-in-progress, and other forms of dealing with the questions above outlined, thus amplifying discourses outside the remit of institutes, which may or may not be projects enfolded in academic work."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        38,
+                        353,
+                        464,
+                        427
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                353,
+                                464,
+                                427
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        353,
+                                        464,
+                                        427
+                                    ],
+                                    "type": "text",
+                                    "content": "Moreover, we seek to connect with already existing endeavors within and beyond the design field for a decolonisation of not only academia, but all professional practices and pedagogies, to connect and foster exchanges of knowledge that speak from, cross, and remain in the borderlands of design and coloniality. Through this platform, and in collaboration with like minded others, we hope that we can make a substantial commitment to contributing to the continued existence, vitality and diversity of human presence on this planet."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        439,
+                        132,
+                        456
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                439,
+                                132,
+                                456
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        439,
+                                        132,
+                                        456
+                                    ],
+                                    "type": "text",
+                                    "content": "Correspondence"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        40,
+                        461,
+                        105,
+                        473
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                40,
+                                461,
+                                105,
+                                473
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        461,
+                                        105,
+                                        473
+                                    ],
+                                    "type": "text",
+                                    "content": "Ahmed Ansari"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        473,
+                        161,
+                        487
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                473,
+                                161,
+                                487
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        473,
+                                        161,
+                                        487
+                                    ],
+                                    "type": "text",
+                                    "content": "Carnegie Mellon University"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        486,
+                        65,
+                        497
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                486,
+                                65,
+                                497
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        486,
+                                        65,
+                                        497
+                                    ],
+                                    "type": "text",
+                                    "content": "USA"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        498,
+                        185,
+                        511
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                498,
+                                185,
+                                511
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        498,
+                                        185,
+                                        511
+                                    ],
+                                    "type": "text",
+                                    "content": "E-mail: aansari@andrew.cmu.edu"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        525,
+                        75,
+                        539
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                525,
+                                75,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        525,
+                                        75,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "Notes"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        38,
+                        546,
+                        463,
+                        596
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                546,
+                                463,
+                                596
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        546,
+                                        463,
+                                        596
+                                    ],
+                                    "type": "text",
+                                    "content": "Decolonising Design Collective is made up of Danah Abdulla, Ahmed Ansari, Ece Canlı, Mahmoud Keshavarz, Matthew Kiem, Pedro Oliveira, Luiza Prado, Tristan Schultz. This piece of writing initially appeared as an Editorial Statement at http://www.decolonisingdesign.com/statements/2016/editorial/ and has since been updated and edited."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        610,
+                        103,
+                        624
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                610,
+                                103,
+                                624
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        610,
+                                        103,
+                                        624
+                                    ],
+                                    "type": "text",
+                                    "content": "References"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        39,
+                        630,
+                        463,
+                        657
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                630,
+                                463,
+                                657
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        630,
+                                        463,
+                                        657
+                                    ],
+                                    "type": "text",
+                                    "content": "Decolonising Design Collective. (Revised 2017, June 27). A Manifesto for Decolonising Design. Retrieved from https://www.decolonisingdesign.com/statements/2016/editorial/"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        249,
+                        50,
+                        462,
+                        63
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                249,
+                                50,
+                                462,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        249,
+                                        50,
+                                        462,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "A Manifesto for Decolonising Design"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0
+                },
+                {
+                    "bbox": [
+                        474,
+                        674,
+                        505,
+                        692
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                474,
+                                674,
+                                505,
+                                692
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        474,
+                                        674,
+                                        505,
+                                        692
+                                    ],
+                                    "type": "text",
+                                    "content": "131"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 17
+                }
+            ],
+            "page_size": [
+                538,
+                737
+            ],
+            "page_idx": 2,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        59,
+                        98,
+                        463,
+                        147
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                98,
+                                463,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        98,
+                                        463,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": "- Contributions from designers working at the intersections of materiality and culture, postcoloniality, decoloniality, gender studies, race studies, and other areas of human thought and action which seek to analyse, question and challenge the relations of power in the world today;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        147,
+                        463,
+                        195
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                147,
+                                463,
+                                195
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        147,
+                                        463,
+                                        195
+                                    ],
+                                    "type": "text",
+                                    "content": "- New curatorial practices of designerly knowledge, that seek to challenge and disrupt colonial understandings in the field and develop knowledge and understanding of how designs for decolonisation might be presented, discussed, published, disseminated, and so on;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        195,
+                        463,
+                        232
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                195,
+                                463,
+                                232
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        195,
+                                        463,
+                                        232
+                                    ],
+                                    "type": "text",
+                                    "content": "- Reviews, interviews, debates, podcasts and other forms of discussion and debate beyond the confines of academic language. We also invite formats that are generally devalued within academic contexts such as visual essays, audio papers, performance works, etc."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        232,
+                        463,
+                        256
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                232,
+                                463,
+                                256
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        232,
+                                        463,
+                                        256
+                                    ],
+                                    "type": "text",
+                                    "content": "- Possibilities for the dissemination of critical thinking in design well beyond the canons of the discipline (e.g. design studies and/as epistemic disobedience);"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        255,
+                        463,
+                        280
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                255,
+                                463,
+                                280
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        255,
+                                        463,
+                                        280
+                                    ],
+                                    "type": "text",
+                                    "content": "- Critical pieces written originally in languages other than English; as well as potential translations into languages other than English;"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        280,
+                        463,
+                        353
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                280,
+                                463,
+                                353
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        280,
+                                        463,
+                                        353
+                                    ],
+                                    "type": "text",
+                                    "content": "- Critical pieces written by researchers, practitioners, independent scholars, and students in the process of completing their degrees and/or who feel they are marginalised or poorly supported by academic institutions. In other words, we welcome incomplete ideas, work-in-progress, and other forms of dealing with the questions above outlined, thus amplifying discourses outside the remit of institutes, which may or may not be projects enfolded in academic work."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        38,
+                        353,
+                        464,
+                        427
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                353,
+                                464,
+                                427
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        353,
+                                        464,
+                                        427
+                                    ],
+                                    "type": "text",
+                                    "content": "Moreover, we seek to connect with already existing endeavors within and beyond the design field for a decolonisation of not only academia, but all professional practices and pedagogies, to connect and foster exchanges of knowledge that speak from, cross, and remain in the borderlands of design and coloniality. Through this platform, and in collaboration with like minded others, we hope that we can make a substantial commitment to contributing to the continued existence, vitality and diversity of human presence on this planet."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        439,
+                        132,
+                        456
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                439,
+                                132,
+                                456
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        439,
+                                        132,
+                                        456
+                                    ],
+                                    "type": "text",
+                                    "content": "Correspondence"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        40,
+                        461,
+                        105,
+                        473
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                40,
+                                461,
+                                105,
+                                473
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        461,
+                                        105,
+                                        473
+                                    ],
+                                    "type": "text",
+                                    "content": "Ahmed Ansari"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        473,
+                        161,
+                        487
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                473,
+                                161,
+                                487
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        473,
+                                        161,
+                                        487
+                                    ],
+                                    "type": "text",
+                                    "content": "Carnegie Mellon University"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        486,
+                        65,
+                        497
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                486,
+                                65,
+                                497
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        486,
+                                        65,
+                                        497
+                                    ],
+                                    "type": "text",
+                                    "content": "USA"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        498,
+                        185,
+                        511
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                498,
+                                185,
+                                511
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        498,
+                                        185,
+                                        511
+                                    ],
+                                    "type": "text",
+                                    "content": "E-mail: aansari@andrew.cmu.edu"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 12,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        525,
+                        75,
+                        539
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                525,
+                                75,
+                                539
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        525,
+                                        75,
+                                        539
+                                    ],
+                                    "type": "text",
+                                    "content": "Notes"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 13,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        38,
+                        546,
+                        463,
+                        596
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                546,
+                                463,
+                                596
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        546,
+                                        463,
+                                        596
+                                    ],
+                                    "type": "text",
+                                    "content": "Decolonising Design Collective is made up of Danah Abdulla, Ahmed Ansari, Ece Canlı, Mahmoud Keshavarz, Matthew Kiem, Pedro Oliveira, Luiza Prado, Tristan Schultz. This piece of writing initially appeared as an Editorial Statement at http://www.decolonisingdesign.com/statements/2016/editorial/ and has since been updated and edited."
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 14,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        610,
+                        103,
+                        624
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                610,
+                                103,
+                                624
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        610,
+                                        103,
+                                        624
+                                    ],
+                                    "type": "text",
+                                    "content": "References"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 15,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        39,
+                        630,
+                        463,
+                        657
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                630,
+                                463,
+                                657
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        630,
+                                        463,
+                                        657
+                                    ],
+                                    "type": "text",
+                                    "content": "Decolonising Design Collective. (Revised 2017, June 27). A Manifesto for Decolonising Design. Retrieved from https://www.decolonisingdesign.com/statements/2016/editorial/"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 16,
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        83,
+                        50,
+                        186,
+                        62
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                50,
+                                186,
+                                62
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        50,
+                                        186,
+                                        62
+                                    ],
+                                    "type": "text",
+                                    "content": "Journal of Futures Studies"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        31,
+                        674,
+                        64,
+                        692
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                31,
+                                674,
+                                64,
+                                692
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        31,
+                                        674,
+                                        64,
+                                        692
+                                    ],
+                                    "type": "text",
+                                    "content": "132"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                }
+            ],
+            "page_size": [
+                538,
+                737
+            ],
+            "page_idx": 3,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        83,
+                        50,
+                        186,
+                        62
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                50,
+                                186,
+                                62
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        50,
+                                        186,
+                                        62
+                                    ],
+                                    "type": "text",
+                                    "content": "Journal of Futures Studies"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "medium",
+    "_ocr_enable": true,
+    "_version_name": "3.4.4"
+}

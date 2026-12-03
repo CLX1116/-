@@ -1,0 +1,83 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "undated-purcell-design-event",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/undated-purcell-design-event/content_list.json",
+      "sha256": "sha256:55a0b315b3a5534e565bd645a831dd79dd969af9b7af2fde2794fd96209a92d5",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/undated-purcell-design-event/content_list_v2.json",
+      "sha256": "sha256:8f29c5ac9a91c2392aef5384e42611c207841a203ad6e9ef196352ee8a1f17c3",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/undated-purcell-design-event/design-event.md",
+      "sha256": "sha256:3b594c17fb3144cd4e05debac9f0d981f17242c9cc5a0dbe2a6bdfb964f1f62e",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/undated-purcell-design-event/images/f8a9b6cbbe717c53b37b4f2c8869aca596b58889cfef4a93388d4fc08b495f93.jpg",
+      "sha256": "sha256:ccac2224f20621d8ba4c46822e63782efe921d0f3f57ba65b3515fad82bbf3b3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/undated-purcell-design-event/layout.json",
+      "sha256": "sha256:9816bd45f8b5486c3253c074ac0928e4ae3706a386bedcfbba295310aba01477",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/undated-purcell-design-event/model.json",
+      "sha256": "sha256:486fcb3dd6727f97062dd1856d5df15e09a49cd88bb7347c9b2238504650d73b",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:b8e5af7a837456ee80f987e35b66b726f562a841e6d9d8d39bcdf10d8d4709f4",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/undated-purcell-design-event/design-event.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 70,
+    "source_blocks_reviewed": 70,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 137,
+    "scope_lines_reviewed": 137
+  },
+  "candidate_counts": {
+    "total": 19,
+    "applied": 10,
+    "deferred": 9,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:b8e5af7a837456ee80f987e35b66b726f562a841e6d9d8d39bcdf10d8d4709f4",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 design-event.md L1–L137：正文、图注、参考文献与尾注；期刊/年份未载；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b3da49f83dc4f6a638e56e34e74af07bdc9934e726875b947f8bb6495ec9938a",
+    "semantic-units.jsonl": "sha256:6c3e354b16e4f7c4ee095b4a7089a38b940a2da5472ceacd6c811a5947320602",
+    "candidate-ledger.jsonl": "sha256:afcf57feadd698ced1d957494e51eb55fafdd8a6dd86c9340647a5be3b48ccb6",
+    "summary.md": "sha256:bcf176b7a4d0d69a337f43f2fe46f02cb138f7c2f5795166c2230be975cc9eae"
+  }
+}

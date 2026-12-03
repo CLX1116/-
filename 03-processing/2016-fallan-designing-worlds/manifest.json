@@ -1,0 +1,503 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2016-fallan-designing-worlds",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/designing-worlds.md",
+      "sha256": "sha256:09bdefe301be31923f47cf85f8dbcd8e0b874591a1f9e483b397c98c3760f199",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/008ddc52a8f0870d2fd4d361c718b6f22733a6b5752817eefa5236d4a90d4af3.jpg",
+      "sha256": "sha256:17195c924c18c630626deeea8937aa02e2adb3f8fb6363742a273f959a8a47a8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/015f43fa8d6f755f9dc0e55170b2fbbe4c9b86cc6c9d066fcfe33fb5bcee588f.jpg",
+      "sha256": "sha256:bc5f1eb4ddd5d982a4fa74fad22765833d3f18f2b6200c303e05a71516ebb915",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/03ea21c521c7a76143db8c06513ca8ff6b80be0f781bf73e91487679491aa286.jpg",
+      "sha256": "sha256:e8bbd534aebe7fa0360a32d29ed5db6f211268484738af035de7752a222b3d0b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/04a77c030f246fb6ab6470cf50bc2ce32d6b63a1b1ca9cb35a47ea56106f9503.jpg",
+      "sha256": "sha256:f277250e611f8fbda2e14a30c3f45b3ad2a08d3fbe13ac5598891b22d023aca9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/0505e63091da9137eda2b45a383cf03f23f78fad0f6cfb30db2f7859c7689634.jpg",
+      "sha256": "sha256:165b902330c4eb1d636c889ff6987f145ec4049575b29b197083f7c28d1555b8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/0641a49ff0a7611dbaeea386c1ca7d3de3ebc97e36832b93d2f34858170e2f06.jpg",
+      "sha256": "sha256:ab347dee261a72dd3187e0456ffa1eb882eed86f5bd338912134da9c08f35a01",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/11c9309c79704c8e85fea9fcf60cd0e2820420f761ecb4ef6edbb5c0091e46fe.jpg",
+      "sha256": "sha256:2f783df5d4030546b11af8305add89c71b16a93eb7a657ac7ba39a64badab08b",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/13f30c81a14344df7d0df121d799c62ba310255e68e6b574aab78236356b5d40.jpg",
+      "sha256": "sha256:bad00478881b834513e772586b54769ec5a0828e04ea0b9262a681fcdf680e84",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/170f294142c469cb627e81bbeec7ff54b701864a443bdf93e2652ed8a887f7e7.jpg",
+      "sha256": "sha256:246bd86ebf00e6c83480b8c69d481d34465d4bfae28c09cbb1e7a3d26ecf4c9e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/17bb1a0b5de41c9d8385d369ba02f6ea4fad55c2f5aeecaab1bcb59d96517a49.jpg",
+      "sha256": "sha256:410b65cc8c6928904bd158f718828f1c3b1f1d4c119729cce21151e59e9c1472",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/1dc4960df66d802999aa703aaeb466d8fb870f11edf6b6ef95752554080dabe9.jpg",
+      "sha256": "sha256:347f1a409ca2f193da503cc4e6d8ca9e73ce56976184f69f326cf2960c7d52cc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/24328a1e7da47faf05854eace4667872fac4fd0b7aa64af1516a6bfba968b707.jpg",
+      "sha256": "sha256:3385f7463f9d18a19aeefdb7546e8e6848301b49ccc0418c528158e151304117",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/248d213774afb5ba4e8257c704ad12ad712da19c5ab2c33858d05fe3582299b6.jpg",
+      "sha256": "sha256:fffc753ca5dc52c53009cd9ac7b2eb8a3ca770af24f7b4d2ba1a1fccc3e4e5f5",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/292ea34be5c9cb4e3e5e58da994ebc867570f426dbcbdfff422e6d72d45d6dd3.jpg",
+      "sha256": "sha256:c63939f8542b0d24198f739926acd07a4f3a11e5e144d27592859afa1ef4d662",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/29488d4e85b810cbb4559399214336c9e77dc1509ab347d11b8cb3ccad11ddea.jpg",
+      "sha256": "sha256:4877868b5a09d9e6f25d15a0dd758db7524cbb96c40e532111f386c635e65ffc",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/30b63f80f399939e04f8b92330454ba6b36cb06cfe20d983c0dbdcc57327e920.jpg",
+      "sha256": "sha256:aad879bd920bcab3c160f292dd68e9adb6ecedc485c3745a1401f6e7d73f3686",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/310c73c6e76c91da1df00dfd1b0be61176048172260951ae3a15163fe4f88c4a.jpg",
+      "sha256": "sha256:5cae17e4fb38e8782cbd19620568499a5b643e51cef0e2571bbff09bf876c493",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/31987ad67ee449773198b17067419f5ea04187586260c33b42ce4d39c1fde311.jpg",
+      "sha256": "sha256:f268a52591a46dd7ba567c178d110fe3df3ea5a72bd8ee3608093557fe8a001f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/39434b36f64eec8a3b67f9edb73844c8bfea0ca0c8f0da1ca2756aa85e741298.jpg",
+      "sha256": "sha256:3b03c9238b2cdbb76fb95230266b8b85a2e0e8ed013f666291aad8beaf2d290f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/3bbf7c300e4f0d6916b2d9a070839f76533dbc358943ef4019443da30ef5c1a0.jpg",
+      "sha256": "sha256:002e850b20ee7aa808d6429f37bc2a7b1a0cea066892e8c41b8f01ff5bd4da44",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/3cf46e747dc399d72a86e9437457c994adbbd7ad2b091628a7a11f06d0be33ae.jpg",
+      "sha256": "sha256:5af8b689f31c59d4edb67f47c91a634d6f5e8b09eda11944c79e298ec5c85703",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/3f604ec5396fdefbb0184f12bbef6653c25f315cd6b05fb97cc4d92c085f1d5e.jpg",
+      "sha256": "sha256:33e99dc5ab5a4eb800a195d51a968e4cdf4e3485b123334212e40948bff8cf4e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/40ef78aba6fbdeecd7eb8598e44e48c7b40ad258e299dd3d06bd2c8d6a926430.jpg",
+      "sha256": "sha256:4bd05d1342ce257dbf145e9489f4ce40ae322fd0b15bd6b3513bda8f797e1143",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/42e49f90eb3b424ebad4f920b80358ca0bd795542a4cd7ec13c785395d2d89e0.jpg",
+      "sha256": "sha256:04417e96b4d183ecd7c5a564cfb40034bb8944c0e67acf2e7b7a22b4b2bc74b0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/4af94e73349e073dbd4d57c9906943ff0c508544b09b965124076dbdd9fe6f33.jpg",
+      "sha256": "sha256:3b23f7f1c9e1f3653bb9cba12c9e12b6266e390505f10421257fa4774b00f8a0",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/4cd9db9bab917ab195632eaae5ea317c447b4a4439ca220b01db3bedfd356ee9.jpg",
+      "sha256": "sha256:44cb45e1cdc51f325bcb3af60a78e97494b79086b0c1bfbd86693b401d318225",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/50b1461e325e6c5a8296eea2e54e13d4a1f21b3bf7ba58cd16fe85383829c962.jpg",
+      "sha256": "sha256:a99009a95abd9a611fab8d9a70dd7d877f2f6eb87de6c00214093d723ff8fff1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/5380fc8cfa7593ea2619f993d0ce7d33b72a27ddd404889f1a16d108a861c0dc.jpg",
+      "sha256": "sha256:01eb212dd7b5bbdcab13b2f22540a6a9c43696301c683fda5118b1f9fe49ecd4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/58dfb0cec7a60643f0645c2acd9219d5a0159ae95ef34ce08f87cdcf8ca7eb99.jpg",
+      "sha256": "sha256:22cf70bff346e281c47689dbdb7e0ab2658253ed1bc2a82ae04042cc04d5bc9e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/5b0b673e6d48551be09c2552e83ed3e9753ce8bedcf249d07db04b6004d59e35.jpg",
+      "sha256": "sha256:46ec8d0b84d96e03a55b7d31019a70280757399247f7c522eda3dc8cf84370bf",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/5b79ac708d62d8d9432d27c0db07444eea439162cf1720d0fb2d700121ee089f.jpg",
+      "sha256": "sha256:9e95fad2a84c590904ec27c04cb35f82055d5d2fe3b502877e8bf4c40e79803f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/5d9bd2ea718ac69a496160544996a47a076b7b262847ced248db3d26eefacdd2.jpg",
+      "sha256": "sha256:b1eb92170b17fe5a76d51c371afa0422d78b437fd8566d5f19d3218fba098eb7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/63eac85a8463a31333308ff712fbb3edd972456ee53e8fcf192b4534fe9d727e.jpg",
+      "sha256": "sha256:36f104fd36158e5cb41bf2d42aeb46958fc1fa35263245b3716caebe57510593",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/6c27c27907cb5bc5b3b624a870ec9c8b8ce166a14ee6018cca0656ace50d423d.jpg",
+      "sha256": "sha256:007ed761b551719fca821f894e6207c49db216b381528657033a3a379c6b3e3c",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/6e4e3b0df835b494728c7576adb2994813834dfa84760e4dde5380b5f94f2dcc.jpg",
+      "sha256": "sha256:86fa5d97520eedb4c2efb2b7422d94b7ea5c15049d700ab0ec66f9163e294c85",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/71e1acf2276fafc89852865d9ef747c54399f31be107d56cb9c1475b8c76f4af.jpg",
+      "sha256": "sha256:dc56b199dc52e57e1c9a242eed33c886adca22e95d9e4837d9c35bcc765c4f7e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/7749f0238f755b22f231b3b12bc8c8fc53be1f29eaa33aedc1d209a52ea47e5c.jpg",
+      "sha256": "sha256:1d38d67c1cef2d699e9efbba617aab44314c368224151bc55443f095b193ac1a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/7fbbe3df035b3bce42eed95327947e314637723bf00ad53090a8589689c54207.jpg",
+      "sha256": "sha256:0f0943810cc95d65e28ff01e8221fd05e0c5ddd82edebf7f9d32da0f1d8d7ab3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/849f7b20ca60c88e2e8892d360a3fa6e5a0a7de81239850d9ea1101ef2da7a80.jpg",
+      "sha256": "sha256:be77d2b7fd9fdd04947ce91b4dd8d8b75ffc0a5cfc2dea243ba1b5608cdb59f7",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/85e1762f1c1df00747c94e5793b45c2c1e4512f7f95b8c1a04f1e1b6b5344437.jpg",
+      "sha256": "sha256:9ea93586e7b5a9cae98f9041140968e867944b78a527edbffbe2ac2146648f77",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/8930c6b85b1dc256fd97b3027d6b71b761cc383ed468c29b154bcf1ea6b2653d.jpg",
+      "sha256": "sha256:dc698d81f170adce4980ac39f5ea8df08f588f962be7f66865b0fbae4425ee59",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/8dab6583cb95e6c911a946c4bd14e492a35bfdfb56f568da5a5f0ab9b4352e4a.jpg",
+      "sha256": "sha256:4b877f8dbeabd3c73c5fbb07aa0d9e5cd6fe64d3e456c0e390f97ca49d69611f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/918eed0c2e99c4649fb63b21ae9e1cd4dce3c4783f931d9fb0b3319a42df32e3.jpg",
+      "sha256": "sha256:52c5016ede39baf240e0ebbd97341731493f76afe72f7dfa57d4ba5e886d84a1",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/9191f2b3841bb7a30d5145f17a3e5eb70327f13252e00338ba8e79e1e4ee8af2.jpg",
+      "sha256": "sha256:330e0c53af8744a53cb9d4a3f8d4f130de3821bbd26f41fd84c2ab0469d11015",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/9480250f64925ac6dfd5be9c8231380d61d576d383af123e53c6cec9a8d1655a.jpg",
+      "sha256": "sha256:1fb5526dfcd8cb53736dc7351b96f2cff4753a46a04a746ae432b5544a0b8998",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/94c793ed5b86da112334f383e769eabccb4307f2f7881ed71af7bb4f4334d3ac.jpg",
+      "sha256": "sha256:0c458e2da388797ccac0842f47e023c42bcee0efcbc6e47c1ef377af6355d11f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/94c8dcf710a53d0d3e2579caca3b45f07883f771725ebceb867f41bda5b65206.jpg",
+      "sha256": "sha256:c110ae50cd5b7f241e8e562bb5fd2832aaa9655d845d5fdbfee6b72d4007b501",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/96049b2dcf1f9d7728b2a40f95dac12208d5adc109c45b1b755841728b1fd9ac.jpg",
+      "sha256": "sha256:fc0dd8574b50d4748052f3021be5996874aab30014a246294b6897067796888d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/9e90e8853b040969e18ef6484a26d6bf83195a6e50e979aa256a52fd4c51e682.jpg",
+      "sha256": "sha256:32b75a5f9788d44f919f713eae25e6b64e34372a01ef2fd632fecf3f327c7a78",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/a22606115c9c2c9d6ad21c8a3b3443451c8004bcb773cbf0dc66ab948624943c.jpg",
+      "sha256": "sha256:d4181e41dfe8733984fd2aee45e7709a9df17b8107d43ee95f392145c85c3645",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/a7e4ccdb3eacfda08046e899e97f3451c37ef8ce6115d6e8d53094d89b6bf448.jpg",
+      "sha256": "sha256:a9f138b0902907416266eb3588d2a75f9d82774d579692abc680e5241bee1326",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/ad6963a9c34129804139a149ac6828275d0e0e00344a2eec829854a3bb6ed84b.jpg",
+      "sha256": "sha256:92088ed2f3fd0eefd3bef8377829125a2fa8cc8e2bebeab6beeacc765e7976f3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/b078f7f97244150dfaad55203c22235c5ed4830facc948910fdbeb6723ad5f4f.jpg",
+      "sha256": "sha256:7bbd48c6ca0ab8ea4af77d0b8231b9ac29d90139f5314a88f4fbeda79e2fe11e",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/b44a7baa22eb88ea22c9cc3f2719efa5d3f6d5550dbbdda150a6c5da92269e40.jpg",
+      "sha256": "sha256:6084f25d810c0e17bbe7c137dd11140f2560956ec718e3b5464a81076937ae3f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/b7b51352082193805085adfae20bb757cd800c4a58e299b526f3312a114a4990.jpg",
+      "sha256": "sha256:0bb1bd12a913bf7786ea882920f4c6b215082135079b2163bf200c441f2eba4a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/bcd1a7e1817d15215d04e7cf90f9365dd1d391579301b6cf5b31673e69e4c2da.jpg",
+      "sha256": "sha256:c55f6caf429b9dad2e183c395d17057f582a8b85fa3dd7c3bac2c47b405daffe",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/bfaa42a935a17fae7c4e9c50902b4218be7bf8487079772c4addb5e2bfe0316e.jpg",
+      "sha256": "sha256:24790e3ed7d03a93fd352cf77244d9c4a1cc644b0db35522041095b4c712b12a",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/c3f987e8df4d6a4c7bef2772d37c112d827006a1e2ce3d1d1adc3f9fd34e55f6.jpg",
+      "sha256": "sha256:489c89bbb2aa83c3ff335b5bc6cd2039ddea4dac290aadcc25d9e3e18e1193b6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/c895e9b4e571469c6178a6bc7ececc8411d2ddca1b8e95a327a1306ecbdba280.jpg",
+      "sha256": "sha256:afba73f4ca20a659308ec4c6f756605d8ff09b8b64eae97b48b33b3d7d5ad931",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/c968cd11408e552819d0687f971b859671dc52a970cec195de919307c6d725eb.jpg",
+      "sha256": "sha256:6217e5a7c960271216ab34d24f31f73560c1a2d8aa050185bc38189090b8a19d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/cc775a95eff4631b15d82adfd50a496bf5d48c8ef67927cd36911e239adef19e.jpg",
+      "sha256": "sha256:f0814e037d4d4614394084037b673f19724c10ad0b3794d08b3484997e1cea78",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/cce0bb19c4fe49fe5c626ee3ba981d563e4f151f4ff2e2d72b3384327ca364c6.jpg",
+      "sha256": "sha256:4fb41e98a0e750a7f867da550a6de3728ea2cbf0f859900888d16a47c6e702d3",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/deb77198f778572527da6771929d6c239f6c24a9d2fbe2144df191264e05e1be.jpg",
+      "sha256": "sha256:d79171425bf9eeae6fc0bc7801283a36b0e2b0b06350105b16c3e3d130887128",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/e116f683a50a375f68f4fa09ec473df6908a1e593171f7d00a401c15ede17747.jpg",
+      "sha256": "sha256:ad24efaf4e56d0cc081509ed9df666c407bad2199e711883ce22ce747e7ab1ae",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/e2ccbcc351293539a2855e853b5ec25f2fa29a39000da565545ec12bd37a9610.jpg",
+      "sha256": "sha256:857c9aa2f804b8928264c3bd81b155ef422c393635a783e83cd1f4afd3dff9f6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/e3d149fb850bc8c7b704e69abf7965a363c8457bde6c90acda694dc3f3cad27c.jpg",
+      "sha256": "sha256:8f08716bc3f8fa7877e82c7ffd5ad506b7c75174ebc124cfef210f2d7864e9d8",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/e62bb016c010444ed2ef7370fdc610fdc15803aee689b0b565e9f07d5ba4f4f4.jpg",
+      "sha256": "sha256:836ab797d9622d2672e409717ade563709be7c4d68d3368db96df34ddfdeb2c6",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/e86e4a474a6365faef6ca8eda285b9658264108671f260e9947a7f3079240953.jpg",
+      "sha256": "sha256:17d3db7e588ce2fba1e60069eabc1db866522ffd3233376a46504804153c0d0d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/e9ab43ee25d4b472465de5cf6e7d6531186780fa54339f7d4e44003bd5ce2f61.jpg",
+      "sha256": "sha256:81f2b56d2531e8346a4d6694b3ce8cdac7088bcd49db40cbe16a9e1aea845e29",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/f4d4ecfcb0ad9a7e6d6caa70f166d19c409a4e4a13ca760046fa6f92409f8d3b.jpg",
+      "sha256": "sha256:23a925890fa86b79ed6caad007ba29ce23c39d6f2fe34b364375b983e0c023f4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/f59b79c69680b135eb2d1f022f16ffb710d737e6071268da97f694323ce1f358.jpg",
+      "sha256": "sha256:f116642e3e901888120a6166614cbf57f450aecb0eb82c22beef21e1a77f45a4",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/f5c9eae5eff00165b26c6fe0cb03e696aa5165d42097b2fd59bf808b71b3b985.jpg",
+      "sha256": "sha256:1fc85ee2c0d109c444ff3e7f3da1b28ef0168b669cdc1e488cc561d8d01faea9",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/f76dab28ee70586bc1acbdad5fcec6d2ceaa258ba8a6ee1a54db9c1d53d6be13.jpg",
+      "sha256": "sha256:cae42a8e880b16494acc46d866aa1287a3351cc9c2cb7347b5c773206b474638",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/fd3c4c525efc04cc39bf5a5136ea776a01c949ed0d2d767496b0f2c3eea1ef68.jpg",
+      "sha256": "sha256:81d60297c1bb1a5f27bd650203cb48c1ba17263ab395ce66f539c2e45e534169",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-fallan-designing-worlds/images/ffa7f635ce14bbfe4112e1f0ed442da6eac9d0e524e2111c76ebe5ddf4ac87b9.jpg",
+      "sha256": "sha256:05c81d16b5ffe8efa79d247008bee071f798f4791d43658199d1164d73732990",
+      "role": "image_asset",
+      "language": "und"
+    }
+  ],
+  "input_fingerprint": "sha256:f7d4485b1c90f2734d4d24cfad409c756a5d6b032b8ee1149e2c80677ed98af7",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹覆盖正文与75张图版。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2016-fallan-designing-worlds/designing-worlds.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 2483,
+    "source_blocks_reviewed": 2483,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 4085,
+    "scope_lines_reviewed": 4085
+  },
+  "candidate_counts": {
+    "total": 80,
+    "applied": 55,
+    "deferred": 23,
+    "no_delta": 2
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T15:00:00+08:00",
+    "source_version": "sha256:f7d4485b1c90f2734d4d24cfad409c756a5d6b032b8ee1149e2c80677ed98af7",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 02-sources/2016-fallan-designing-worlds/designing-worlds.md L1–L4085 的题名/版权/目录、引言、15章正文与结论、作者机构与图注；参考文献与索引按书目装置抽读，未逐条语义分析；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:c8bc38aa37dbb1d6e964c423685b93918d03c7ffc51b9731ca44984100e07d66",
+    "semantic-units.jsonl": "sha256:927b0214dd2e92ec1d7502515a5cd551952f5a05e26f719bf0ee80ebbea44c6d",
+    "candidate-ledger.jsonl": "sha256:49fa929d06f39de505557ba3f084bb3305685657ae3f63d78c27cb93501c7777",
+    "summary.md": "sha256:d289f108a28a025e05ed51fa26a2056b317b9a4cd047c1ec5a84f63134322a5f"
+  }
+}

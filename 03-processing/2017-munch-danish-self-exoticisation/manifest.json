@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2017-munch-danish-self-exoticisation",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2017-munch-danish-self-exoticisation/content_list.json",
+      "sha256": "sha256:b56b1184906fe03b40ceb7f13d5ed5617d6127e93c51e565ed704e78a8b91414",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2017-munch-danish-self-exoticisation/content_list_v2.json",
+      "sha256": "sha256:3ecebba644c38e35042e9bdde4ae0e6888b034104636b8bc8f2078dcb8a68080",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2017-munch-danish-self-exoticisation/danish-self-exoticisation.md",
+      "sha256": "sha256:cffa3840bf19e254a56e64057be0ff7bc69ac5ac4ea8df1a051aaf7cd6c295c0",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2017-munch-danish-self-exoticisation/layout.json",
+      "sha256": "sha256:a50fb7cd7e41b3e563e6c053aec9e319ee6eb73fd8a7c38d9b6c6df14c997755",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2017-munch-danish-self-exoticisation/model.json",
+      "sha256": "sha256:b2efe2696d878301bed81ffb9b01fbdbffa3f75f7b1cc0c061c93af3c77ec396",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:02b0b622690ef20f664c9b7f95b26cf1097774befae298cef89ec46f72d446f2",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2017-munch-danish-self-exoticisation/danish-self-exoticisation.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 122,
+    "source_blocks_reviewed": 122,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 243,
+    "scope_lines_reviewed": 243
+  },
+  "candidate_counts": {
+    "total": 22,
+    "applied": 12,
+    "deferred": 9,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:02b0b622690ef20f664c9b7f95b26cf1097774befae298cef89ec46f72d446f2",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 danish-self-exoticisation.md L1–L243：正文（L1–L133）与注释（L135–L243）；注释按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:c8b32cd1a77bb03f10553b06f242d6d6b9621e9c9bc82fe48abd1951e599d658",
+    "semantic-units.jsonl": "sha256:0ba743a98d647f7447219380abbe7c383a1ccc0e1ff8b9ab0e0935f976fcb651",
+    "candidate-ledger.jsonl": "sha256:39be000b4dc270e2b52ad7d7a02bb51543ec3087f9413d229504a217117f984d",
+    "summary.md": "sha256:fc85adeaf0016218059a80bf623a20fd76d5996f4ccb714a027c220e7523dfc5"
+  }
+}

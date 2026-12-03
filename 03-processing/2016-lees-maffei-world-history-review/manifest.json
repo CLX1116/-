@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2016-lees-maffei-world-history-review",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2016-lees-maffei-world-history-review/content_list.json",
+      "sha256": "sha256:248e1490b375b420cfed5e92cdfa89774ff464ec149f615d0e79fe7be64124a2",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-lees-maffei-world-history-review/content_list_v2.json",
+      "sha256": "sha256:813ba3132511e45425d2efd14f6bd27f25da015bbb00dd9286dc6621a78285ac",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-lees-maffei-world-history-review/layout.json",
+      "sha256": "sha256:856b98127cd939507f2977e13861dbf2e85d873cba949b1377aeb22a654bb1bf",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-lees-maffei-world-history-review/model.json",
+      "sha256": "sha256:984bbadb641a1bd3ad952214ece6a77eda1077d9942f3b95ea3370c6412489aa",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-lees-maffei-world-history-review/world-history-review.md",
+      "sha256": "sha256:f484030fa99ad1a3571bdb777e5732be8030aac2208943195d6cbaa0c6b27cda",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:0d50381678b9f49973d79b9f5bc4d24e0ad2694bf37ad47109b337a42539de97",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2016-lees-maffei-world-history-review/world-history-review.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 18,
+    "source_blocks_reviewed": 18,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 35,
+    "scope_lines_reviewed": 35
+  },
+  "candidate_counts": {
+    "total": 22,
+    "applied": 10,
+    "deferred": 9,
+    "no_delta": 3
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T16:00:00+08:00",
+    "source_version": "sha256:0d50381678b9f49973d79b9f5bc4d24e0ad2694bf37ad47109b337a42539de97",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 02-sources/2016-lees-maffei-world-history-review/world-history-review.md L1–L35：L1–L27为Lees-Maffei书评全文，L29–L35为同期下一篇书评，按排除处理并记录理由；书评为短篇，未逐章评价《世界设计史》；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b6cf6f4056610712bb9db30dfcac4fc1b7d4af312a76911ac00631923a7d427f",
+    "semantic-units.jsonl": "sha256:79f1eb4fcfea7d4f5b12d9f50f46d5e56792963ab38ac7b97029bc5561e5a770",
+    "candidate-ledger.jsonl": "sha256:044ef38e9631dcc061d4d935aae718b7199ce7bc8ffd0917bbfd4f495980d4d7",
+    "summary.md": "sha256:4ab3d15f7d47fb28e4b81244077a0fd21dfb42b3c99cc47cd3722acf5fb0c1e8"
+  }
+}

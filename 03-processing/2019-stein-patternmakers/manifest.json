@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2019-stein-patternmakers",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-stein-patternmakers/content_list.json",
+      "sha256": "sha256:34716ffd76224f554958c6781edefe23a651dbd05aeb4c96662994cb9a333c3b",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2019-stein-patternmakers/content_list_v2.json",
+      "sha256": "sha256:c15a2df716fbf061fa278f544ca8172a3de89daa30438f911144b54c00b0e27e",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2019-stein-patternmakers/layout.json",
+      "sha256": "sha256:336ca03ce78a44bd8ff71424a667f00cdc2c2dd067127760cd2cbd93d7aee8ce",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2019-stein-patternmakers/model.json",
+      "sha256": "sha256:3924de41cd463ae079850a88ee182a7b6a40c6030059914a737b15bd49c5e0c2",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2019-stein-patternmakers/patternmakers.md",
+      "sha256": "sha256:bd6b5ef1b0a6230f3faa9be603afaf1b148cdaa13f98b2e05842d39231485811",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:4427a08bb15dd5619670924ec4180a66e10d04d0fec0786c04297da543d01f4d",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-stein-patternmakers/patternmakers.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 223,
+    "source_blocks_reviewed": 223,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 444,
+    "scope_lines_reviewed": 444
+  },
+  "candidate_counts": {
+    "total": 15,
+    "applied": 8,
+    "deferred": 7,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:4427a08bb15dd5619670924ec4180a66e10d04d0fec0786c04297da543d01f4d",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 patternmakers.md L1–L444：正文、图注与注释；注释按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:7cfa60eb9b712a5da221b6e5b807611618f693a417bfbb22b2d191412715d99f",
+    "semantic-units.jsonl": "sha256:de4b4b2e3fc5a18ec4658afa55a990cd96cd293752607104137fd5dbf138f8c6",
+    "candidate-ledger.jsonl": "sha256:6bb3ae2371994837b2aa321220d6f91d3b778977ead6803b6d31dcafd49bda9b",
+    "summary.md": "sha256:e40252cd3951da602c03f820cb2aa7864df7a5ec06e2a1da61eec4484046ce5e"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2016-garvey-drazin-design-dispersed",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2016-garvey-drazin-design-dispersed/content_list.json",
+      "sha256": "sha256:6d7151d9e321729539beab0fac63bdab040222d9672bb02bb76e200e3501fcc4",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-garvey-drazin-design-dispersed/content_list_v2.json",
+      "sha256": "sha256:d871afea2a7f3272bec2a11301a219b5d9df28b06c14a5ee551152675007061b",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-garvey-drazin-design-dispersed/design-dispersed.md",
+      "sha256": "sha256:74667786d71e1b6ef188781e5c130abccfa116430cef80dbd4219a07466476c6",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2016-garvey-drazin-design-dispersed/layout.json",
+      "sha256": "sha256:c912ebbe3a15a03759d8bfcb991458b554b9cedefa55b82b5e7c59d2d8c74bca",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2016-garvey-drazin-design-dispersed/model.json",
+      "sha256": "sha256:392720419033a612b8c8f0b400dfb281b5fff6811ac5577ca2c30cb1f93c618a",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:4cc87baee5e2f655cdf7e3d34a01ed84353c0d891eb74ef6a492d7ecb19e486c",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2016-garvey-drazin-design-dispersed/design-dispersed.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 50,
+    "source_blocks_reviewed": 50,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 98,
+    "scope_lines_reviewed": 98
+  },
+  "candidate_counts": {
+    "total": 28,
+    "applied": 17,
+    "deferred": 10,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:4cc87baee5e2f655cdf7e3d34a01ed84353c0d891eb74ef6a492d7ecb19e486c",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 design-dispersed.md L1–L98，包括正文、作者简介与注释；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:0f4b519f76c55eb50ad143755e4576df960387ccf29820cf6aed74120a185b71",
+    "semantic-units.jsonl": "sha256:4d2e331cb0b429ab5f924931fbb8fe6ba3f30672568398006315ffe3d4cd0986",
+    "candidate-ledger.jsonl": "sha256:5d2305948dc2557e85c49e3ebf71fcd0462ad729fa3deb47f7c514f90584777b",
+    "summary.md": "sha256:49ca5c9b582364037c9cddf5a316089ac1f07e3ff82897bcfffce9874fa3aaee"
+  }
+}

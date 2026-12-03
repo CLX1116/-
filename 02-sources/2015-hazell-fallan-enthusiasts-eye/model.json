@@ -1,0 +1,7159 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.082,
+                0.042,
+                0.303,
+                0.086
+            ],
+            "angle": 0,
+            "content": "UNIVERSITY of WORCESTER"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.35,
+                0.049,
+                0.86,
+                0.075
+            ],
+            "angle": 0,
+            "content": "Worcester Research and Publications"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.071,
+                0.107,
+                0.92,
+                0.159
+            ],
+            "angle": 0,
+            "content": "The Enthusiast's Eye: The Value of Unsanctioned Knowledge in Design Historical Scholarship"
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.069,
+                0.187,
+                0.901,
+                0.916
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>Item Type</td><td>Article (Accepted Version)</td></tr><tr><td>UoW Affiliated Authors</td><td>Hazell, Paul</td></tr><tr><td>Full Citation</td><td>Hazell, Paul and Fallan, K. (2015) The Enthusiast&#x27;s Eye: The Value of Unsanc-tioned Knowledge in Design Historical Scholarship. Design and Culture, 7 (1). pp. 107-123. ISSN 1754-7075 ESSN: 1754-7083</td></tr><tr><td>DOI/ISBN</td><td>https://doi.org/10.2752/175470715X14153615623763</td></tr><tr><td>Journal/Publisher</td><td>Design and Culture: The Journal of the Design Studies Forum Taylor and Francis</td></tr><tr><td>Rights/Publisher Set Statement</td><td>This is an Accepted Manuscript of an article published by Taylor &amp; Francis in Design and Culture: The Journal of the Design Studies Forum on 21 April 2015 available at: https://doi.org/10.2752/175470715X14153615623763Journal embargo period (repository or network): 18 monthsThis is an Accepted Manuscript version of the following article, accepted for publication in Design and Culture; Hazell, Paul and Fallan, K. (2015) The Enthusiast&#x27;s Eye: The Value of Unsanctioned Knowledge in Design Historical Scholar-ship. Design and Culture, 7 (1). pp. 107-123. ISSN 1754-7075 ESSN: 1754-7083It is deposited under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives License (http://creativecommons.org/licenses/by-nc-nd/4.0/), which permits non-commercial re-use, distribution, and repro-duction in any medium, provided the original work is properly cited, and is not altered, transformed, or built upon in any way</td></tr><tr><td>Item License</td><td>CC BY-NC-ND</td></tr><tr><td>Link to item</td><td>https://www.tandfonline.com/doi/abs/10.2752/175470715X14153615623763</td></tr></table>"
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.234,
+                0.935,
+                0.737,
+                0.953
+            ],
+            "angle": 0,
+            "content": "For more information, please contact wrapteam@worc.ac.uk"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.073,
+                0.108,
+                0.918,
+                0.132
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.366,
+                0.135,
+                0.624,
+                0.157
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "doc_title",
+            "bbox": [
+                0.148,
+                0.087,
+                0.795,
+                0.159
+            ],
+            "angle": 0,
+            "content": "The Enthusiast's Eye: The Value of Unsanctioned Knowledge in Design Historical Scholarship\nPaul Hazell and Kjetil Fallan"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.207,
+                0.266,
+                0.224
+            ],
+            "angle": 0,
+            "content": "Introduction"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.239,
+                0.85,
+                0.59
+            ],
+            "angle": 0,
+            "content": "Drivers of the utility Land Rover (known as the ‘Defender’ since 1990) often wave at each other when they pass. This is unusual in modern motoring and there is a protocol of course; drivers of Defenders owned by the Army, farmers or the electricity board etc. rarely acknowledge each other. However private individual owners of the Land Rover Defender usually wave. Why? Is it because the first group (soldiers, farmers and contractors) see the Land Rover as purely workhorse, a tool to get the job done? The second group differ, as they have been motivated in some way to spend their own money to buy a capable but rather thirsty, noisy and slow vehicle. Nevertheless, they seem to be saying with a simple wave to a fellow Land Rover owner ‘I get it too’ (Crathorne, 2012). There is, it seems, a desire to acknowledge their enthusiasm with likeminded strangers (Figure 1).",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.197,
+                0.609,
+                0.8,
+                0.853
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.148,
+                0.864,
+                0.851,
+                0.891
+            ],
+            "angle": 0,
+            "content": "Figure 1: Land Rover Etiquette: Spoof instructional sticker produced by the Norsk Land Rover-klubb. Author's collection."
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.85,
+                0.956
+            ],
+            "angle": 0,
+            "content": "1"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.089,
+                0.794,
+                0.108
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.117,
+                0.72,
+                0.138
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.143,
+                0.392,
+                0.159
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.209,
+                0.262,
+                0.223
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.243,
+                0.843,
+                0.257
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.274,
+                0.846,
+                0.291
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.308,
+                0.829,
+                0.323
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.341,
+                0.826,
+                0.356
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.374,
+                0.821,
+                0.389
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.407,
+                0.83,
+                0.421
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.44,
+                0.847,
+                0.455
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.473,
+                0.835,
+                0.488
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.505,
+                0.805,
+                0.519
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.537,
+                0.831,
+                0.553
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.57,
+                0.411,
+                0.586
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.842,
+                0.236
+            ],
+            "angle": 0,
+            "content": "Membership of this community also often entails substantial knowledge, both artefactual and contextual, of the shared object of affection (Sudjic, 2008). Such observable manifestations of enthusiasm are highly revealing of the significance of subjective engagement, emotional attachment and ‘unsanctioned’ knowledge in design culture, and should therefore warrant the attention of design historians.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.25,
+                0.84,
+                0.564
+            ],
+            "angle": 0,
+            "content": "Much of our reaction to design as users and consumers is subjective. This ranges from the active disliking of particular designs ('this chair is uncomfortable', 'that's an ugly car'), through invisibility ('did you notice the cutlery you used to eat your dinner last night?'), to vague preferences ('I prefer the green one') and onto dedicated enthusiasm for particular artefacts ('The Spitfire is an iconic aircraft') (Author, 2013c). A network of interests exists in relation to the interpretation of materiality starting with the designers themselves through to users, and at times design historians and other academics. These groups exhibit differently nuanced behaviour in relation to their engagement in design, its implementation, consumption and history.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.578,
+                0.834,
+                0.892
+            ],
+            "angle": 0,
+            "content": "Those in design practice are often extremely enthusiastic about what they do. There is a strong sense amongst graphic designers, for example, that if they are not excited about their latest design they are not doing their job properly (Author, 2014). The level of enthusiasm the resulting designs instil in their users, on the other hand, varies greatly. At times people interact with things without realising they have done so; other times design awareness is more conscious, ranging from dislike or annoyance to satisfaction or pleasure (Norman, 1998; 2004; Keyte, 2013). Occasionally however, these same users will become aware of an artefact as something which triggers or represents experiences or emotions. This can manifest itself as an affection or appreciation of a particular piece of design through to what",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.851,
+                0.956
+            ],
+            "angle": 0,
+            "content": "2"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.088,
+                0.839,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.121,
+                0.797,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.153,
+                0.824,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.187,
+                0.794,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.22,
+                0.78,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.251,
+                0.807,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.283,
+                0.823,
+                0.301
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.154,
+                0.317,
+                0.828,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.351,
+                0.804,
+                0.364
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.382,
+                0.797,
+                0.397
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.417,
+                0.797,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.793,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.481,
+                0.8,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.514,
+                0.839,
+                0.53
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.546,
+                0.247,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.58,
+                0.835,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.613,
+                0.821,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.646,
+                0.832,
+                0.659
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.677,
+                0.826,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.711,
+                0.826,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.764,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.776,
+                0.748,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.809,
+                0.767,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.841,
+                0.822,
+                0.858
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.874,
+                0.82,
+                0.89
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.83,
+                0.136
+            ],
+            "angle": 0,
+            "content": "might be described as ‘full-blown enthusiasm’ or perhaps even as ‘object fetishism’ (Oddy, 2013).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.152,
+                0.843,
+                0.532
+            ],
+            "angle": 0,
+            "content": "Designers and users, then, seem both able and willing to accept enthusiasm into their understanding of material culture. Design historians, on the other hand, are much more reluctant to do so as it appears counter to the scholarly traditions of striving for an objective view. Although the historicist mantra of describing the past ‘wie es eigentlich gewesen’ (as it actually was) is long discarded as an elusive utopian ambition, the academic world’s quest for credibility has cast a spell of suspicion on everything subjective. Not only might this push the understanding of enthusiasm as a category of consumer behaviour into the background of design historical scholarship; it also conceals the fact that most design historians are enthusiasts themselves. What we choose to study, and how we go about that task, is—to varying degrees, of course—guided by our subjective preferences, responses and experiences, at times amounting to full-blown enthusiasm for our subject matter and object of study.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.545,
+                0.849,
+                0.859
+            ],
+            "angle": 0,
+            "content": "Enthusiasm is defined as being passionate about something, making it only a small step to the original sense of the amateur as a lover of something. This etymological excursion might go a long way in explaining why there has been so little enthusiasm for enthusiasm in academic design history: being an enthusiast is dangerously close to being an amateur (in the more pejorative, contemporary meaning of the word). For a discipline still having to legitimise its status as professional practice (Author, 2013a), the fear of being associated with amateurism is quite understandable. The realm of love and passion is intimately linked to the personal, to the private, thus fortifying the dichotomy between the objective and the subjective, between the professional and the amateur/enthusiast.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.85,
+                0.956
+            ],
+            "angle": 0,
+            "content": "3"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.825,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.12,
+                0.265,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.152,
+                0.821,
+                0.169
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.186,
+                0.834,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.219,
+                0.793,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.831,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.154,
+                0.285,
+                0.844,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.317,
+                0.824,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.351,
+                0.837,
+                0.364
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.382,
+                0.841,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.834,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.783,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.482,
+                0.819,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.515,
+                0.787,
+                0.53
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.546,
+                0.833,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.58,
+                0.763,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.613,
+                0.848,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.644,
+                0.773,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.677,
+                0.848,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.711,
+                0.789,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.786,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.776,
+                0.838,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.81,
+                0.819,
+                0.823
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.841,
+                0.577,
+                0.857
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.087,
+                0.851,
+                0.368
+            ],
+            "angle": 0,
+            "content": "However, design historians' fear of amateurism and enthusiasm in their own historical practice seems to be stronger than when they are studying the practice of design itself. There has in recent research in design history been a significant interest in the role of amateur knowledge and skills in the sphere of design practice (Atkinson, 2006; Beegan et al., 2008; Jackson, 2010; Shove et al., 2007), yet no work has been conducted on the role of amateur knowledge in the sphere of design history. This article seeks to address this lacuna, arguing for a more self-reflexive understanding of ‘unsanctioned’ forms of historical knowledge and their potential contribution to the writing of academic design history.",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.149,
+                0.414,
+                0.374,
+                0.431
+            ],
+            "angle": 0,
+            "content": "Unsanctioned Knowledge"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.447,
+                0.852,
+                0.86
+            ],
+            "angle": 0,
+            "content": "As part of his critical examinations of society’s power structures, Michel Foucault introduced the concept ‘subjugated knowledges’ as a means to acknowledge and mine the riches of those kinds of experiences and expertise that have been suppressed and ignored by the authorities and by authorized accounts: ‘by subjugated knowledges one should understand … a whole set of knowledges that have been disqualified as inadequate to their task or insufficiently elaborated: naive knowledges, located low down on the hierarchy, beneath the required level of cognition or scientificity.’ Arguing that this realm of experience and expertise has significant critical potential, Foucault elaborates on what he describes as ‘low-ranking knowledges, … unqualified, even directly disqualified knowledges … which involve what I would call a popular knowledge (le savoir des gens) though it is far from being a general commonsense knowledge, but is on the contrary a particular, local, regional knowledge, a differential knowledge incapable of unanimity’ (Foucault, 1980: 82).",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.944,
+                0.851,
+                0.956
+            ],
+            "angle": 0,
+            "content": "4"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.087,
+                0.83,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.121,
+                0.821,
+                0.136
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.154,
+                0.838,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.186,
+                0.846,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.219,
+                0.828,
+                0.232
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.251,
+                0.806,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.285,
+                0.846,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.155,
+                0.318,
+                0.824,
+                0.331
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.349,
+                0.437,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.415,
+                0.371,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.816,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.847,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.514,
+                0.832,
+                0.53
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.547,
+                0.849,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.58,
+                0.787,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.612,
+                0.822,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.645,
+                0.787,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.678,
+                0.828,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.71,
+                0.847,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.83,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.776,
+                0.818,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.809,
+                0.757,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.842,
+                0.706,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.087,
+                0.837,
+                0.236
+            ],
+            "angle": 0,
+            "content": "As in Foucault's examples, drawn from his classic histories of madness, sexuality and punishment, the kind of knowledge we have identified in the enthusiast's eye is 'popular', non-academic, unauthoritative, particular and dispersed. However, describing it as 'subjugated' would be an exaggeration. Therefore, we propose the related, but moderated term 'unsanctioned knowledge'.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.25,
+                0.846,
+                0.531
+            ],
+            "angle": 0,
+            "content": "Significantly, Foucault makes a case for combining subjugated knowledge with erudite knowledge as a key component in a methodology for exploring a more multivocal and polyvalent past. In fact, it is the very union of these two realms of knowledge that he terms genealogy (Foucault, 1980: 83). Because this latter term is notoriously difficult to define in a satisfactory manner, and because the overall mode of historical inquiry associated with it is controversial, we will not adopt it wholesale. However, we do believe that its basic tenet that combining sanctioned with unsanctioned knowledge will lead to improved historical understanding is well worth carrying forward.",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.149,
+                0.578,
+                0.571,
+                0.594
+            ],
+            "angle": 0,
+            "content": "Historian Enthusiasts and Enthusiast Historians"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.611,
+                0.848,
+                0.826
+            ],
+            "angle": 0,
+            "content": "There are (at least) four ways the enthusiast's eye meets design history: 1) occasionally, the enthusiast is also a professional historian—or vice versa. 2) More commonly, though, is it for the enthusiast to become an amateur historian of their object or field of interest. 3) A related, but more ‘open’ setting is where the enthusiast collects/organises source material (objects and/or textual/visual material) for use by professional historians. 4) Finally, as a variety of the former category, the enthusiast can act as informant for professional historians.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.84,
+                0.822,
+                0.891
+            ],
+            "angle": 0,
+            "content": "When the enthusiast and the professional historian are one and the same, a merger of the sanctioned knowledge of academic scholarship and the unsanctioned",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.85,
+                0.956
+            ],
+            "angle": 0,
+            "content": "5"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.211,
+                0.087,
+                0.79,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.12,
+                0.755,
+                0.136
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.154,
+                0.834,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.186,
+                0.794,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.218,
+                0.689,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.251,
+                0.813,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.285,
+                0.825,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.318,
+                0.81,
+                0.331
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.35,
+                0.827,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.837,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.843,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.448,
+                0.757,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.481,
+                0.84,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.513,
+                0.291,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.58,
+                0.567,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.612,
+                0.748,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.646,
+                0.821,
+                0.659
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.678,
+                0.81,
+                0.692
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.711,
+                0.845,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.825,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.776,
+                0.833,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.808,
+                0.536,
+                0.824
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.841,
+                0.814,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.875,
+                0.821,
+                0.888
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.087,
+                0.849,
+                0.86
+            ],
+            "angle": 0,
+            "content": "knowledge of enthusiast practices is neatly facilitated. To explore a specific example, when researching the early history of the Land Rover (an example of material culture with a sizable and enthusiastic following) it is of course the enthusiast movement that has lead the way in uncovering the minutiae of the very earliest vehicles built from April 1948. This minutia may seem initially to be only of interest to the dedicated enthusiast, however if the enthusiast is also a design historian such detail can be easily identified and its significance assessed in relation to other evidence applied to boarder themes, in this case with regard to how legends build up around some artefacts. For instance, a key phrase that repeatedly appears with regard to early Land Rover models is that they were regarded as stopgap products by the manufacturer, i.e. temporary and short-lived. Sixty-five years later this shift from stopgap to automotive icon can be seen as an heroic struggle befitting of this dependable and plucky British vehicle (Robson, 1976). However this popularly accepted ‘fact’ about the vehicle seemed to contradict contemporary Rover company minutes, which discuss large-scale interest in the vehicle before it had reached production in 1948. Further evidence was required. Painstaking research by a member of the Land Rover Series 1 Club using the original engineering drawings held in the company archive revealed that the bulkhead between the cab and engine (a structural component in the Land Rover) soon moved away from a fabricated construction to a pressed steel design requiring a large and expensive press tool (Bishop, 2011). This speeded the means of construction but would only payback over the longer term – the antithesis of what would be done for a temporary stopgap. This apparently tiny detail may only be one small example of how the enthusiast’s specific research can help that of the design historian when reaching broader conclusions. But such details can be missed if the",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.944,
+                0.85,
+                0.956
+            ],
+            "angle": 0,
+            "content": "6"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.088,
+                0.841,
+                0.104
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.121,
+                0.841,
+                0.138
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.153,
+                0.843,
+                0.17
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.186,
+                0.822,
+                0.203
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.218,
+                0.811,
+                0.235
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.251,
+                0.848,
+                0.268
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.285,
+                0.847,
+                0.302
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.317,
+                0.826,
+                0.334
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.35,
+                0.848,
+                0.367
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.383,
+                0.849,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.415,
+                0.843,
+                0.434
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.148,
+                0.448,
+                0.803,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.831,
+                0.498
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.514,
+                0.833,
+                0.531
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.546,
+                0.776,
+                0.563
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.579,
+                0.822,
+                0.596
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.613,
+                0.797,
+                0.63
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.645,
+                0.808,
+                0.662
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.677,
+                0.839,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.711,
+                0.748,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.743,
+                0.813,
+                0.761
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.777,
+                0.83,
+                0.794
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.811,
+                0.816,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.842,
+                0.816,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.817,
+                0.136
+            ],
+            "angle": 0,
+            "content": "historian is not engaging with enthusiasts whether as an ‘outsider’ or as enthusiast him or herself.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.152,
+                0.84,
+                0.466
+            ],
+            "angle": 0,
+            "content": "As we have seen above, some enthusiasts—often in the capacity of collectors—produce literature on the subject of their enthusiasm. Such accounts can be voluminous, and painstakingly detailed—and accuracy is a prime virtue. Although much of this work would not meet the standards and conventions of academic literature—e.g. because it is normally little concerned with empirical contextualization or with theoretical positions and methodological concerns—it can nevertheless have great scholarly value. This is especially the case when researching the history of objects and object-types outside the canons and conventions of design history, where both secondary literature and documentary evidence may be scarce (Author, 2012).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.48,
+                0.848,
+                0.826
+            ],
+            "angle": 0,
+            "content": "The lack of engagement with literature from ‘the other camp’ is mutual, though. Collector-enthusiasts rarely engage in texts written for an academic audience, for obvious reasons: ‘Collectors are mainly collecting as a form of escapism, the last thing they want to do in their free time is read heavyweight theoretical discourse about the meta-context of what they collect, in the main they want to acquire more and “better” objects and use literature that facilitates this process’ (Oddy, 2013). Furthermore, an academic discussing an artefact is unlikely to be legitimised amongst enthusiasts as they rarely have direct experience of the object they are analysing. Looking at Wiebe Bijker’s influential study of the development of the rear driven bicycle as an exception to the collector historians’ general disinterest in academic literature (Bijker, 1997), Nicholas Oddy explored this issue further:",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.85,
+                0.956
+            ],
+            "angle": 0,
+            "content": "7"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.815,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.12,
+                0.27,
+                0.133
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.153,
+                0.756,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.187,
+                0.828,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.218,
+                0.84,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.78,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.285,
+                0.709,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.317,
+                0.828,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.349,
+                0.835,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.83,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.814,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.448,
+                0.278,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.481,
+                0.792,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.515,
+                0.843,
+                0.53
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.547,
+                0.835,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.58,
+                0.802,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.611,
+                0.819,
+                0.629
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.645,
+                0.797,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.678,
+                0.845,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.711,
+                0.802,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.81,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.777,
+                0.81,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.808,
+                0.696,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.193,
+                0.086,
+                0.852,
+                0.269
+            ],
+            "angle": 0,
+            "content": "Its reception was negative, principally because Bijker had made the heinous mistake (to collector historians at least) of being factually inaccurate in his history of the machines themselves ..., thus discrediting the rest of the content, no matter how impressive its theorising was. Rather ironically, Bijker had become a victim of the linear, technologically led histories he set out to question (Oddy, 2013).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.315,
+                0.85,
+                0.63
+            ],
+            "angle": 0,
+            "content": "This is not an argument for design historians to necessarily become enthusiasts for the artefacts being studied however; the default criticism of subjectivity in historical scholarship could be wheeled out against such a position. The interesting point in this case is rather the at times impressive rigidity of the unsanctioned knowledge produced by enthusiasts. In addition there is a lesson to be learned about the perils of making assumptions about e.g. details of an object's construction—perils which can be avoided with improved personal experience with it (Meikle, 1998). So, if not full-blown enthusiasts, design historians can still benefit significantly from subjective experience, further buttressed by appropriate attention to the knowledge produced by collector historians and other enthusiasts.",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.676,
+                0.502,
+                0.693
+            ],
+            "angle": 0,
+            "content": "Enthusiasts as Curators and Informants"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.709,
+                0.84,
+                0.859
+            ],
+            "angle": 0,
+            "content": "Although written accounts represent a significant form of unsanctioned knowledge, other forms of information are even more prevalent amongst enthusiasts, particularly artefactual and oral sources. Through their active and personal engagement with historical artefacts, enthusiasts become custodians of history. Their activities are sometimes so organised as to aspire to sanctioned forms of knowledge, as when",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.851,
+                0.956
+            ],
+            "angle": 0,
+            "content": "8"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.198,
+                0.088,
+                0.811,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.198,
+                0.121,
+                0.802,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.197,
+                0.153,
+                0.836,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.198,
+                0.186,
+                0.796,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.197,
+                0.218,
+                0.85,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.197,
+                0.251,
+                0.313,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.318,
+                0.845,
+                0.331
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.35,
+                0.802,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.842,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.417,
+                0.848,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.448,
+                0.823,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.482,
+                0.788,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.514,
+                0.812,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.547,
+                0.808,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.58,
+                0.837,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.612,
+                0.485,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.678,
+                0.498,
+                0.691
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.711,
+                0.825,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.836,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.776,
+                0.797,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.809,
+                0.801,
+                0.824
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.842,
+                0.796,
+                0.857
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.086,
+                0.846,
+                0.136
+            ],
+            "angle": 0,
+            "content": "enthusiast associations set up and run museums that, at least to the casual visitor, may be hard to distinguish from conventional professional museums. (Figure 3)",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.212,
+                0.182,
+                0.788,
+                0.452
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.172,
+                0.47,
+                0.827,
+                0.496
+            ],
+            "angle": 0,
+            "content": "Figure 2: From the exhibition hall at the Oslo Tramway Museum, an institution run entirely by enthusiasts. Photo: Author."
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.54,
+                0.83,
+                0.821
+            ],
+            "angle": 0,
+            "content": "Enthusiasts thus take on the roles of curators, conservationists and archivists. The collections and archives held in such institutions can be as valuable to professional historians as those held in their official sister institutions; even more so at times, as these enthusiasts' museums are normally more specialized and dedicated to material only sparsely represented in professional museums (Author, 2012; Morris, 2013). Occasionally, the two spheres meet, as when private collectors donate their collections to professional museums—a situation that may highlight discrepancies between the unsanctioned knowledge and values of the enthusiast collector and the sanctioned knowledge and professional ethos of the historian curator.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.835,
+                0.848,
+                0.885
+            ],
+            "angle": 0,
+            "content": "Without going to the extremes of establishing a museum, most enthusiasts and collectors are still eager to share their knowledge and materials, and do so in various",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.836,
+                0.943,
+                0.85,
+                0.956
+            ],
+            "angle": 0,
+            "content": "9"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.088,
+                0.845,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.121,
+                0.755,
+                0.134
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.54,
+                0.81,
+                0.556
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.574,
+                0.82,
+                0.59
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.607,
+                0.822,
+                0.622
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.64,
+                0.831,
+                0.654
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.673,
+                0.808,
+                0.688
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.707,
+                0.758,
+                0.72
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.738,
+                0.816,
+                0.754
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.771,
+                0.821,
+                0.786
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.803,
+                0.711,
+                0.819
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.837,
+                0.846,
+                0.851
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.869,
+                0.833,
+                0.883
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.851,
+                0.171
+            ],
+            "angle": 0,
+            "content": "ways. Many participate in fairs, meetings and other events. Some are more than happy to open up their homes and workshops to likeminded people, be they amateurs or professional historians. (Figure 4)",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.208,
+                0.249,
+                0.81,
+                0.493
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.155,
+                0.533,
+                0.845,
+                0.584
+            ],
+            "angle": 0,
+            "content": "Figure 3: Art historian and enthusiast Hans-Henrik Egede-Nissen curated an exhibition on the DBS Kombi mini-bicycle at the Oslo School of Architecture and Design in 2011. The exhibited bicycles came from the comprehensive collection of the collector, enthusiast, amateur historian and bicycle repairman Einar Bowitz. Photo: Geir A. Rybakken ∅rslien."
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.628,
+                0.851,
+                0.746
+            ],
+            "angle": 0,
+            "content": "In recent years online discussion forums and social media have become invaluable sources of enthusiast knowledge—tracking down the exact production year of a specific bicycle took about five minutes with the help of an enthusiast Facebook group (Author, 2013b).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.76,
+                0.84,
+                0.909
+            ],
+            "angle": 0,
+            "content": "Enthusiast collectors may also be considered de facto curators of design history, further complicating the relations between the professional and the amateur, between the sanctioned and the unsanctioned. Combining personal enthusiasm and business acumen with a sense of cultural heritage work, the entrepreneurs behind the Oslo retro coffee and cocktail bar-cum-vintage design store Fuglen ('The Bird')",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.942,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "10"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.848,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.12,
+                0.808,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.154,
+                0.425,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.63,
+                0.79,
+                0.643
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.662,
+                0.848,
+                0.678
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.696,
+                0.835,
+                0.71
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.729,
+                0.339,
+                0.743
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.762,
+                0.792,
+                0.775
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.794,
+                0.831,
+                0.809
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.826,
+                0.819,
+                0.841
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.861,
+                0.834,
+                0.873
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.892,
+                0.797,
+                0.907
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.087,
+                0.849,
+                0.4
+            ],
+            "angle": 0,
+            "content": "recently teamed up with Norway’s premier auction house, Blomqvist, to set up the sales exhibition Norwegian Icons: Important Norwegian Design from the Era 1940-1975. This commercial context makes the event distinctly different from a similar exhibition organised by a conventional museum, for instance. Nevertheless, with a stated ambition of ‘rais[ing] international awareness of Norway’s significant contribution to the Scandinavian Mid-Century period, alongside that of Denmark, Sweden and Finland’ (Linder, 2013: 15), the initiative was warmly welcomed by the governmentally funded institution charged with the promotion of Norwegian design, the Norwegian Centre for Design and Architecture, and subsequently shown in Tokyo and New York.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.414,
+                0.849,
+                0.861
+            ],
+            "angle": 0,
+            "content": "Whereas the above example goes a long way in moving enthusiast knowledge into the official, public discourse of design history, collectors can take on the role of curators also in more modest, private settings. In her research on the role of collecting ‘kiwiana’ in the cultivation of New Zealand national identity, Claudia Bell interviewed collectors of Crown Lynn ceramics. These mundane products are considered iconic of the nation’s industrial heritage and relics of a recent past when New Zealand had a relatively self-sufficient consumer goods industry, and Bell argues that the widespread collecting of these artefacts is an attempt at preserving this legacy: ‘Each of these collectors truly saw themselves as actively contributing to the preservation of the material history of a nation. Their own “subjective sentiments” harmonized strongly with received collective memories’ (Bell, 2013: 56). These enthusiasts can thus be considered as curators of design history, effectively moving this otherwise official, public and professional capacity into the sphere of the personal, particular, popular and nostalgic.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.85,
+                0.957
+            ],
+            "angle": 0,
+            "content": "11"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.817,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.12,
+                0.828,
+                0.136
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.153,
+                0.811,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.186,
+                0.818,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.219,
+                0.77,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.251,
+                0.81,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.283,
+                0.834,
+                0.301
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.317,
+                0.834,
+                0.334
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.35,
+                0.846,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.276,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.211,
+                0.415,
+                0.842,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.449,
+                0.834,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.845,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.154,
+                0.515,
+                0.753,
+                0.528
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.546,
+                0.779,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.579,
+                0.826,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.614,
+                0.791,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.645,
+                0.844,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.678,
+                0.833,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.711,
+                0.816,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.744,
+                0.799,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.777,
+                0.824,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.81,
+                0.773,
+                0.824
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.841,
+                0.496,
+                0.858
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.854,
+                0.466
+            ],
+            "angle": 0,
+            "content": "Beyond their role as curators, enthusiasts also make highly valuable informants because of the disproportionately large and detailed information they possess on the given topic. Of course, this very enthusiasm is also a challenge to the historian in methodological terms, as it may make them particularly prone to promoting a specific version of the events—but this problem is by no means restricted to enthusiasts (Sandino and Partington, 2013). In interviews with enthusiasts for instance there is the ever present danger they will ‘spin-off’ at a tangent from the question asked as they revel in the opportunity to not only discuss the object of their affection, but also demonstrate their depth of knowledge which has now apparently been legitimised by interest from an historian. However this can at times reveal aspects of the story that might otherwise go unnoticed, therefore the historian needs to consider carefully when to let the enthusiast expand and when to rein them in.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.479,
+                0.84,
+                0.893
+            ],
+            "angle": 0,
+            "content": "Even if one’s informants are not full-blown enthusiasts in the most dedicated form, a certain level of enthusiasm for the topic at hand—both from the interviewer and the interviewee—is often indispensable when conducting oral history. Siv Ringdal’s ethnological study of how non-permanent work migration from a small Norwegian rural town and New York during the better part of the twentieth century created an exotic enclave of ‘Americana astray’ relied heavily on her ample personal experience with this phenomenon from her upbringing and family, and would hardly be possible without the widespread pride, nostalgia and enthusiasm for this heritage throughout the local community (Ringdal, 2014). This enthusiasm for the topic, and by extension the likely detailed knowledge of it by the historian themselves, can greatly improve communication with the amateur enthusiast as trust is developed as the interviewee accepts the historian as having ‘real’ knowledge of the artefact or event in question. This can lead to aspects of the story that might otherwise go",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "12"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.088,
+                0.759,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.121,
+                0.8,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.153,
+                0.83,
+                0.169
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.186,
+                0.77,
+                0.202
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.219,
+                0.849,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.253,
+                0.798,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.286,
+                0.805,
+                0.299
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.317,
+                0.824,
+                0.333
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.349,
+                0.823,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.793,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.417,
+                0.847,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.447,
+                0.781,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.481,
+                0.835,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.515,
+                0.826,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.547,
+                0.781,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.58,
+                0.81,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.612,
+                0.825,
+                0.629
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.645,
+                0.836,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.678,
+                0.834,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.711,
+                0.828,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.744,
+                0.828,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.777,
+                0.799,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.809,
+                0.828,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.842,
+                0.81,
+                0.857
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.874,
+                0.785,
+                0.891
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.086,
+                0.82,
+                0.136
+            ],
+            "angle": 0,
+            "content": "unnoticed, being identified and woven in as the historian considers both the macro and the micro.",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.184,
+                0.506,
+                0.202
+            ],
+            "angle": 0,
+            "content": "The Enthusiast's Eye: A Multifocal Lens"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.217,
+                0.853,
+                0.466
+            ],
+            "angle": 0,
+            "content": "It should be clear now, then, that individuals and enthusiast groups dedicated to particular aspects of material culture frequently emerge and manifest themselves in a variety of ways; whether it be clubs, individuals collecting particular items they take an interest in, or re-enactors interacting with objects from the past. These interested groups or individuals can hold considerable knowledge and expertise about an artefact and its history—the most characteristic of which is probably what Oddy calls ‘[the] experiential knowledge of collecting and its methodologies acquired through ownership of the things’ (Oddy, 2013).",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.196,
+                0.51,
+                0.802,
+                0.802
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.163,
+                0.819,
+                0.837,
+                0.857
+            ],
+            "angle": 0,
+            "content": "Figure 4: A Land Rover Defender on the overland trail in central Algeria, 2010. This type of experiential knowledge is essential to fully appreciate the phenomenological, social and cultural significance of this design historical artefact. Author's collection."
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "13"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.816,
+                0.101
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.12,
+                0.268,
+                0.134
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.185,
+                0.502,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.218,
+                0.795,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.252,
+                0.838,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.285,
+                0.833,
+                0.299
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.317,
+                0.826,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.35,
+                0.85,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.384,
+                0.825,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.417,
+                0.771,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.466,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.087,
+                0.84,
+                0.334
+            ],
+            "angle": 0,
+            "content": "However, the term ‘enthusiast’ carries with it connotations of the passionate amateur and by implication unstructured knowledge, subjectivity, selectivity and nostalgia. These personal interests usually form the parallel world of ‘hobbies and interests’ where many spend considerable time and money, and though unpaid and without obligation, often feel highly motivated and deeply engaged in a particular pastime. Are there, therefore, characteristics particular to some artefacts that mean an inanimate object can become a fascination to some, and what might this tell us about material culture as viewed through the enthusiast’s eye?",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.349,
+                0.846,
+                0.596
+            ],
+            "angle": 0,
+            "content": "The professional ethos and analytical conventions of historical scholarship can make it difficult to put aside potential prejudices about the nature of enthusiasm, but doing just that is necessary if we are to better understand the nature of enthusiasm in relation to material culture. If too ready to link the ‘enthusiast’ to ideas of ‘celebration’ or irrelevant ‘niche interests’ design historians are ignoring factors that can help explain the cultural resonance of some artefacts in relation to others as well as underestimate the value of archival material held in private collections that can be rich sources for design historical research.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.611,
+                0.832,
+                0.86
+            ],
+            "angle": 0,
+            "content": "Equally important, though, is the self-reflexive lesson to be learned: Acknowledging that one's own research, at least initially, might be driven by enthusiasm for a topic may mean we need to reappraise the word and examine its merits rather than pretend that our enthusiasms do not influence our research or that enthusiasts do not have something to offer the academic study of material culture. Enthusiasms, or the examination of other people's or group's enthusiasms, can provide an alternative starting point for research that from the outset acknowledges the complex personal relationship we have with objects.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "14"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.21,
+                0.087,
+                0.827,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.121,
+                0.803,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.153,
+                0.814,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.187,
+                0.818,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.219,
+                0.813,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.842,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.284,
+                0.836,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.317,
+                0.605,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.349,
+                0.847,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.383,
+                0.832,
+                0.397
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.834,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.747,
+                0.462
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.481,
+                0.834,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.515,
+                0.833,
+                0.528
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.547,
+                0.834,
+                0.561
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.58,
+                0.491,
+                0.593
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.211,
+                0.613,
+                0.76,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.645,
+                0.773,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.677,
+                0.808,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.712,
+                0.827,
+                0.725
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.743,
+                0.811,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.777,
+                0.787,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.809,
+                0.823,
+                0.825
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.842,
+                0.603,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.087,
+                0.848,
+                0.63
+            ],
+            "angle": 0,
+            "content": "The assumption that all enthusiasts, collectors and amateur historians are dilettantes with no real commitment or structured knowledge means that professional historians neglect a useful resource for their research. Historians have often underestimated enthusiasts and what, sometime unwittingly, they reveal about material culture. The enthusiast can make the transparent visible by selectively highlighting examples of material culture, and as a by-product of their personal interest, encourage academics to look again at an artefact and consider its significance. Enthusiasts, or one’s personal enthusiasms, can flag-up areas of potential research that design historians might at first consider unworthy of examination. As historians we are likely to discount individual eccentric collectors of the mundane such as traffic cones or tea cosies. However, if there is an observable, or even measurable, clustering of subjective personal opinions this pattern or phenomenon may be both significant and revealing if examined. It is not so much subscribing to ‘the wisdom of the crowd’—an approach an academic is likely to resist—but rather being aware that a group or an enthusiastic individual may highlight an aspect of material culture previously ignored or undervalued by historians, which therefore provides a useful starting point for new research.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.644,
+                0.845,
+                0.858
+            ],
+            "angle": 0,
+            "content": "To give an emerging example: one might examine 3D printing and the growing communities of on-line enthusiasts who are beginning to create and share data files of virtual objects that can now be made physical using the new technology. This type of technology has the potential to significantly change our relationship with material culture in much the same way the Internet has changed our relationship with information. These enthusiast groups, though currently niche, highlight this emerging shift in our interaction with materiality in a concentrated form. The design historian",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "15"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.087,
+                0.801,
+                0.104
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.121,
+                0.84,
+                0.136
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.154,
+                0.761,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.187,
+                0.782,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.219,
+                0.786,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.791,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.284,
+                0.745,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.317,
+                0.85,
+                0.333
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.35,
+                0.818,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.811,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.778,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.817,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.82,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.514,
+                0.826,
+                0.53
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.547,
+                0.804,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.58,
+                0.808,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.612,
+                0.544,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.213,
+                0.646,
+                0.78,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.678,
+                0.817,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.71,
+                0.836,
+                0.727
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.743,
+                0.842,
+                0.759
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.777,
+                0.839,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.808,
+                0.842,
+                0.826
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.842,
+                0.828,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.086,
+                0.831,
+                0.137
+            ],
+            "angle": 0,
+            "content": "can then look for historic parallels in the democratisation of design to better explain the emerging phenomenon and its possible consequences (Knott, 2013).",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.185,
+                0.412,
+                0.201
+            ],
+            "angle": 0,
+            "content": "Enthusiasms and Experiences"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.217,
+                0.845,
+                0.63
+            ],
+            "angle": 0,
+            "content": "Direct experience of, or interaction with, an artefact leads to a different and often more profound understanding of the object. It is rather a cliché but the Chinese proverb, ‘What I hear I forget, what I see I remember, what I do I understand’ goes some way to explaining the advantage of this direct interaction. Experimental archaeologists have long known this and regularly reconstruct historical artefacts or whole environments to better understand their use and limitations. Likewise, anthropologists will immerse themselves in an environment or culture for long periods for similar reasons. Even historians, both of technology and of design, have pointed out how the value of ‘hands-on’ experiential knowledge to historical scholarship has been gravely underestimated (Corn, 1996; Walker, 1989: 5). Yet design historians spend extended periods of time using the artefact they are studying far too infrequently, despite the relatively easy access to many of these items (Author, 2013b).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.643,
+                0.849,
+                0.892
+            ],
+            "angle": 0,
+            "content": "Interacting with the artefact is usually fundamental to the enthusiast, however. For example, for many classic and vintage car enthusiasts it is not enough to only study the vehicle and its history. They want to own it, use it and experience how the artefact feels in use. As Oddy points out, though, ‘of all the approaches to objects that can be had from collector/enthusiasts, this is the most problematic for the academic to engage with on the same level because it is so personal and subjective’ (Oddy, 2013). We would do well to overcome this reluctance, however, because such visceral interaction, though subjective and hard to define, can be a starting point for",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "16"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.087,
+                0.828,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.121,
+                0.73,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.186,
+                0.409,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.219,
+                0.808,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.788,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.286,
+                0.822,
+                0.299
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.317,
+                0.778,
+                0.333
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.35,
+                0.826,
+                0.364
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.382,
+                0.77,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.417,
+                0.785,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.826,
+                0.464
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.771,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.514,
+                0.803,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.546,
+                0.833,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.579,
+                0.846,
+                0.596
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.612,
+                0.215,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.646,
+                0.843,
+                0.659
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.677,
+                0.808,
+                0.694
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.71,
+                0.83,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.843,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.777,
+                0.845,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.81,
+                0.84,
+                0.824
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.843,
+                0.791,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.874,
+                0.76,
+                0.89
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.851,
+                0.17
+            ],
+            "angle": 0,
+            "content": "understanding the characteristics of an emotive artefact beyond the theoretical and can inform our understanding of why a design ultimately carries its particular value complexes.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.185,
+                0.848,
+                0.86
+            ],
+            "angle": 0,
+            "content": "This use of an historic artefact can also lead to a change in the way it is perceived. The object moves out of potential obsolescence or being perceived as a static museum piece, to become an object inhabiting the world now and our understanding or perception of it changes as a result. For instance, in interview, a senior designer at Land Rover described the Defender, with not a little irony, as: ‘a classic car you can buy new!’ (Crowley-Palmer, 2012). To take a much older automotive artefact, an Edwardian car, and see it used on a modern road at an event such as the annual ‘London to Brighton Veteran Car Run’ in the south of England, shifts ones thinking about such a vehicles place in history. The exposure of the occupants to the elements, the smile or grimace on their face depending on the weather conditions, the slowness (or sometimes surprising speed), the smell, the noise all challenge the bystanders received understanding of ‘vintage’. This expanding of one’s perception to embrace the subjective can also be experienced by the design historian if they interact with an artefact directly. The ‘presence of the past’ is all around. A fascinating example can be found in Milan, where 200 of the 500 ‘tipo 28’ trams built in 1927-1930 are still in operation. Stepping into an 85-year-old tram in the midst of contemporary city life is an exercise in historical awareness to historians and non-historians alike—even to passengers who are not tram cognoscenti, and constitutes one of many examples of what David Edgerton has called ‘the shock of the old’ (Edgerton, 2006). Such enthusiastic experience may then prompt new questions and lines of investigation into material culture.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.956
+            ],
+            "angle": 0,
+            "content": "17"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.849,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.119,
+                0.793,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.153,
+                0.245,
+                0.169
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.186,
+                0.788,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.218,
+                0.816,
+                0.236
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.251,
+                0.762,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.284,
+                0.81,
+                0.302
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.317,
+                0.823,
+                0.334
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.35,
+                0.775,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.382,
+                0.828,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.415,
+                0.818,
+                0.433
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.448,
+                0.788,
+                0.466
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.786,
+                0.499
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.514,
+                0.848,
+                0.531
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.546,
+                0.827,
+                0.563
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.581,
+                0.805,
+                0.596
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.612,
+                0.807,
+                0.629
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.645,
+                0.839,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.678,
+                0.823,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.711,
+                0.84,
+                0.728
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.801,
+                0.761
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.776,
+                0.823,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.808,
+                0.782,
+                0.826
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.841,
+                0.609,
+                0.858
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.086,
+                0.385,
+                0.104
+            ],
+            "angle": 0,
+            "content": "Engaging with Enthusiasts"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.118,
+                0.852,
+                0.597
+            ],
+            "angle": 0,
+            "content": "Viewing material culture through the enthusiast's eye may provide a new or additional perspective to the design historian. Enthusiasts can, however, be highly selective both with regard to historic periods as well as the particular artefacts with which they engage, even if their interests are diverse and the knowledge often considerable. So for example you will find individuals who enthuse about a very particular type of artefact, a specific car for example. But equally you will find enthusiasts focusing on a range of related artefacts, from valve radios to old garden implements. The borders of an enthusiast's interests may be affected by many factors: budget, availability of examples, background etc. This means the expertise individuals and enthusiast groups hold and the artefacts they enthuse about, are often a mosaic of specialist interests. These constituent pieces may contain vast amounts of detail and archival material but other pieces required to construct the over-all picture are missing altogether. The enthusiast may be unaware, or downplay, the significance of these missing pieces and wish to expand their narrative for a given artefact further than the evidence can support.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.611,
+                0.845,
+                0.76
+            ],
+            "angle": 0,
+            "content": "This is where and why Foucault's insistence on the union of unsanctioned and sanctioned knowledge becomes crucial. The professional historian's contextual understanding, theoretical references, methodological repertoire and source criticism is essential in guiding the focus of the enthusiast's eye, thereby sanctioning unsanctioned knowledge.",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.808,
+                0.251,
+                0.823
+            ],
+            "angle": 0,
+            "content": "Conclusion"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.84,
+                0.85,
+                0.89
+            ],
+            "angle": 0,
+            "content": "We are still at the early stages of examining enthusiasm in relation to material culture, and it seems there is much to investigate. There is still only a small and rather",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "18"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.382,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.12,
+                0.767,
+                0.136
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.153,
+                0.813,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.187,
+                0.82,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.219,
+                0.78,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.802,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.284,
+                0.788,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.318,
+                0.822,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.35,
+                0.845,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.383,
+                0.847,
+                0.397
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.842,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.828,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.482,
+                0.849,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.513,
+                0.815,
+                0.531
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.547,
+                0.837,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.58,
+                0.326,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.613,
+                0.843,
+                0.626
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.646,
+                0.792,
+                0.659
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.677,
+                0.836,
+                0.692
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.711,
+                0.759,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.744,
+                0.355,
+                0.757
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.809,
+                0.248,
+                0.823
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.841,
+                0.845,
+                0.855
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.874,
+                0.779,
+                0.888
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.85,
+                0.269
+            ],
+            "angle": 0,
+            "content": "scattered collection of research relating to design and the enthusiast (and the word is seldom mentioned specifically). However, the recent claim that ‘Historians should not shun subjectivity and personal experience, but rather investigate its methodological and historiographical potential’ (Author, 2013b) allows ample space for further exploration of what the enthusiast’s eye can contribute to design historical scholarship.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.283,
+                0.848,
+                0.663
+            ],
+            "angle": 0,
+            "content": "Increased interest in the interplay between enthusiasts and artefacts is emerging, whether it is the design historians themselves using their own areas of enthusiasm as a starting point or exploring the focuses of special interest groups. There is also an increased willingness to critically evaluate commonly used, but subjective, terms such as ‘iconic’, ‘classic’ and ‘enthusiast’ in an academic setting (Lees-Maffei, 2014; Olsen, 2010). Most designers are used to considering the user perspective in their work, and indeed are trained to do so. Correspondingly, historians are increasingly interested in ‘how users matter’ (Oudshoorn and Pinch, 2003). Therefore, if the enthusiast is a user of historic artefacts, perhaps the time is right for design historians to incorporate these forms of subjective user experiences into their analyses and grapple with the consequences as an additional means of understanding our complex relationship with material culture.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.943,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "19"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.088,
+                0.832,
+                0.101
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.121,
+                0.849,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.153,
+                0.824,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.186,
+                0.792,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.218,
+                0.752,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.252,
+                0.248,
+                0.267
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.212,
+                0.286,
+                0.772,
+                0.299
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.317,
+                0.804,
+                0.332
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.349,
+                0.802,
+                0.366
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.383,
+                0.797,
+                0.398
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.416,
+                0.816,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.448,
+                0.817,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.845,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.514,
+                0.788,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.545,
+                0.834,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.58,
+                0.83,
+                0.595
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.613,
+                0.835,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.646,
+                0.531,
+                0.661
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.148,
+                0.086,
+                0.25,
+                0.103
+            ],
+            "angle": 0,
+            "content": "References"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.118,
+                0.821,
+                0.169
+            ],
+            "angle": 0,
+            "content": "Atkinson, Paul, ed. 2006. Do It Yourself: Democracy and Design. Special Issue of Journal of Design History 19(1).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.184,
+                0.268,
+                0.201
+            ],
+            "angle": 0,
+            "content": "Author. 2012.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.217,
+                0.276,
+                0.233
+            ],
+            "angle": 0,
+            "content": "Author. 2013a.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.25,
+                0.277,
+                0.265
+            ],
+            "angle": 0,
+            "content": "Author. 2013b.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.283,
+                0.275,
+                0.299
+            ],
+            "angle": 0,
+            "content": "Author. 2013c.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.315,
+                0.267,
+                0.331
+            ],
+            "angle": 0,
+            "content": "Author. 2014.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.348,
+                0.805,
+                0.366
+            ],
+            "angle": 0,
+            "content": "Beegan, Gerry, Paul Atkinson and Deborah Sugg Ryan, eds. 2008. Ghosts of the",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.381,
+                0.826,
+                0.398
+            ],
+            "angle": 0,
+            "content": "Profession: Amateur, Vernacular and Dilettante Practices and Modern",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.413,
+                0.713,
+                0.432
+            ],
+            "angle": 0,
+            "content": "Design. Special Issue of Journal of Design History 21(4).",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.446,
+                0.838,
+                0.463
+            ],
+            "angle": 0,
+            "content": "Bell, Claudia. 2013. “Collectors as Guardians of National Artifacts.” Home Cultures",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.479,
+                0.357,
+                0.496
+            ],
+            "angle": 0,
+            "content": "10(1): 43-62.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.511,
+                0.791,
+                0.53
+            ],
+            "angle": 0,
+            "content": "Bijker, Wiebe E. 1997. Of Bicycles, Bakelites, and Bulbs: Toward a Theory of",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.544,
+                0.694,
+                0.562
+            ],
+            "angle": 0,
+            "content": "Sociotechnical Change. Cambridge, Mass.: MIT Press.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.577,
+                0.85,
+                0.595
+            ],
+            "angle": 0,
+            "content": "Bishop, Michael. 2011. They Found Our Engineer: The Story of Arthur Goddard, The",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.61,
+                0.801,
+                0.628
+            ],
+            "angle": 0,
+            "content": "Land Rover's First Engineer. Milton Keynes: AuthorHouse UK Ltd",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.643,
+                0.851,
+                0.661
+            ],
+            "angle": 0,
+            "content": "Corn, Joseph J. 1996. “Object Lessons/Object Myths? What Historians of Technology",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.676,
+                0.837,
+                0.693
+            ],
+            "angle": 0,
+            "content": "Learn from Things.\" In Learning From Things: Method and Material of",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.708,
+                0.751,
+                0.726
+            ],
+            "angle": 0,
+            "content": "Material Culture Studies, edited by W. David Kingery, 35-54.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.741,
+                0.648,
+                0.759
+            ],
+            "angle": 0,
+            "content": "Washington, D.C.: Smithsonian Institution Press.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.774,
+                0.851,
+                0.826
+            ],
+            "angle": 0,
+            "content": "Crathorne, Roger (Head of Technical Communications at Land Rover and an engineer at the company since 1964), interview with the Author, 7 \\( ^{th} \\) August 2009.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.824,
+                0.942,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "20"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.087,
+                0.247,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.121,
+                0.817,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.244,
+                0.152,
+                0.511,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.186,
+                0.264,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.218,
+                0.273,
+                0.233
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.251,
+                0.274,
+                0.265
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.284,
+                0.273,
+                0.298
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.316,
+                0.265,
+                0.33
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.349,
+                0.802,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.383,
+                0.822,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.415,
+                0.71,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.448,
+                0.834,
+                0.462
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.481,
+                0.355,
+                0.498
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.513,
+                0.787,
+                0.528
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.547,
+                0.69,
+                0.56
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.579,
+                0.846,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.613,
+                0.797,
+                0.626
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.643,
+                0.846,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.678,
+                0.831,
+                0.692
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.71,
+                0.748,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.743,
+                0.644,
+                0.757
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.776,
+                0.849,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.807,
+                0.833,
+                0.823
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.825,
+                0.103
+            ],
+            "angle": 0,
+            "content": "Crowley-Palmer, Peter (Senior Designer at Jaguar Land Rover), interview with the",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.117,
+                0.456,
+                0.136
+            ],
+            "angle": 0,
+            "content": "Author, 3 \\( ^{rd} \\) January 2012.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.151,
+                0.835,
+                0.169
+            ],
+            "angle": 0,
+            "content": "Edgerton, David. 2006. The Shock of the Old: Technology and Global History Since",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.184,
+                0.49,
+                0.201
+            ],
+            "angle": 0,
+            "content": "1900. London: Profile Books.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.217,
+                0.833,
+                0.234
+            ],
+            "angle": 0,
+            "content": "Foucault, Michel. 1980. Power/Knowledge: Selected Interviews and Other Writings",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.249,
+                0.674,
+                0.266
+            ],
+            "angle": 0,
+            "content": "1972-1977. Colin Gordon, ed. New York: Pantheon.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.282,
+                0.848,
+                0.3
+            ],
+            "angle": 0,
+            "content": "Jackson, Andrew. 2010. “Constructing at Home: Understanding the Experience of the",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.315,
+                0.647,
+                0.332
+            ],
+            "angle": 0,
+            "content": "Amateur Maker\", Design and Culture 2(1): 5-26.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.348,
+                0.844,
+                0.366
+            ],
+            "angle": 0,
+            "content": "Jackson, Andrew. 2013. “Understanding the Home Workshop: Project Space, Project",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.381,
+                0.708,
+                0.398
+            ],
+            "angle": 0,
+            "content": "Time, and Material Interaction\", Interiors 4(2): 175-194.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.413,
+                0.82,
+                0.431
+            ],
+            "angle": 0,
+            "content": "Keyte, Julia. 2013. “Objects in Purgatory: How We Live with Uncherished Gifts”,",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.446,
+                0.441,
+                0.463
+            ],
+            "angle": 0,
+            "content": "Interiors 4(3): 315-338.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.479,
+                0.837,
+                0.497
+            ],
+            "angle": 0,
+            "content": "Knott, Stephen. 2013. “Design in the Age of Prosumption: The Craft of Design after",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.512,
+                0.613,
+                0.529
+            ],
+            "angle": 0,
+            "content": "the Object\", Design and Culture 5(1): 45-67.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.544,
+                0.839,
+                0.562
+            ],
+            "angle": 0,
+            "content": "Lees-Maffei, Grace, ed. 2014. Iconic Designs: 50 Stories About 50 Objects. London:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.578,
+                0.441,
+                0.594
+            ],
+            "angle": 0,
+            "content": "Bloomsbury Academic.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.611,
+                0.849,
+                0.628
+            ],
+            "angle": 0,
+            "content": "Linder, Mads, ed. 2013. Norwegian Icons: Important Norwegian Design from the Era",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.643,
+                0.567,
+                0.66
+            ],
+            "angle": 0,
+            "content": "1940-1975. Oslo: Fuglen & Blomqvist.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.676,
+                0.797,
+                0.693
+            ],
+            "angle": 0,
+            "content": "Meikle, Jeffrey L. 1998. “Material Virtues: On the Ideal and the Real in Design",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.708,
+                0.672,
+                0.726
+            ],
+            "angle": 0,
+            "content": "History.\" Journal of Design History 11(3): 191-199.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.74,
+                0.805,
+                0.759
+            ],
+            "angle": 0,
+            "content": "Morris, Jonathan. 2013. “Espresso by Design: The Creation of the Italian Coffee",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.774,
+                0.802,
+                0.792
+            ],
+            "angle": 0,
+            "content": "Machine.\" In Made in Italy: Rethinking a Century of Italian Design,",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.806,
+                0.779,
+                0.825
+            ],
+            "angle": 0,
+            "content": "edited by Grace Lees-Maffei and Kjetil Fallan, 225-238. London:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.839,
+                0.443,
+                0.858
+            ],
+            "angle": 0,
+            "content": "Bloomsbury Academic.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.824,
+                0.942,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "21"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.088,
+                0.82,
+                0.102
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.118,
+                0.453,
+                0.135
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.151,
+                0.832,
+                0.169
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.185,
+                0.487,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.217,
+                0.828,
+                0.235
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.251,
+                0.669,
+                0.265
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.283,
+                0.845,
+                0.3
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.316,
+                0.643,
+                0.331
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.348,
+                0.842,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.383,
+                0.704,
+                0.396
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.416,
+                0.816,
+                0.43
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.448,
+                0.438,
+                0.463
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.481,
+                0.833,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.513,
+                0.609,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.545,
+                0.835,
+                0.561
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.578,
+                0.438,
+                0.593
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.611,
+                0.846,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.248,
+                0.643,
+                0.563,
+                0.66
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.677,
+                0.794,
+                0.692
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.71,
+                0.668,
+                0.725
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.743,
+                0.802,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.775,
+                0.797,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.808,
+                0.775,
+                0.823
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.84,
+                0.438,
+                0.856
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.086,
+                0.83,
+                0.103
+            ],
+            "angle": 0,
+            "content": "Norman, Donald A. 1998. The Design of Everyday Things. Cambridge, Mass.: MIT",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.119,
+                0.298,
+                0.134
+            ],
+            "angle": 0,
+            "content": "Press.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.146,
+                0.151,
+                0.802,
+                0.168
+            ],
+            "angle": 0,
+            "content": "Norman, Donald A. 2004. Emotional Design: Why We Love (or Hate) Everyday",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.184,
+                0.517,
+                0.201
+            ],
+            "angle": 0,
+            "content": "Things. New York: Basic Books.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.216,
+                0.83,
+                0.234
+            ],
+            "angle": 0,
+            "content": "Oddy, Nicholas. 2013. “An Uneasy Alliance: Collectors’ Items and History”. Paper",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.25,
+                0.802,
+                0.267
+            ],
+            "angle": 0,
+            "content": "presented at the Design History Society Day Seminar “It’s Personal:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.282,
+                0.817,
+                0.3
+            ],
+            "angle": 0,
+            "content": "Subjectivity in Design History\", University of Hertfordshire, Hatfield,",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.243,
+                0.315,
+                0.306,
+                0.332
+            ],
+            "angle": 0,
+            "content": "May 9.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.348,
+                0.788,
+                0.366
+            ],
+            "angle": 0,
+            "content": "Olsen, Bjørnar. 2010. In Defence of Things: Archaeology and the Ontology of",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.381,
+                0.537,
+                0.398
+            ],
+            "angle": 0,
+            "content": "Objects. Plymouth: AltaMira Press",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.413,
+                0.77,
+                0.431
+            ],
+            "angle": 0,
+            "content": "Oudshoorn, Nelly and Trevor Pinch, eds. 2003. How Users Matter: The Co-",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.446,
+                0.819,
+                0.463
+            ],
+            "angle": 0,
+            "content": "Construction of Users and Technology. Cambridge, Mass.: MIT Press.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.479,
+                0.815,
+                0.497
+            ],
+            "angle": 0,
+            "content": "Ringdal, Siv. 2014. “110 Volts at Home: The American Lista.” Journal of Design",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.512,
+                0.496,
+                0.53
+            ],
+            "angle": 0,
+            "content": "History 27(1) [Forthcoming].]",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.148,
+                0.544,
+                0.823,
+                0.561
+            ],
+            "angle": 0,
+            "content": "Robson, Graham. 1976. The Land Rover: Workhorse of the World. Newton Abbot:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.577,
+                0.524,
+                0.594
+            ],
+            "angle": 0,
+            "content": "David & Charles (Publishers) Ltd",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.611,
+                0.829,
+                0.628
+            ],
+            "angle": 0,
+            "content": "Sandino, Linda and Matthew Partington, eds. 2013. Oral History in the Visual Arts.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.643,
+                0.515,
+                0.66
+            ],
+            "angle": 0,
+            "content": "London: Bloomsbury Academic.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.676,
+                0.845,
+                0.693
+            ],
+            "angle": 0,
+            "content": "Shove, Elizabeth, Matthew Watson, Martin Hand and Jack Ingram. 2007. The Design",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.708,
+                0.596,
+                0.726
+            ],
+            "angle": 0,
+            "content": "of Everyday Life. Oxford: Berg Publishers.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.741,
+                0.808,
+                0.759
+            ],
+            "angle": 0,
+            "content": "Sudjic, Deyan. 2008. The Language of Things: Design, Luxury, Fashion and Art.",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.241,
+                0.774,
+                0.846,
+                0.791
+            ],
+            "angle": 0,
+            "content": "How We Are Seduced by the Objects Around Us. London: Penguin Books",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.147,
+                0.806,
+                0.807,
+                0.825
+            ],
+            "angle": 0,
+            "content": "Walker, John A. 1989. Design History and the History of Design. London: Pluto",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.242,
+                0.84,
+                0.299,
+                0.856
+            ],
+            "angle": 0,
+            "content": "Press.",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.825,
+                0.942,
+                0.851,
+                0.957
+            ],
+            "angle": 0,
+            "content": "22"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.086,
+                0.826,
+                0.103
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.119,
+                0.296,
+                0.136
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.152,
+                0.797,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.186,
+                0.513,
+                0.201
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.218,
+                0.826,
+                0.234
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.252,
+                0.798,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.285,
+                0.813,
+                0.299
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.243,
+                0.315,
+                0.307,
+                0.335
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.349,
+                0.784,
+                0.364
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.383,
+                0.532,
+                0.397
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.416,
+                0.765,
+                0.429
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.448,
+                0.816,
+                0.462
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.48,
+                0.812,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.513,
+                0.49,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.149,
+                0.546,
+                0.819,
+                0.561
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.578,
+                0.52,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.613,
+                0.826,
+                0.627
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.644,
+                0.511,
+                0.659
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.15,
+                0.676,
+                0.842,
+                0.693
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.247,
+                0.711,
+                0.592,
+                0.725
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.743,
+                0.805,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.776,
+                0.842,
+                0.791
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.808,
+                0.802,
+                0.823
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.84,
+                0.296,
+                0.857
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

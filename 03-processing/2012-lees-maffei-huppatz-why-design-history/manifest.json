@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2012-lees-maffei-huppatz-why-design-history",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2012-lees-maffei-huppatz-why-design-history/content_list.json",
+      "sha256": "sha256:4f89fd9fb73a1dbb0f5a3a5c092dc025b83c20073a252c4a3f75b4e0122d58d1",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2012-lees-maffei-huppatz-why-design-history/content_list_v2.json",
+      "sha256": "sha256:5324feb7f50d16db4bb6a5c71838d08b4cd74f9b92720ff65c214b3cf988fe34",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2012-lees-maffei-huppatz-why-design-history/layout.json",
+      "sha256": "sha256:72c26463ab8ba3ffdefa6157f2f4937ec6a00deb233633cd03ee7494f336bdfd",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2012-lees-maffei-huppatz-why-design-history/model.json",
+      "sha256": "sha256:1599207a236a730b27c290ec5ddc5d6092b8c70a02fb5ab189f4b2c9aad8083d",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2012-lees-maffei-huppatz-why-design-history/why-design-history.md",
+      "sha256": "sha256:767869476a1582e2815a44dc030ad6842cb08b3a779775bc9398cf9d9d4becb6",
+      "role": "primary_text",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:a1b8958f74b576d7edb4d910baa72c99436bdabd03f424e90f647329c46d4cad",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2012-lees-maffei-huppatz-why-design-history/why-design-history.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 160,
+    "source_blocks_reviewed": 160,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 319,
+    "scope_lines_reviewed": 319
+  },
+  "candidate_counts": {
+    "total": 23,
+    "applied": 13,
+    "deferred": 6,
+    "no_delta": 4
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:a1b8958f74b576d7edb4d910baa72c99436bdabd03f424e90f647329c46d4cad",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 why-design-history.md L1–L319：全文正文（L1–L111）与参考文献（L113–L319）；参考文献仅作书目核对；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:0a8aba27f9b2db88bdf3472139c5c003705b6cb5205e123774851ec3ea37079b",
+    "semantic-units.jsonl": "sha256:9bedc92b0af597d99b52549962627d6258e25552c8b2b93e5afbffe9960420c2",
+    "candidate-ledger.jsonl": "sha256:96ea2fe1f487513936fe49b7818fab1fb28e707027d558e5e7b66df256cc8c7e",
+    "summary.md": "sha256:1d79f7647bfd6dafe211ae577d1b71cfff148b81e491bcad24ea64b6ee270571"
+  }
+}

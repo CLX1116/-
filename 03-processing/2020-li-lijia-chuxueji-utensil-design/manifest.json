@@ -1,0 +1,101 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2020-li-lijia-chuxueji-utensil-design",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/chuxueji-utensil-design.md",
+      "sha256": "sha256:07de2342a0290901877aeb27df2bac0d4c0d69ac1a65f2902b148eb3c1cda835",
+      "role": "primary_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/content_list.json",
+      "sha256": "sha256:283acfe047363e68a5de34f62b69258d210c0672502bd2428909f35215dd220b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/content_list_v2.json",
+      "sha256": "sha256:b0730812b049790121f8255944b1b7cc2f7c133ee3919340ce4be72d5fb4d5b8",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/images/7502ba4769be1de6102658cfe2c23333875fcbc993b1d1821db22bad3e4168bd.jpg",
+      "sha256": "sha256:9ac4cee22c7c4e58be6e45f4f594ecd05719ba0e470642cfc7b7f98de9ec81ee",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/images/b29482ed483421ebebb66e3c61003ee2604dbad37ff61fede63721703f531a57.jpg",
+      "sha256": "sha256:a9df19833d81ec494c932608efd53f3e86f3eee35613b46901b30130e6bd2180",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/images/c4198fc230abac9863d59e6bea1a44415fac87ab0d7b48edf91828c816e888cc.jpg",
+      "sha256": "sha256:ce72cc94bf3abde5ebcb16fe76f3be5a215a3dc2a445740ebfafa23e8c1d935d",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/images/dc330c1ce08fb7809e49d49779d3356a1db283fef37d7535e8739c11f83b415e.jpg",
+      "sha256": "sha256:2b9b9192857a7d1a7777dd7fdded279600ea5256ce42763917268ae811cbf86f",
+      "role": "image_asset",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/layout.json",
+      "sha256": "sha256:cafdca2bc66f07c3aae15002b52edd88d82243fa8090e4800ac400581a95e11b",
+      "role": "extraction_json",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2020-li-lijia-chuxueji-utensil-design/model.json",
+      "sha256": "sha256:49d3e4dcff8276462a941014657f71120f1476bd4aba909f0acb5aafcd6b4a4d",
+      "role": "extraction_json",
+      "language": "zh"
+    }
+  ],
+  "input_fingerprint": "sha256:871f5c1627799a24d39f5d9510b4e652e26440a3c447b3c025dda434f2da3a71",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外，仅本地来源保留；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-li-lijia-chuxueji-utensil-design/chuxueji-utensil-design.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 54,
+    "source_blocks_reviewed": 54,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 154,
+    "scope_lines_reviewed": 154
+  },
+  "candidate_counts": {
+    "total": 34,
+    "applied": 20,
+    "deferred": 13,
+    "no_delta": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-11-30T23:58:00+08:00",
+    "source_version": "sha256:871f5c1627799a24d39f5d9510b4e652e26440a3c447b3c025dda434f2da3a71",
+    "omission_count": 0,
+    "acceptance_boundary": "已全文阅读 02-sources/2020-li-lijia-chuxueji-utensil-design/chuxueji-utensil-design.md L1–L154、四张史料表与四张图版；识别 L103–L105 跨页断句与表1–表4 的表题/表体结构；不包含外部事实验证、正式 relation 与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:5b72840d55a3c15c65f6669ccc217f5e4c54f5c273c513592c035fd7ee5d1207",
+    "semantic-units.jsonl": "sha256:a8c542187a3c32f75a74e82113ed0159819089217bff4fa5ba6f67ac15f52f90",
+    "candidate-ledger.jsonl": "sha256:fc8053b17127d076f1cd27c50079547c9e75abfc9c9b23d5cd7c84ca1dd0be20",
+    "summary.md": "sha256:472036eb53070e3780dede31d3cadb3e675e93b5e5f157ef43b44a51998ea8ac"
+  }
+}

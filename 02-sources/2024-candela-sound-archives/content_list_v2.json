@@ -1,0 +1,4278 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Title: “Listening to Things and Spaces: Sound Archives for Design Historians”"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                146,
+                84,
+                829,
+                102
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Category: Archives, Collections, and Curatorship"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                152,
+                562,
+                168
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Word count: 7410"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                217,
+                309,
+                231
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "200 word summary:"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                146,
+                282,
+                326,
+                298
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Sound archives, beyond those of oral histories, have great potential to enrich design history discourse on key themes, invite new methodological approaches, and help expand the field's subject breadth. Sound is, after all, a pervasive part of the designed world. It is intertwined with materiality, and is an important factor in how many users interact in and with spaces and artefacts. Yet the sonic qualities of designed objects, spaces and systems are often ‘unheard’ in design history literature and in conventional archives. This article outlines the potential of sound-focused research in design history through a discussion of several sound archives that reflect design history subject matter and concerns. The archives covered focus on the sounds of artefacts and spaces, which have seen less use in design history than those of oral histories. The sound-focused sources introduced here speak to design historical discourses on materiality, use, subjectivity, the everyday, environmental ecologies and historical contingency. I argue, finally, that using sonic evidence invites the use of methodologies for listening, and contributes to a rethinking of epistemological hierarchies in design history research."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                313,
+                848,
+                793
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Keywords: sound, archives, design history, materiality, product design, public space"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                839,
+                838,
+                857
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "1"
+                    }
+                ]
+            },
+            "bbox": [
+                836,
+                942,
+                846,
+                954
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Introduction"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                146,
+                86,
+                262,
+                101
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The designed world can be a noisy place. Consider the insistent sonic alert systems embedded in digital devices, the gentle clink of a teacup as it’s placed on a saucer, the hum and drone of the electric appliances that have shaped domestic life in many parts of the world over the last century, or forms of sonic branding, such as the Tupperware ‘burp’. Many designed objects or interactions even have their own voice. Examples include Siri, Alexa and the lesser-known voice assistant, ‘Q’, which was designed to be sonically genderless by the advertising agency Virtue in 2019. In cases where a designed environment is quiet, this very silence itself can be communicative. Silence might signal information about expected behaviour in a space or who and what is included and excluded: the private muffled cocoon of a heavily upholstered interior, for instance, or the luxury car that aurally insulates passengers from the road -- and everything else -- outside."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                152,
+                845,
+                530
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Sonic qualities are central to the design, materiality, and use of so many of the artefacts, experiences and spaces studied by design scholars. Design is, after all, a part of ‘auditory culture’, as design researcher Pedro J.S. Vieira de Oliveira points out  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{1}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Sound coerces, circumscribes public and private space, signals the status of objects and spaces, scripts certain types of behaviour and otherwise communicates with and manages users. The sonic facets of designed objects are, as the examples at the beginning of this article suggest, just as embedded in political, social and cultural contexts of human experience as are the kinds of material and visual qualities that are usually methodological access points in design history research. The aural properties of designed objects, interactions, systems and spaces have so far, however, largely remained on the side-lines of design history research and methodologies. In the"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                545,
+                848,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "2"
+                    }
+                ]
+            },
+            "bbox": [
+                835,
+                942,
+                848,
+                954
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "archive, museum, and in design history literature, designed artefacts with significant sonic features, including electronics, appliances, and furniture, may be seen, but they are rarely heard."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                838,
+                168
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "This article will highlight a selection of sound archives that speak to design history concerns and subject matter. They are primarily archives that bring together the sounds of artefacts and spaces, which have seen little use so far in design history research. Oral history archives are not a focus of this essay. They can offer valuable accounts of historical sounds -- and voice itself can reflect powerfully on emotional experience and identity – but oral history archives do not tend to be consulted primarily for sonic information. They have also been more frequently used and written about by design historians than the archives covered here  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Rather than focusing broadly on archives that technically contain audio sources, my focus is specifically on archives that can aid the generation of what a reviewer of an earlier draft of this article helpfully named ‘sonically-attuned’ design histories; histories in which sound or listening is an integral part of a given research avenue in terms of its subject matter, evidence and/or methodology. It parallels, in the realm of design history, what sound studies scholar Jonathan Sterne calls ‘think[ing] sonically’, that is ‘to think conjuncturally about sound and culture’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{3}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                184,
+                840,
+                662
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "‘Sound’, as used here, describes that which is created, physically, by sound waves. Within this category are concepts like ‘music’ and ‘noise’, which both surface later in this article. Music in particular is notoriously tricky to define. An often-cited descriptor is ‘humanly organized sound’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{4}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " , but that could also include the sound design of an alarm, for instance, or many examples of sound art. ‘It might be most accurate, if troublingly tautological, to say that music is those sounds that people call music’, writes ethnomusicologist Patrick Burke  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{5}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . The slipperiness of ‘music’ reflects the fact that it is historically contingent and defined by specific value judgements. This is the case with noise as well, which might be described as ‘unwanted sound’, although this definition does not always hold, as I point out below  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{6}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . In communication theory, an influential concept of noise handed down from cybernetics refers to noise as a lack of information, as distinct from a ‘signal’, which communicates information  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{7}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . From the perspective of design history, however, it is limiting to think of sound only as communicative in this conventional sense, or as ‘signal’, and as exclusive of noise. For one thing, historically, noise has not been treated solely as something to be eliminated; Sterne has shown its strategic use in the architectural acoustics of twentieth-century US offices, for instance, which saw noise attain, he writes, ‘a position as part of the communicative order, rather than as a form of entropy that threatened it’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{8}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Designed sounds, as well as the incidental sounds of artefacts, including ‘noise’, can communicate information, have effects on users, and their own affect. ‘Noise’ might signal an artefact is broken for instance, or that a given environment is or is not inviting to a particular user. Relevant to design history are also the kinds of sounds described as ‘noise’ in primary sources by particular historical actors: ‘urban noise’, for instance."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                676,
+                848,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "3"
+                    }
+                ]
+            },
+            "bbox": [
+                836,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                144,
+                85,
+                843,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Underlying my focus on sound archives is the conviction that sonically-attuned design histories can enrich and expand the field. Firstly, paying attention to sound can expand the breadth of subjects of design history – and has, in fact, already begun to do so. New subjects might include the histories of sound-producing objects, as in the case of current Royal College of Art/Victoria & Albert Museum design history PhD researcher Joana Albernaz Delgado, who is investigating the history of doorbells  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{9}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . It might also include sonic angles on well-trodden subjects in furniture histories, for instance, or how designed artefacts, like the earbud, help shape and are shaped by cultures of listening."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                642,
+                836,
+                858
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "4"
+                    }
+                ]
+            },
+            "bbox": [
+                836,
+                942,
+                850,
+                954
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                144,
+                85,
+                833,
+                137
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Secondly, attending to sound can enrich explorations of existing concerns and themes within design history, including materiality, agency, social relationships within spaces, and the everyday. Sound is, for all of its fleetingness and ephemerality, tied to materiality – of both the listener’s body and the object producing the sound. Sound is physical. It is the vibrating movement of waves through the air by an object that a body may perceive. An object’s sound can reveal the intertwining of materiality and social relations in its ‘everyday’ use and interaction. The work of material culture scholar Flora Dennis offers a great example. She considers sound in the domestic environment in early modern Italy as a nexus of materiality and social life. Dennis writes:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                151,
+                848,
+                464
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Drawing attention to how the sounds resulting from the acts of preparing, cooking, serving, eating, and clearing away food possessed a distinct, overarching identity enables us not only to uncover often obscured connections between apparently disparate categories of material objects, but also to highlight links between different everyday practices and social groups. This in turn permits us to understand the social significances of sound, and the importance of sound's materiality in the past "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{10}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                512,
+                846,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Sound-related collections can offer angles on social relationships and interactions with objects and technologies, and within spaces, that are often absent or inexplicit in most conventional archives."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                659,
+                841,
+                741
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Third, working with sound archives invites the use of methodologies which are -- while not new -- less commonly used in design history. There is an affinity between sound as a medium and history as a practice that makes sound-related sources an apt form of historical evidence. As the curator Eric de Visscher and I wrote in a recent article on sound in design museums, ‘Like history itself, sound and"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                757,
+                851,
+                907
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "5"
+                    }
+                ]
+            },
+            "bbox": [
+                836,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "listening are shaped by contingency, positionality and the fleeting nature of time'11. Methodologies of listening prompt researchers to attend to these qualities of sound-related sources, as I outline later in this article."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                826,
+                168
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Before introducing a selection of sound archives, the next section presents background on how sound has operated in scholarship on the designed world. This offers a deeper sense of the links between sound and design, and the state of existing sonically-attuned research on design subjects, from across disciplines."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                184,
+                836,
+                300
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Research on sound and design"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                381,
+                398,
+                395
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Within design history, sound comes up, albeit infrequently, in the context of subjects related to music, for example, or audio technologies  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{12}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Magdalena Zdrodowska, for instance, has written on the history of acoustic hearing aids in Victorian Britain, with a focus on design strategies around their visibility in relation to their sonic functioning, within the frame of cultural perspectives on hearing loss  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{13}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Combining considerations of communication technology and interiors, Paul Gansky writes of turn-of-the-twentieth-century US phone booth design, in which sound – and sound-proofing – was integral to the materiality of the phone booth that ‘framed telephony as individuated and respectably middle-class’. He writes, ‘booths proffered a single seat, a single door and a single phone, installing polite gaps between callers with sound-deadening designs that curbed any potential for eavesdropping’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{14}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                447,
+                841,
+                793
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The sounds of designed objects and spaces have also played a role in material culture research. For example, Dennis' research on the changing sounds of preparing and consuming meals in early modern Italy, introduced earlier, considers tableware and cooking pots as ‘sound-producing objects’ that forged social relationships  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{15}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Material culture scholar Angela McShane has drawn on archives of printed broadside ballad sheets, which were a vehicle for the circulation of popular songs in early modern England. Her research explores the strategic use by political parties of both popular music and drinking culture, and how music and alcohol consumption transformed social spaces, such as taverns and alehouses, where the ballads were sung  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{16}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . These examples of early modern scholarship demonstrate that sound archives need not be limited to audio media only. For periods predating technologies for sound reproduction, or contexts in which recording technologies were not accessible, collections encompassing sources across media, including text and photography, help meet the challenges scholars face in producing sonically-attuned histories without the benefit of audio evidence."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                807,
+                840,
+                890
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "6"
+                    }
+                ]
+            },
+            "bbox": [
+                835,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                144,
+                86,
+                846,
+                464
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Much research in the field of sound studies also demonstrates the powerful potential of sonic angles on designed artefacts. Sound studies scholar Steve Goodman writes of the agency of sound in sonic branding, and in technologies designed for coercion and violence. He describes the use of sound literally as a weapon in the form of the sonic boom, sound's centrality in propaganda systems (not least of all Hitler's use of the loudspeaker), and the political power of the earworm as both a revolutionary countercultural strategy and agent of musical marketing. Goodman asks, 'How are sound systems (consisting of bodies, technologies, and acoustic vibrations, all in rhythmic sympathy) deployed in a war of mood, sensation, and information?' "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{17}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". Sound can be thought of variously as a design tool and material in such systems of communication and control."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                479,
+                845,
+                825
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Sound studies research on cars exemplifies how sound is used to code designed commodities in terms of class status: as luxury objects, for instance. Karin"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                839,
+                831,
+                890
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "7"
+                    }
+                ]
+            },
+            "bbox": [
+                836,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Bijsterveld and Trevor Pinch write of the ‘lack of naturalness of machine noise’, meaning, essentially, that so much ‘machine noise’ is designed. This fact, they write, ‘is nicely demonstrated by the sound engineering of automobiles […] a car company such as Porsche will employ acoustic engineers precisely to engineer the “throaty” roar of the Porsche engine to make it more appealing to is customer base’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{18}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                838,
+                235
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The way sound intersects with the technologies that mediate it, and social, political and aesthetic life, is also deeply relevant to design history discourse. Sound is, for instance, ‘materially mediated’ by technologies like cochlear implants, radios, and ultrasound  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{19}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Recording and playback technologies, from the recording studio space to the Walkman and, now, the mobile phone, are also key artefacts for the mediation of sound. In his book In the Break: The Aesthetics of the Black Radical Tradition, cultural theorist and poet Fred Moten describes sound as deeply embedded in and crucial to Black radical aesthetics, and reflects on the sonic and psychic space of the music recording. Specifically, of the recorded performance of Marvin Gaye, in which ‘Gaye produces that new space whose essence is the ongoing call for the production of New Space, of a new world, by holding – which is to say suspending, embracing – time’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{20}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . This is a space generative of the concept of Black aesthetics Moten develops, that is ‘internal to the performance that is given only electronically, only in the recording, only in the performance that is recording, the engineering of musical reproduction’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{21}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                249,
+                841,
+                727
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Sound is also integral to the design, use and experience of physical spaces. Historian of technology Emily Thompson has explored technological change during the so-called ‘Machine Age’ in the USA through the engineering and consumption of sound in the period, considering spaces as diverse as the concert hall and office  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{22}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Studies of the urban soundscape are found in architecture history as well, such as in"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                741,
+                843,
+                890
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "8"
+                    }
+                ]
+            },
+            "bbox": [
+                836,
+                942,
+                848,
+                954
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Niall Atkinson's ‘acoustic topography’ of Renaissance Florence "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{23}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". Recently, concerns about environmental sound have also generated interest outside of academia, as the subject of electric vehicles draws attention to how sound design shapes public spaces "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{24}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                846,
+                202
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The literature sketched above indicates that sound offers ways in to understanding the designed world, from kitchen implements and cars to recording technologies and public spaces. It is therefore suggestive of the potential of the use of sound archives of objects and spaces in design history research. With that in mind, I turn now to archival resources that can be useful to researchers in understanding design histories of and through sound. They are organised under three categories: ‘the sounds of artefacts’, ‘space and acoustic ecologies’, and ‘field recordings’. The first two encompass key design history subject areas where sound archives have been little-used. The third, ‘field recordings’, includes sounds of objects and spaces as well, but highlights a particular approach to sound recording that defines many archives, and which I argue is so relevant to historical research that it deserves its own section."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                216,
+                848,
+                563
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Many of the sound archives covered here are digital, some are open-access, and their purposes vary, ranging from the impetus to collect historical material for the present and future, to an alignment with research aims and initiatives, to artistic projects. They consequently invite reflection on questions about contemporary archives in ‘the digital age’ that are of increasing relevance to design historians, as the number of digital and online archives relevant to design increases."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                577,
+                848,
+                760
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The sounds of artefacts"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                807,
+                353,
+                822
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "9"
+                    }
+                ]
+            },
+            "bbox": [
+                835,
+                942,
+                848,
+                954
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The sonic qualities of objects are revealing, in part, because they are strongly tied to use. In fact, for many artefacts, their sonic qualities only become apparent through their use. This can pose a difficulty for the researcher, however, because of the restrictions, levied for conservation purposes, that often proscribe touching, switching on, sitting in, playing, trying on or boiling water in a given artefact. This is where sound archives of objects come in. In this section I focus on these collections, beginning with my own pursuit to archive the sounds of artefacts, and the kinds of questions that emerged in the process about documenting them in use."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                845,
+                334
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "While I was a curator at the V&A in 2016, I saw my opportunity to record, with the consent of conservation staff, the sounds of objects in the museum’s collection. This led to the ‘Sounds of the Collections’, a small archiving project centred on the sounds of objects from the twentieth- and twenty-first-century collections of product design that I was working with. The V&A collections contain objects that would, when in use, relay or produce alerts, warnings, disembodied voices, or forms of sonic feedback to a potential user. This included the sounds of a Walkman, the keyboard of a 1980s Triumph Adler Twem 180 typewriter, the Nest ‘smart’ ‘learning thermostat’, and numerous mobile phones. The sounds of many of these objects were deliberately designed to communicate to a user. For example, the Nest thermostat makes quiet, skeuomorphic clicks with the turn of a virtual dial that are aimed at helping users engage physically, through sonic feedback, with the dial’s function. The thermostat’s aural response is also probably intended to offer reassurance, firstly, that it is working, and secondly, that the thermostat has ‘heard’ the user. This responsiveness is key, as the Nest is advertised as being not only ‘smart’ but ‘thoughtful’; it learns to regulate a home’s climate to the exact preferences of its residents  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{25}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                347,
+                846,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "10"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The process of recording for ‘Sounds of the Collections’ was instructive because for most of the objects, despite what was, in many cases, their deliberate sound design, there was not a single signature sound made by the object that clearly presented itself as the ‘sound bite’ to record and archive. Instead, I recorded myself using the objects: opening and closing the Walkman tape loader, typing on the keyboard, and operating a thermostat. It is impossible to have a truly ‘objective’ archive; all archives are of course shaped by the biases, positionality and interests of their authors. But the introduction of the sound recording made this fact unmistakable. My own decisions about how to use an object, and my own presence, profoundly shaped the recordings. Sound archiving made clear the ties between sound, use, subjectivity, and the contingency of sound as a form of historical evidence. On this latter point, cultural scholar Steven Connor describes sound as more ‘event’ than an enduring feature of things:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                848,
+                498
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "When we see something, we do not think of what we see as a separable aspect of it [...] But when we hear something, we do not have this same sensation of hearing the thing itself. This is because objects do not have a single, invariant sound, or voice. How something sounds is literally contingent, depending upon what touches or comes into contact with it to generate the sound. We hear, as it were, the event of the thing, not the thing itself "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{26}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                512,
+                843,
+                611
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "I had this idea in mind when I first browsed ‘Conserve the Sound’, an online ‘museum for vanishing and endangered sounds’ devoted to the sonic qualities of historical designed objects  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{27}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Launched in 2013 and based in Germany, most of the over 100 objects whose sounds are included are examples of twentieth-century European product design. It includes, for example, a slide projector, the ignition of a 1987 Citroen, a date stamp, car window crank, pay phone, rotary telephone, analogue cameras and three kinds of Braun electric shaver."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                643,
+                843,
+                858
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "11"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "As the number of collections of historical material available digitally and online has swelled in recent decades, the definition of ‘archive’ has broadened beyond traditional institutional and material understandings of the term  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{28}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . ‘Conserve the Sound’ is a digital archive in the broad sense, as it is an online collection of historical information associated with designed objects. It is, however, an unconventional archive, as many sound archives are. It was created by a media production and design studio, CHUNDERKSEN, who produced ‘Conserve the Sound’ as a so-called ‘free project’ (as opposed to a commission for a client) with support from a German film and media funding organisation. Like all archives, ‘Conserve the Sound’ is shaped by its context, which includes the cultural and geographic focus of the designers vetting the collection, and the necessities of a commercial studio: branding, visibility, and the need for an audience beyond historical researchers. It draws out the affective qualities of sound; the recordings potentially prompt a nostalgic response for some listeners. The perspective on technological change shaping the museum manifests a distinct focus on analogue objects that now have digital counterparts, many of which possess skeuomorphic sounds."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                848,
+                596
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Each sound is accompanied by a photograph of the object on a neutral background, which reflects the drive toward a notion of ‘objectivity’ that pervades the visual presentation of the collection (Figure 1). The sound recordings themselves, however, push against this notion of a typeform. The sound file for a cassette tape, for example, includes the rhythm of the anonymous user’s own movements winding loose cassette tape with a pencil. The sound of a manual hand whisk perceptibly slows down with the user’s fatigue by the end. These aspects of the object’s use reveal what sound introduces to the archive that the visual does not always demand: the more uncontrolled element of human use, and the quality of sound as a contingent ‘event’."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                609,
+                850,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "12"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Whereas very few archives focus solely on the sounds of designed artefacts, sonic material can be found within larger collections. At the British Telecom (BT) Archives in London, for example, visitors can access sonic sources from the history of communication networks, including the sounds of ringers from their historical collection of telephones, historical dial tones, call box sounds, and the lineage of ‘speaking clock’ voices, beginning with the first voice from 1936  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{29}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . These are sounds that would have pervaded the ‘everyday’ of domestic interiors or public spaces for specific segments of the British population, signaling certain forms of connectivity, technologically-mediated remote communication, and the impingement of electronic sonic alerts into the home. The BT Archives is also significant in that its sonic materials are not limited to recorded sounds. The collection includes objects themselves – a telephone box or rotary telephone, for instance – that have aural qualities. There are many objects like this in archives that do not call themselves sound archives. The sonic qualities of objects (and whether a visitor can access them), however, are often obscured by archiving and collections management practices. ‘Objects that make sounds’ (or something like it) is simply not a searchable category within most archives. The databases of design or technology archives do not usually contain sound files associated with artefacts like furniture, kettles or radios. This may be because their sonic qualities are usually not privileged in research on or the display of such objects, which follows in part from Euro-American traditions of the ‘silent’ museum  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{30}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . The sonically-attuned researcher must, therefore, trace their own shadow sound archive within a larger collection by relying on their own knowledge of which objects might illuminate sonically-attuned histories, or by way of the often-invaluable knowledge embodied by archivists themselves. I was once directed, via the latter method, to an unusually loud mid-twentieth-century molecular model equipped with a mechanical switching system that controlled flickering lightbulb ‘atoms’. But like many sonic artefacts, its condition meant it could not be switched on; it was silenced by the archival commitment to the object’s care."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                87,
+                851,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "13"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                144,
+                85,
+                836,
+                170
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The Black Cultural Archives (BCA) in London is an example of a larger archive containing sonic materials within it that speak to design history concerns around broadcasting, the design of communication systems, histories of publishing and musical subcultures. The BCA has a sub-focus on ‘Black Sound’, which was also an exhibition held at the archives in 2017, centred on Black British music in the UK and DIY culture around it. This includes material related to community radio, such as the Afro-Caribbean Radio Project, set up in Brixton in 1982, and to pirate radio stations, which the archive guide points out are:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                184,
+                846,
+                432
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "the conspicuous tip of a DIY iceberg that included tiny recording studios, small hall live gigs, ad hoc distribution, imaginative merchandising, blues parties, semi-underground magazines, short run pressing, and below-the-radar retail  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{31}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                479,
+                843,
+                544
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "This is an example of how not all sound archiving necessarily involves only audio media. It also reflects the relevance of music and radio as parts of larger networks relevant to design, including those of DIY publishing  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{32}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Music, of course, offers a different kind of sonic experience from many of the sounds of designed objects and spaces discussed so far, and holds a different position in terms of culture and communication. But it too is one of the seemingly intangible sonic elements of so many designed artefacts and environments design historians might study, from album covers, to concert halls, to bedrooms. In his writing on cars (which he dubs ‘sonic machines’), Brandon LaBelle describes music as an interface of environment, event, social experience, and individual identity:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                577,
+                846,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "14"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "music is cultural medium driven by pattern, physical wave, vocal expression and the intermixing of social events. Thus, forms of “auditory latching” can be radically located within musical experience, and a relation of self and world modulated by musical structures  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{33}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                85,
+                848,
+                151
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The inextricability of music from so many social experiences, spaces and communication networks (like those referenced in ‘Black Sound’ as well as in McShane’s work mentioned earlier) suggests the relevance of music, as its own particular category of sound, to sonically-attuned design history practice."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                184,
+                797,
+                300
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "‘The Imitation Archive’ is a collection of historical computer sounds that the artist Matt Parker recorded from artefacts in the UK’s National Museum of Computing. It is a digital archive, available online, and housed within the British Library’s Sound Archive, which also includes other ‘mechanical sounds’ and field recordings  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{34}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . As an artist’s project, it is distinguished by decisions Parker made as he worked, in particular his growing inclination to not exclude environmental sounds of the building from the recordings, ‘to demonstrate their presence within a particular environment’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{35}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . An architectural-acoustic theme consequently runs through the recordings. This raises questions about what constitutes an ‘original’ or ‘authentic’ sound when it comes to producing an archival recording of an object. This is because no recording is, in fact, unmediated. Processes and technologies of recording are a contingent element of archival sound. They reveal archival dynamics of production and associated epistemological values of an archive, as well as information about how a sound operates in a given environment."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                315,
+                848,
+                760
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Finally, the online archive UbuWeb, run by the artist Kenneth Goldsmith, focuses on twentieth- and twentieth-century ‘avant garde’ sound art, film, video and experimental writing. Its database contains sound from multimedia magazines, such as Aspen (1965-1971), and Tellus – The Audio Cassette Magazine (1983-1993)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{36}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                774,
+                833,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "15"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "These are part of a design history of publishing that combines the visual, sonic and material. Guided by Goldsmith's ethos that information should be made available without charge or legal barriers on the internet, UbuWeb is an ‘unofficial’ archive in that it does not own the copyright to the materials gathered on the site. It points to some of the consequences of the mobility of digital sources: while UbuWeb makes many works accessible to a wider audience, its approach to ownership raises ethical issues."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                833,
+                300
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Space and acoustic ecologies"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                144,
+                348,
+                397,
+                365
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Relationships between people and their environment can be read through sound. This is the ‘acoustic ecology’ of a place and people, which has the power to illuminate the lived experience of designed spaces. In addition to constituting a potential source on the way spaces are used, sound is also at times a deliberately designed element of a space itself. For instance, London, where I work, has had a series of guidelines for reducing noise, largely from transport and industry, since the Greater London Authority charged the city’s mayor with producing an ‘Ambient Noise Strategy’ in 1999  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{37}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                413,
+                831,
+                659
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Archives of environmental soundscapes can be revealing of the social and political relations of a place, including those of the people who have recorded and archived these soundscapes. Take, for example, the World Soundscape Project (WSP), whose archive of recordings and printed publications is now hosted by Simon Fraser University in Canada  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{38}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Studies of the ‘soundscape’ and ‘acoustic ecology’ emerged as an academic research area in the 1960s, when researchers from Simon Fraser University launched the WSP. The members of the WSP captured soundscapes for the purposes of informing future planning of acoustic environments and the preservation of what they saw as endangered sounds. The WSP's founder, composer R. Murray Schafer was driven by a sense of dismay at the ‘noise pollution’ wrought by modern life and technologies, and the idea that the soundscape could be shaped (designed, perhaps) by its inhabitants."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                676,
+                848,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "16"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                144,
+                85,
+                833,
+                235
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1974's ‘Soundscapes of Canada’ is an example of their approach. It brought together field recordings from across the country into a 10-hour series of broadcasts for the CBC. It is, however, a limited record of the Canadian soundscape. The WSP recordists sought to preserve what they saw as traditional, endangered sonic features of the soundscape, like church bells and the sounds of blacksmithing, which reflect specifically European settler colonial identity and traditions. As the sound scholar, composer and artist Mitchell Akiyama has pointed out, the sonic heritage represented is one in which First Nations voices are largely absent, as well as those of Canadians with non-European heritage. This silence is, he writes, ‘deeply entangled with a silencing of Canada’s indigenous population; of a protracted, often violent and brutal, campaign of assimilation that replaced one set of sonic practices with another’ "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{39}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". In this case, the absences, or silences, in the sound archive reflect a history of violence and erasure. The WSP demonstrates how sound archives are subject to the same colonial frameworks that structure many conventional archives."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                250,
+                841,
+                695
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "A more recent soundscape collection is historian Emily Thompson's ‘The Roaring Twenties’ "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{40}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". It is an online digital database of audio, video and textual sources relating to her research on sound and noise in New York City in the 1920s. Its origins lie in the premise that, as Thompson writes, for many commentators, the New York of the 1920s ‘was defined by its din’ "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{41}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". Users navigate via pathways on the site categorised by sound, time, or ‘space’ via a sound map."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                708,
+                848,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "17"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Thompson's conception of the soundscape emphasises not only sounds themselves, but also the listener's historical experience of sound. "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{42}"
+                    },
+                    {
+                        "type": "text",
+                        "content": ". ‘The Roaring Twenties’ comprises a multimedia collection relevant to the city’s soundscape intended to reflect both sounds themselves, and historically contingent ways of listening. The archive includes noise complaints (I first clicked on East 74 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{th}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " Street in Brooklyn, prompting a complaint about ‘Noisy chickens’ from 1932 to pop up), alongside photographs, and clips from Fox Movietone newsreel recordist footage."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                86,
+                836,
+                300
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Of course, there isn’t only one New York City soundscape or one way of listening in 1920s New York City, and not all historical experiences of sound or sonic cultures in the period in the city are represented in the archive. Noise complaints in particular may privilege the conceptions of those most comfortable contacting the authorities with a complaint, for instance. In fact, what constitutes an undesirable sound cited in a noise complaint itself reflects back on the historical listener perhaps more than on the documented sound itself. At this time in New York, for instance, Thompson writes that criticism of jazz often had racist overtones, and was intertwined with the ‘distress’ many white Americans in northern cities felt when Black Americans migrated to these cities from the rural south  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{43}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Here again the ‘silences’ in the archive reflect the fact that the soundscape is not just about sound; it is intertwined with relations within an environment shaping who has agency to contribute to and document it."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                315,
+                848,
+                726
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Field recordings"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                146,
+                774,
+                294,
+                790
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Field recordings are defined, technically, as any recordings made outside a recording studio. Therefore, field recordings can be valuable records of either"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                840,
+                818,
+                890
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "18"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "artefacts or the soundscape of a specific environment. Archives of field recordings deserve dedicated discussion, however, because field recording can also be thought of as a methodology, and this makes the nature of such archives distinctive. Field recording, as a method for gathering, recording and listening to sound, involves heightened awareness of the context of any given sound. It reflects the ecologies of a place -- for example, the mesh of people, materials and machines in a factory at a particular moment."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                846,
+                300
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The practice of Felicity Ford, a sound artist specialising in field recording, demonstrates the relevance of field recording to design history. Ford has used field recordings to reflect on the materiality and labour associated with textile production. For example, ‘Sonic Weaves’ (2014), staged at the Tate Modern, comprised sound pieces based on textiles used in the artist Richard Tuttle’s Turbine Hall Commission, for which Ford drew upon field recordings of a silk mill and the spinning of rayon viscose fibres. The artist draws connections between field recording and documenting materiality:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                315,
+                843,
+                563
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "field recording allows me to get to the physical materiality of things in a very specific way [...] Field recording is about standing still, listening and becoming present to what is occurring in a way that I don't get with any other approach. Field recording and listening are so key to understanding the physical world, the materiality of a place, the surfaces that surround you, the textures, the size and dimensions "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{44}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                609,
+                841,
+                709
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Field recordings can aid understanding of connections between the social histories of a place, a time, a certain practice (like spinning wool), or certain lived experience. They do so in a way that is distinctly material, physical and shot through with the liveness of a given context."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                741,
+                841,
+                858
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "19"
+                    }
+                ]
+            },
+            "bbox": [
+                826,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "‘Sound of Nairobi’ is a research platform and online digital archive of field recordings made in the Kenyan capital. It is a strong example of how field recordings can capture the texture of a historical moment. It is run by Brian Muhia, Kamwangi Njue, Sophia Bauer and Raphael Kariuki, who conceive of ‘sound as a material that can be archived, researched and explored as a source of information that can narrate the story of the city, now and in the future’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{45}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . The archive can be searched by location, time or kind of sound (‘Street PA advertising systems’, for example), or via a sound map matching recordings to locations in Nairobi where they were made (Figure 2). The collection focuses on sonic environments that witness the technologies, objects, experiences, and wildlife embedded in everyday life in the city, and captures facets of its social and political fabric. One of its creators, Raphael Kariuki, sketches this kind of soundscape in a blog post about starting ‘Sound of Nairobi’:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                86,
+                845,
+                497
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Nairobi, visiting a friend who lives in another new apartment block (reminds you of a great grey termite mound or nest of wasps) you notice the cacophony at the main entrance on the ground floor. The incessant beepings of the new KPLC pre-paid digital meters, like a noisy classroom when the teacher is out. A sound you are hearing more and more where there was only discreet neighbours before. You talk about these new sounds and a changing world  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{46}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                544,
+                841,
+                644
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Sound is as historically contingent as any other aspect of a time and place, and Kariuki encapsulates how this archive uses field recordings to reflect on the soundscape of an urban space in a distinctly historical way. The recent ‘Sound of Nairobi’ research project, ‘Sound Pressure Levels’, specifically set out to sonically document the ‘political atmosphere’ in Kenya leading up to the country’s presidential elections in August 2022. This project is a good example of the different functions audio recordings might serve in archival contexts. While some of the archives"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                675,
+                845,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "20"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "highlighted here re-present sounds as a collection of primary sources, ‘Sound Pressure Levels’ operates with research questions and thus has an interpretive aim as well. In addition to collecting sounds, the project posed questions about the ability of field recording as a methodology to aid understanding of political life across different communities within the city: ‘How will the sonic atmosphere change in different places? Can one detect a certain underlying tenor in the soundscape of the city? Will the Sound Pressure Levels rise in the wake of this event?’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{47}"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                86,
+                850,
+                300
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The open-source design of ‘Sound of Nairobi’ contributes to the archive’s form. Users can upload recordings to the archive, and the recordings are free to use under a creative commons license. The upload portal asks for descriptive keywords for the sound recording being contributed, which suggests that users may be determining some of the metadata (in the form of keyword tags) that make the recordings searchable, thus having some agency over the architecture of the database. These processes indicate ways in which digital, online archives can come some way toward challenging traditional hierarchies of knowledge and power in archival organisation, production and access, and potentially result in more polyvocal collections."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                315,
+                841,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Several archives of field recordings focus on the nexus of social history and material experience that is so often a concern within design history. The ‘London Sound Survey’ is an online archive of recordings of ‘everyday life in London’, held online and at the London Metropolitan Archives. It is an idiosyncratic collection centred on field recordings, including early BBC radio actuality recordings (which would have been used for ‘on location’ content), such as field recordings from the 1951 Festival of Britain and a 1935 recording of Smithfield market. A multimedia collection, it also holds visual and textual material pertaining to the sounds of the city, such as texts of London street cries  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{48}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                642,
+                826,
+                858
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "21"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                144,
+                85,
+                848,
+                135
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "‘The Museum of Portable Sound’ is a collection of field recordings run by the artist and sonic geographer John Kannenberg. The collection is shaped by a focus on ‘non-musical sounds as museum objects’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{49}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . The museum’s entire audio collection is held on an iPhone 4S, and visitors must book an appointment to access it. It contains field recordings of laboratories and ‘glitches’, and has categories for ‘plumbing, heating, and cooling’, ‘doors, windows, and fixtures’, ‘rituals and events’, and the sounds of numerous museum spaces. The difference between this collection and one like ‘Conserve the Sound’ is that in its object-focused field recordings, objects are heard ‘within their culturally contextual acoustic environment […] so other concurrent sounds can also be heard in the recordings’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{50}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . In field recording, the object is considered as part of a soundscape. As such, collections of field recordings are especially valuable historical material, due to their emphasis on the contextual, the contingent, and the documentation of the very specific as an interconnected part of a whole."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                151,
+                843,
+                596
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Ways of Listening"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                146,
+                676,
+                309,
+                693
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The examples above show how the use of sound archives can contribute to design historical discourses on subjects including materiality, the everyday, and the social relations within a space. Using sound archives may also push design historians beyond the approaches conventionally used in the field, and toward methods appropriate to sonic sources: specifically, ways of listening."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                741,
+                841,
+                892
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "22"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "There are myriad methodologies of listening across disciplines including history, ethnography, medicine and creative sound practices  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{51}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Of relevance to sonically-attuned design histories is ‘close listening’, a methodology for working with sonic sources developed by the cultural researcher Anette Hoffmann  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{52}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . It mirrors, in part, methods used in design history for analysing visual sources like photographs. Critical attention is paid to the medium itself, technologies and contexts of production, and its materiality -- only through a process of listening to a fleeting, time-based form of evidence. In particular, ‘close listening’ involves tuning into the conventions of a given sound recording. From the perspective of colonial ethnographic archives, Hoffmann describes ‘close listening’ for as much information as possible:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                846,
+                432
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "This includes attention to recorded features which do not appear on the label, for instance, the sound of the pitch pipe (which indicates the speed at which the recording should rotate); the noise of a rotating cylinder or scratched record (which can deliver clues on how often the record has been played); the recordist's announcement (the ‘acoustic tag’); the languages, performative, and musical genres documented on the recording; the features of the voice of the speaker and singer "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{53}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                479,
+                840,
+                595
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Such details can offer insights into the logic and biases of the archive, and indicate asymmetrical power relationships between the people involved, particularly in the context of colonial archives."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                642,
+                833,
+                726
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Many methods of listening draw awareness to the listener themselves, as the perceiving body  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{54}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Whether one is a field recordist in a landscape or a researcher in a sound archive, it is not possible to disentangle oneself from the relational, embodied, responsive elements of the act of listening. While it can be difficult to claim special epistemic qualities for one modality or sense over another, I argue that there is a"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                741,
+                838,
+                891
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "23"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                848,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "special disruptive potential to working with sound within design history. Many researchers are trained in the use of textual and visual sources, and moreover, within Western Enlightenment epistemological traditions that privilege sight. Approaching design history from the angle of sound has the productive potential, therefore, to defamiliarise even familiar subjects. Turning to a so-called ‘sonic epistemology’ may draw awareness to the researcher’s own position and subjectivity, and to temporality, embodiment, contingency, and even doubt in relation to the listening experience. When listening is part of the research process itself, it may push against Western colonial notions of objective knowledge-making, and ideas of certainty and stability in relation to designed artefacts  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{55}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Listening methodologies, I argue, are well-placed to contribute to the ‘rigorous subjectivity’ that Grace Lees-Maffei and Kjetil Fallan have recently called for in design history scholarship  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{56}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                838,
+                464
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "‘Close listening’, specifically, involves paying attention to the listener/researcher’s positionality, which can affect how they listen and what they ‘hear’. Hoffmann writes:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                479,
+                811,
+                561
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Modes of hearing and listening are culturally and historically informed [...] however ‘closely’ one listens, one cannot escape one’s own position as a listener, which may lead to insensitivity, or heightened sensitivity, to certain aspects of the audible  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{57}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                592,
+                829,
+                659
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "When it comes to listening to historical sound sources, considerations of the historical and cultural positioning extend also to listening subjects in the past. As Thompson's work on early-twentieth-century New York shows, working with sonic evidence requires attending to the historical contingency of listening:"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                692,
+                829,
+                809
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "[W]hile people hear with their ears, they listen with their minds. The best work in aural history is as much about listening as it is about sound, recovering the meaning of sound as well as the sound itself. To recover that meaning we need to strive to enter the mindsets of the people who perceived those sounds, to undertake a historicized mode of listening that tunes modern ears to the pitch of the past  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{58}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                205,
+                854,
+                824,
+                904
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "24"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                205,
+                85,
+                836,
+                135
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Practicing a ‘historicized mode of listening’ relies on knowledge derived from other sources, many of which are textual, such as the noise complaints, newspaper articles, and Department of Health documents from 1920s New York included in Thompson’s archive. This mode of listening may also be supported by engagement with ‘earwitnessing’. It is a sonic cousin to the concept of eyewitness testimony, but within a methodological framework, developed by historian Carolyn Birdsall, focused on ‘the role of sound within personal and social contexts of remembering’  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{59}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . Earwitness testimony may take the form of oral histories and other accounts, songs or printed sources within forms of ‘historical listening’ to grasp sonic experiences and soundscapes that were not and are not visible  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{60}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                168,
+                848,
+                481
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Conclusion"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                146,
+                527,
+                249,
+                544
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Although this article does not present a complete list of sound archives with material relevant to design history, and is limited in being skewed toward anglophone archives, it is indicative of the types of less-frequently consulted sound archives useful to sonically-attuned design history research. The collection of sound archives outlined above also suggests that the growing field of digital humanities can help shape the future of design history. I have gathered the above examples together here under the umbrella of ‘archives’, because of their potential uses as organised collections of historical primary sources. Some are, however, more specifically identified variously as digital mapping projects, an online museum, and even a ‘portable museum’ located on a mobile phone. They exemplify how many"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                594,
+                843,
+                909
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "25"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "contemporary sound collections use digital technologies of storage, categorisation, mapping, dissemination, and access."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                85,
+                821,
+                137
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "As the material and digital worlds grow more enmeshed, digital sound archives increasingly open up the material worlds of the past and contemporary histories. In their introduction to 2018’s Digital Sound Studies, Mary Caton Lingold, Darren Mueller, and Whitney Trettien pointed out that ‘the humanities are in a moment of transition: between analog and digital; between the “old” methods and the “new”’. Even though, as they noted, ‘it has never been easier to build and access sonic archives or incorporate sound into scholarship’, the structures of academic writing, publishing and training, they argued, do not necessarily fully reflect this  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{61}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " . While it is still not the norm, there are a growing number of instructive examples of modes of publishing and disseminating research that reflect how digital technologies afford a closer merging of scholarship and sound  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{62}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                152,
+                841,
+                498
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "To conclude, design historians might productively use sound archives in further developing and shaping sonically-attuned design history research. Embracing the relatively unexplored angle of sound invites us to experiment with methodologies from outside the field, and to think of the design history researcher also as a ‘listener’ – something that will be important to adapt to our particular approaches and subjects as design historians. It also invites a rethinking of the dominant position of textual and visual evidence in design history practice, which can prompt us to question associated hierarchies of knowledge and notions of objectivity. In short, the impetus to explore the use of sound archives comes from a place of reflecting not only on the exciting future possibilities for sonically-attuned design histories, but also on the future of design history itself, and its methods, epistemologies and subjects."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                512,
+                848,
+                860
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "26"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Figure Legends:"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                146,
+                85,
+                294,
+                103
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Figure 1: Library stamp, Conserve the Sound, CHUNDERKSEN, http://www.conservethesound.de/. Accessed 21 March 2023. Reproduced with permission from CHUNDERKSEN.\n\nFigure 2: Screenshot of soundmap from ‘Sound of Nairobi’. Accessed 21 March 2023. Reproduced with permission from ‘Sound of Nairobi’."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                117,
+                804,
+                269
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "https://www.neh.gov/humanities/2015/januaryfebruary/feature/what-music."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                460,
+                663,
+                476
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{1}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Pedro J. S. Vieira de Oliveira, “Design at the Earview: Decolonizing Speculative Design through Sonic Fiction,” DesignIssues 32, no. 2 (Spring 2016): 43-52."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                296,
+                819,
+                326
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  See Linda Sandino, ‘Introduction: Oral Histories and Design: Objects and Subjects’, Journal of Design History 19, no. 4 (Winter, 2006): 275-282. More recently, Zara Arshad has written of the importance of oral histories archives in efforts to de-centre design studies from what has long been its Euro-American focus. Zara Arshad, ‘Oral Histories and Design: The Unheard Archive’, Form 291, March 2021."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                324,
+                838,
+                393
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{3}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Jonathan Sterne, “Introduction,” The Sound Studies Reader, ed. by Jonathan Sterne (London: Routledge, 2012), 3."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                392,
+                789,
+                420
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{4}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  John Blacking, How Musical is Man? (Seattle: University of Washington Press, 1973), 3."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                420,
+                765,
+                436
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{5}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Patrick Burke, “What is Music?: An Ethnomusicologist Says He is Not Sure”, Humanities 36, no. 1 (January/February 2015) Accessed 1 March 2024."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                432,
+                831,
+                462
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{6}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Jonathan Sterne, MP3: The Meaning of a Format (Durham: Duke University Press, 2012), 103."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                474,
+                804,
+                489
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{7}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Cecile Malaspina, An Epistemology of Noise (London: Bloomsbury, 2018)."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                489,
+                671,
+                504
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{8}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Sterne, MP3, 122."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                502,
+                289,
+                517
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{9}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Joana Albernaz Delgado, “Sound Thieves: Four Urban Miniatures”, Royal College of Art Research Biennale 2023. Accessed October 21, 2023. https://research-biennale.rca.ac.uk/projects/sound-thieves-four-urban-miniatures."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                514,
+                843,
+                557
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{10}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Dennis, 176."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                557,
+                255,
+                571
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{11}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Emily Candela and Eric de Visscher, “Learning from ‘The Sounding Object’: Sound Design in the Critical Reimagining of Museum Object Narratives,” DesignIssues 39, no. 2 (Spring 2023): 71"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                571,
+                833,
+                599
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "text",
+                        "content": "Chemical Brothers” (2020-2021) at London’s Design Museum; “David Bowie is…” (2013) and “Pink Floyd: Their Mortal Remains” (2017) at the Victoria and Albert Museum (V&A), London; and “Night Fever: Designing Club Culture” (2021-22) at the V&A, Dundee."
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                680,
+                845,
+                722
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{13}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Magdalena Zdrodowska, “‘Thrice Precious Tube!’” Negotiating the Visibility and Efficiency of Early Hearing Aids,” Journal of Design History, 26 February 2023. https://doi.org/10.1093/jdh/epac052.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{14}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Gansky, 133."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                721,
+                850,
+                762
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{15}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Flora Dennis, “Cooking Pots, Tableware, and the Changing Sounds of Sociability in Italy, 1300–1700,” Sound Studies 6, no. 2 (2020): 174."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                760,
+                814,
+                790
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{16}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Angela McShane, “Drink, Song and Politics in Early Modern England,” Popular Music 35, no. 2 (2016): 166-190."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                789,
+                821,
+                816
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{17}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Steve Goodman, Sonic Warfare: Sound, Affect, and the Ecology of Fear (Cambridge, Mass.: MIT Press, 2010), 5."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                816,
+                826,
+                844
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{18}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Trevor Pinch and Karin Bijsterveld, “New Keys to the World of Sound” in Oxford Handbook Of Sound Studies, ed. Trevor Pinch and Karin Bijsterveld (Oxford: Oxford University Press, 2012), 16.  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{19}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Pinch and Bijsterveld, 5."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                843,
+                826,
+                885
+            ]
+        },
+        {
+            "type": "page_footnote",
+            "content": {
+                "page_footnote_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "^{20}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  Fred Moten, In the Break: The Aesthetics of the Black Radical Tradition (Minneapolis: University of Minnesota, 2003), 225."
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                884,
+                848,
+                913
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "27"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                941,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "Sound. Accessed 18 March 2023. https://www.ubu.com/aspen/index.html."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                593,
+                651,
+                607
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{21}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Ibid.."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                99,
+                203,
+                114
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{22}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Emily Thompson, The Soundscape of Modernity: Architectural Acoustics and the Culture of Listening in America, 1900-1933 (Cambridge, Mass.: MIT Press, 2004)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                114,
+                794,
+                143
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{23}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Niall Atkinson, The Noisy Renaissance: Sound, Architecture, and Florentine Urban Life (University Park: Pennsylvania State University Press, 2016)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                142,
+                843,
+                168
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{24}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  John Seabrook, “What Should a Nine-Thousand-Pound Electric Vehicle Sound Like?,” New Yorker, 1 August 2022. Accessed 23 August 2022. https://www.newyorker.com/magazine/2022/08/08/what-"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                168,
+                846,
+                197
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "should-a-nine-thousand-pound-electric-vehicle-sound-like; “Electric cars: New vehicles to emit noise to aid safety,” BBC News, 30 June 2019. Accessed 23 August 2022."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                197,
+                836,
+                225
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "https://www.bbc.co.uk/news/business-48815968."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                224,
+                483,
+                237
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{25}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  ‘Nest Learning Thermostat’, Google Store. Accessed 1 March 2024."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                237,
+                629,
+                252
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{26}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Steven Connor, “Edison’s Teeth: Touching Hearing” in Veit Erlmann, ed., Hearing Cultures: Essays on Sound, Listening and Modernity (Oxford: Berg, 2004), pp. 153-172, 157.\n  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "^{27}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  CHUNDERKSEN, “Projekt.” Conserve the Sound. Accessed 7 July 2022."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                263,
+                848,
+                305
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "http://www.conservethesound.de/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                306,
+                383,
+                319
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{28}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Katja Müller, Digital Archives and Collections: Creating Online Access to Cultural Heritage (New York: Berghahn, 2021)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                319,
+                838,
+                347
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{29}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “BT Archives.” BT. Accessed 18 March 2023. https://www.bt.com/about/bt/our-history/bt-archives."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                346,
+                841,
+                361
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{30}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Constance Classen and David Howes, “The Museum as Sensescape: Western Sensibilities and Indigenous Artefacts,” in Sensible Objects: Colonialism, Museums, and Material Culture, ed. Elizabeth Edwards et al., (Oxford: Berg, 2006), 199–222."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                360,
+                806,
+                401
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{31}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Black Cultural Archives, “Subject Guide: Black Sound.” Accessed 6 March 2023.\nhttps://static1.squarespace.com/static/629613ebc75cfe6f74515fd6/t/62ac4ff250ee0e57b2fd0bf0/1655459826965/Black+Sound+-+Subject+Guide.pdf, 3."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                401,
+                843,
+                443
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{32}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  On the design of DIY publishing artefacts within networks associated with music, see Teal Triggs’ research on zines, including Teal Triggs, “Scissors and Glue: Punk Fanzines and the Creation of a DIY Aesthetic”, Journal of Design History 19, no. 1 (2006): 69-83."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                442,
+                843,
+                483
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{33}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Brandon LaBelle, ‘Pump up the Bass – Rhythm, Cars, and Auditory Scaffolding’, The Senses and Society 3 (2) (2008), 187-203, 188."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                483,
+                829,
+                510
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{34}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “The Imitation Archive,” Collection C1679, British Library Sound Archive."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                511,
+                681,
+                525
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{35}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Matt Parker, ‘The Imitation Archive Part 2,’ Sound and Vision Blog, British Library,"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                524,
+                739,
+                539
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "https://blogs.bl.uk/sound-and-vision/2015/05/the-imitation-archive-part-2-.html, Accessed 18 October 2023."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                537,
+                840,
+                565
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{36}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “Tellus Cassettography.” UbuWeb: Sound. Accessed 18 March 2023."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                565,
+                636,
+                580
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{37}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “Sounder City: The Mayor’s Ambient Noise Strategy,” Mayor of London (March 2004). https://www.london.gov.uk/sites/default/files/mayors_noise_strategy.pdf."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                606,
+                764,
+                634
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{38}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “The Sonic Research Studio & World Soundscape Project,” Simon Fraser University. Accessed 13 February 2023. http://www.sfu.ca/sonic-studio-webdav/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                634,
+                833,
+                661
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{39}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Mitchell Akiyama, “Unsettling the World Soundscape Project: Soundscapes of Canada and the Politics of Self-Recognition,” Sounding Out! (20 August 2015). Accessed 20 March 2023. https://soundstudiesblog.com/2015/08/20/unsettling-the-world-soundscape-project-soundscapes-of-canada-and-the-politics-of-self-recognition/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                661,
+                821,
+                715
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{40}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Emily Thompson and Ben Johnston, The Roaring Twenties. Accessed 20 March 2023. http://nycitynoise.com/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                715,
+                747,
+                743
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{41}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Emily Thompson, “Introduction.” The Roaring Twenties. Accessed 20 March 2023. http://nycitynoise.com/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                741,
+                730,
+                771
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{42}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Ibid."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                770,
+                200,
+                783
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{43}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Emily Thompson, “The Roaring Twenties: A Historical Narrative.” Accessed 20 March 2023 http://roaringtwenties.princeton.edu/historical_narrative/index.html#page/n0/mode/2up."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                783,
+                789,
+                813
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{44}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Felicity Ford, interviewed in Cathy Lane and Angus Carlyle, In the Field: The Art of Field Recording (Devon: Uniformbooks, 2013), 87."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                810,
+                779,
+                839
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{45}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Sound of Nairobi. Accessed 10 July 2022. https://soundofnairobi.net/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                839,
+                638,
+                853
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{46}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Raphael Kariuki, “How to start a sound archive?.” Sound of Nairobi. 9 February 2021. https://soundofnairobi.net/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                852,
+                749,
+                879
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{47}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “Sound Pressure Levels.” Sound of Nairobi. Accessed 10 July 2022."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                879,
+                627,
+                894
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{48}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  London Sound Survey. Accessed 21 March 2022. soundsurvey.org.uk."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                907,
+                639,
+                922
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "28"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ],
+    [
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(2023); Michael Bull and Marcel Cobussen, eds., Bloomsbury Handbook of Sonic Methodologies (London: Bloomsbury, 2020)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                153,
+                804,
+                183
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{49}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  “Mission Statement.” Museum of Portable Sound. Accessed 27 February 2023."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                99,
+                700,
+                115
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "https://museumofportablesound.com/about/mission-statement/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                115,
+                579,
+                129
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{50}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  John Kannenberg, “Soundmarks as Objects of Curatorial Care,” The Curator 62, no. 3 (2019): 296."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                128,
+                836,
+                143
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{52}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Anette Hoffmann, “Close Listening: Approaches to Research on Colonial Sound Archives,” in Bull and Cobussen."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                181,
+                838,
+                209
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{53}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Hoffmann, 535."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                209,
+                277,
+                224
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{54}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  This also includes methods of listening in field recording, and the method of ‘deep listening’ developed by composer Pauline Oliveros. Pauline Oliveros, “Quantum Listening: From Practice to Theory (To Practice Practice),” MusicWorks, no. 75, (Fall 2000)."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                224,
+                818,
+                265
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{55}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  On ‘sonic epistemology’ see Marcel Cobussen, Holger Schulze and Vincent Meelberg, “Editorial: Towards New Sonic Epistemologies,” Journal of Sonic Studies 4 (2018). Accessed 25 October 2023. https://www.researchcatalogue.net/view/266013/266014/0/0; and Salomé Voegelin, “Ethics of Listening,” Journal of Sonic Studies 2, no. 1 (May 2012). Accessed 25 October 2023. https://www.researchcatalogue.net/view/224829/224830."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                265,
+                829,
+                332
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{56}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Kjetil Fallan and Grace Lees-Maffei, “It's Personal: Subjectivity in Design History”, Design and Culture 7, no. 1 (2015): 21."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                332,
+                819,
+                360
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{57}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Hoffmann, 536."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                360,
+                277,
+                374
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{58}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Thompson, The Roaring Twenties."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                374,
+                402,
+                388
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{59}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Carolyn Birdsall, “Earwitnessing: Sound Memories of the Nazi Period,” in Sound Souvenirs: Audio Technologies, Memory and Cultural Practices, eds. Karen Bijsterveld and Jose van Dijck (Amsterdam University Press, 2009): 169."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                387,
+                841,
+                429
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{60}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " Gascia Ouzounian's research on the Armenian Genocide is a potent example of the use of"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                429,
+                777,
+                443
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "‘earwitness’ testimony. Gascia Ouzounian, “‘Our Voices Reached The Sky’: Sonic Memories Of The Armenian Genocide,” in Smolicki, 165."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                442,
+                838,
+                470
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{61}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  Mary Caton Lingold, Darren Mueller, and Whitney Trettien, “Introduction,” in Digital Sound Studies, ed. Mary Caton Lingold, Darren Mueller, and Whitney Trettien (Durham: Duke University Press, 2018), 3."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                470,
+                821,
+                511
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "^{62}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  The Virtual Paul's Cross Project, for instance, is a public digital acoustic modelling project that recreates the sound of a 1622 ‘Gunpowder Day’ sermon by John Donne in the space of St. Paul's Cathedral. Instead of remembering Donne’s sermon solely as a text, the acoustic model reveals it as ‘a performance that unfolds in real time, word by word, an event of the ear’. Sonically-attuned design historians might also take note of the efforts of publishing scholar Hannah McGregor, who explores podcasting, explicitly, as a form of academic publishing. This included having their podcast Secret Feminist Agenda peer-reviewed. John Wall, “Recovering Lost Acoustic Spaces: St. Paul's Cathedral and Paul's Churchyard in 1622,” Digital Studies/le Champ Numérique 3 no. 3 (2014). Accessed 24 October 2023. https://www.digitalstudies.org/article/id/7245/; Hannah McGregor, “Rethinking Podcasts with THIS GUY (Points at Self),” Secret Feminist Agenda, Episode 1.15, 2017. Accessed 24 October 2023. https://secretfeministagenda.com/2017/10/27/episode-1-15-rethinking-podcasts-with-this-guy-points-at-self/."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                512,
+                843,
+                675
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "29"
+                    }
+                ]
+            },
+            "bbox": [
+                824,
+                942,
+                850,
+                956
+            ]
+        }
+    ]
+]

@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `36`
-- Files: `76`
-- Size: `230420` bytes
+- Batch directories: `61`
+- Files: `126`
+- Size: `364806` bytes
 
 ## Retention Signals
 
@@ -16,7 +16,7 @@
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
 - Ephemeral residue: `0`
-- R1 provenance: `76` files
+- R1 provenance: `126` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `0` files
@@ -32,25 +32,25 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 36 | [summary](2026-11-30-ingest-ch36/summary.md) |
+| `other` | 61 | [summary](2026-12-02-ingest-typewriters/summary.md) |
 
 ## Recent Batches (15)
 
-- [2026-11-30-ingest-ch36](2026-11-30-ingest-ch36/summary.md)
-- [2026-11-30-ingest-ch35](2026-11-30-ingest-ch35/summary.md)
-- [2026-11-30-ingest-ch34](2026-11-30-ingest-ch34/summary.md)
-- [2026-11-30-ingest-ch33](2026-11-30-ingest-ch33/summary.md)
-- [2026-11-30-ingest-ch32](2026-11-30-ingest-ch32/summary.md)
-- [2026-11-30-ingest-ch31](2026-11-30-ingest-ch31/summary.md)
-- [2026-11-30-ingest-ch30](2026-11-30-ingest-ch30/summary.md)
-- [2026-11-30-ingest-ch29](2026-11-30-ingest-ch29/summary.md)
-- [2026-11-30-ingest-ch28](2026-11-30-ingest-ch28/summary.md)
-- [2026-11-30-ingest-ch27](2026-11-30-ingest-ch27/summary.md)
-- [2026-11-30-ingest-ch26](2026-11-30-ingest-ch26/summary.md)
-- [2026-11-30-ingest-ch25](2026-11-30-ingest-ch25/summary.md)
-- [2026-11-30-ingest-ch23](2026-11-30-ingest-ch23/summary.md)
-- [2026-11-30-ingest-ch22](2026-11-30-ingest-ch22/summary.md)
-- [2026-11-30-ingest-ch21](2026-11-30-ingest-ch21/summary.md)
+- [2026-12-02-ingest-typewriters](2026-12-02-ingest-typewriters/summary.md)
+- [2026-12-02-ingest-sound-archives](2026-12-02-ingest-sound-archives/summary.md)
+- [2026-12-02-ingest-patternmakers](2026-12-02-ingest-patternmakers/summary.md)
+- [2026-12-02-ingest-live-archive](2026-12-02-ingest-live-archive/summary.md)
+- [2026-12-02-ingest-liquid-forms](2026-12-02-ingest-liquid-forms/summary.md)
+- [2026-12-02-ingest-inclusive-textile-histories](2026-12-02-ingest-inclusive-textile-histories/summary.md)
+- [2026-12-02-ingest-ford-nid](2026-12-02-ingest-ford-nid/summary.md)
+- [2026-12-02-ingest-diy-democracy](2026-12-02-ingest-diy-democracy/summary.md)
+- [2026-12-02-ingest-design-event](2026-12-02-ingest-design-event/summary.md)
+- [2026-12-01-ingest-world-history-review](2026-12-01-ingest-world-history-review/summary.md)
+- [2026-12-01-ingest-world-design-history-review-cn](2026-12-01-ingest-world-design-history-review-cn/summary.md)
+- [2026-12-01-ingest-why-design-history](2026-12-01-ingest-why-design-history/summary.md)
+- [2026-12-01-ingest-song-yuyu-raizman](2026-12-01-ingest-song-yuyu-raizman/summary.md)
+- [2026-12-01-ingest-modern-furniture-turkey](2026-12-01-ingest-modern-furniture-turkey/summary.md)
+- [2026-12-01-ingest-manifesto-decolonising-design](2026-12-01-ingest-manifesto-decolonising-design/summary.md)
 
 ## Current State
 

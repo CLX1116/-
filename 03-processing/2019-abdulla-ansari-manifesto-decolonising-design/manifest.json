@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2019-abdulla-ansari-manifesto-decolonising-design",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2019-abdulla-ansari-manifesto-decolonising-design/content_list.json",
+      "sha256": "sha256:d1bed45b248f9192b88a84fcbdbb03e60411fb3774887c3861cf10eb997ee32b",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2019-abdulla-ansari-manifesto-decolonising-design/content_list_v2.json",
+      "sha256": "sha256:d184d0a6e61f1bb91ad264e00d21264f0f7b9ccf3ac3f648c2453f77ae7231b5",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2019-abdulla-ansari-manifesto-decolonising-design/layout.json",
+      "sha256": "sha256:bd67a345f7cdc77a58c98be7e15c80ad521c9ff01fb44a044dd3d66e84744795",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2019-abdulla-ansari-manifesto-decolonising-design/manifesto-decolonising-design.md",
+      "sha256": "sha256:17e4f6560af38ddd72d2d55ab4a54de38a644205142471fad404bd23bb83cb2e",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2019-abdulla-ansari-manifesto-decolonising-design/model.json",
+      "sha256": "sha256:b6bb5ef26f626d30841c73014107f22883f0b5c14209b7e7e73ef7358a08dd45",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:66b665029a4d76f0092bbd64a22f880591d7d8ef8b39e3d6fc81e94f4b1c9da7",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2019-abdulla-ansari-manifesto-decolonising-design/manifesto-decolonising-design.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 51,
+    "source_blocks_reviewed": 51,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 86,
+    "scope_lines_reviewed": 86
+  },
+  "candidate_counts": {
+    "total": 14,
+    "applied": 6,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:66b665029a4d76f0092bbd64a22f880591d7d8ef8b39e3d6fc81e94f4b1c9da7",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 manifesto-decolonising-design.md L1–L86：作者/机构、宣言正文、平台邀请、通讯与参考文献；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:68cfd767565d2d0c8040a3b5659e2f9773852aec851982348b6a8b5c6d490549",
+    "semantic-units.jsonl": "sha256:794e1cabf13cd272e795484f6e9c2c3cea20713c1cfbae9989d90fc3138b09a3",
+    "candidate-ledger.jsonl": "sha256:fd730b1c11cba20a6ee3f7c75f8c4fb75fa75deb78e9f46ae3ba9aa1cc85069d",
+    "summary.md": "sha256:83eda8094e609155d5b1ba711eed71e0a5687d1e2078a4dac6fd40eecc82100b"
+  }
+}

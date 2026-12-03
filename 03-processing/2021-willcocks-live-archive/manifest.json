@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2021-willcocks-live-archive",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2021-willcocks-live-archive/content_list.json",
+      "sha256": "sha256:3e946257e922c3047fed2140efe59a1cb12949faa7aeaba6cef9bbc2cc93150d",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2021-willcocks-live-archive/content_list_v2.json",
+      "sha256": "sha256:d999c772af11d1d2f5f204a23d207838238e14f8420b8203835819e12260cdef",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2021-willcocks-live-archive/layout.json",
+      "sha256": "sha256:958aff6a8fc7669c4444823fd74bfaa8aea1bf1f3f0e5a074642f615957cb22b",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2021-willcocks-live-archive/live-archive.md",
+      "sha256": "sha256:e7703f4a4d69870bb37d645bc7cc09442442d363fe9919f86ce471a4e8850a5c",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2021-willcocks-live-archive/model.json",
+      "sha256": "sha256:e528de873918512f700f3e9419544dc094e8b6d3c39fcd49a91df0dcb3554cee",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:d5c9ab54e22aad15b17ddf65783d8e6c6a4583cc44b96b837fcf1bb1626d7436",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2021-willcocks-live-archive/live-archive.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 92,
+    "source_blocks_reviewed": 92,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 182,
+    "scope_lines_reviewed": 182
+  },
+  "candidate_counts": {
+    "total": 19,
+    "applied": 11,
+    "deferred": 8,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:d5c9ab54e22aad15b17ddf65783d8e6c6a4583cc44b96b837fcf1bb1626d7436",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 live-archive.md L1–L182：摘要、正文、图注与注释；注释按书目装置处理；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:800a7758f0aa662414bc88f6272000ecd074af912037e4e58b59cfc9c9030d36",
+    "semantic-units.jsonl": "sha256:0f7be560c789b9305a12810cbd8ca7d9d52f54e3ca4e7ea4335f5168932f76d1",
+    "candidate-ledger.jsonl": "sha256:e8f795dba0b49725f6d7c594ac47ba1e08e58de039c2995773f0c12477c4c1b9",
+    "summary.md": "sha256:debd3921f4617c5ec3a6737884f51f786a652d7a291462422a1b64f715851bfc"
+  }
+}

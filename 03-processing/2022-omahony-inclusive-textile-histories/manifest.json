@@ -1,0 +1,77 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2022-omahony-inclusive-textile-histories",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2022-omahony-inclusive-textile-histories/content_list.json",
+      "sha256": "sha256:44b86617c10d96b28d62c8e5aab6addf185025ad3a2d4ff6fb3431f5ba4c2ee7",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2022-omahony-inclusive-textile-histories/content_list_v2.json",
+      "sha256": "sha256:e5c5f785229353fa9e67941c269ad3d3ba0924f81d9ce092b2a7ed9300cb8978",
+      "role": "extraction_json",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2022-omahony-inclusive-textile-histories/inclusive-textile-histories.md",
+      "sha256": "sha256:ccaf99b0983cf68adcc0ac4707c1b58f3cef6f7b1c9547998ad4150b86fb43ad",
+      "role": "primary_text",
+      "language": "en"
+    },
+    {
+      "path": "02-sources/2022-omahony-inclusive-textile-histories/layout.json",
+      "sha256": "sha256:c8a154b898bc92109e57c35dc9e2564bf6ec883939f0ad725671b8a5ad72deb3",
+      "role": "extraction_json",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2022-omahony-inclusive-textile-histories/model.json",
+      "sha256": "sha256:83e191e0c6aee4cc810cdbf74e89eb4c6934a4f3b2df57a65cc8ec88b62a259a",
+      "role": "extraction_json",
+      "language": "en"
+    }
+  ],
+  "input_fingerprint": "sha256:0deebce027b44d114047f322827d9ff2325475c8f43e98167424745f4c2b5c9a",
+  "version_control_note": "PDF 按既有惯例排除在 Git 之外；来源指纹只覆盖已登记资产。",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2022-omahony-inclusive-textile-histories/inclusive-textile-histories.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 41,
+    "source_blocks_reviewed": 41,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 81,
+    "scope_lines_reviewed": 81
+  },
+  "candidate_counts": {
+    "total": 15,
+    "applied": 11,
+    "deferred": 4,
+    "no_delta": 0
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted",
+    "reviewer_kind": "agent",
+    "reviewer_id": "claude-code-agent",
+    "reviewed_at": "2026-12-01T17:00:00+08:00",
+    "source_version": "sha256:0deebce027b44d114047f322827d9ff2325475c8f43e98167424745f4c2b5c9a",
+    "omission_count": 0,
+    "acceptance_boundary": "已阅读 inclusive-textile-histories.md L1–L81：书评综述正文与注释；不包含外部事实验证、正式relation与层级挂载验收。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:93b94e56a303ae2fadac3824e4658d73ba3b83a50938d9f1a48daaaf888fe594",
+    "semantic-units.jsonl": "sha256:1b52f62333b45f4b17df0d597d40df318fb204412f267c090e5b6b057ad26b61",
+    "candidate-ledger.jsonl": "sha256:9efc52a1a78b5de41e11862aaaf1eb2ca10a4dbd99c5b4dd3b34544d462a0ab5",
+    "summary.md": "sha256:6a8d7e5fbba2dd71924e868f9dfc460af5ee47d16cb1399bf874d40ee43a0b4a"
+  }
+}
